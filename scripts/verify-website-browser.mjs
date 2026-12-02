@@ -58,13 +58,24 @@ try {
   const page = await isolatedPage();
   await page.goto(origin + '/nl/');
   const menu = page.locator('#mobileMenu'); const toggle = page.locator('.menu-button');
-  await expect(menu).toBeHidden(); await toggle.focus(); await page.keyboard.press('Tab');
-  assert.equal(await page.evaluate(() => Boolean(document.activeElement.closest('#mobileMenu'))), false);
-  await toggle.click(); await expect(menu).toBeVisible(); await expect(toggle).toHaveAttribute('aria-expanded', 'true');
-  await page.keyboard.press('Escape'); await expect(menu).toBeHidden(); await expect(toggle).toBeFocused();
-  await toggle.click(); await page.mouse.click(5, 800); await expect(menu).toBeHidden();
-  await toggle.click(); await page.setViewportSize({ width: 1440, height: 960 }); await expect(menu).toBeHidden();
-  await page.setViewportSize({ width: 390, height: 844 }); await expect(menu).toBeHidden();
+  await expect(menu, 'Mobile navigation: initially closed').toBeHidden();
+  await toggle.focus(); await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => Boolean(document.activeElement.closest('#mobileMenu'))), false,
+    'Mobile navigation: closed menu controls stay outside the tab order');
+  await toggle.click();
+  await expect(menu, 'Mobile navigation: toggle opens the menu').toBeVisible();
+  await expect(toggle, 'Mobile navigation: open menu exposes expanded state').toHaveAttribute('aria-expanded', 'true');
+  await page.keyboard.press('Escape');
+  await expect(menu, 'Mobile navigation: Escape closes the menu').toBeHidden();
+  await expect(toggle, 'Mobile navigation: Escape restores toggle focus').toBeFocused();
+  await toggle.click(); await page.mouse.click(5, 800);
+  await expect(menu, 'Mobile navigation: outside click closes the menu').toBeHidden();
+  await toggle.click(); await page.setViewportSize({ width: 1440, height: 960 });
+  await expect(menu, 'Mobile navigation: desktop breakpoint hides the menu').toBeHidden();
+  // Desktop CSS can hide the menu before the matchMedia handler resets its state.
+  await expect(toggle, 'Mobile navigation: desktop breakpoint resets expanded state').toHaveAttribute('aria-expanded', 'false');
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(menu, 'Mobile navigation: returning to mobile keeps the menu closed').toBeHidden();
   result.checks.push('Mobile navigation: hidden controls, toggle, Escape focus, outside click, responsive reset');
 
   const tabs = page.locator('[role=tab]');
