@@ -1,5 +1,3 @@
-/sitemap.xml /sitemap.xml 200
-/robots.txt /robots.txt 200
 /platform.html /platform 301
 /inspections.html /inspections 301
 /reports.html /reports 301
@@ -33,7 +31,8 @@
 /nl/digitale-lasinspectie.html /nl/digitale-lasinspectie 301
 /nl/ce-dossier-checklist.html /nl/ce-dossier-checklist 301
 /nl/wps-wpq-beheer.html /nl/wps-wpq-beheer 301
-/nl/materiaaltraceerbaarheid-staalbouw.html /nl/materiaaltraceerbaarheid-staalbouw 301
+/nl/materiaaltraceerbaarheid-staalbouw.html /nl/materiaaltraceerbaarheid 301
+/nl/materiaaltraceerbaarheid-staalbouw /nl/materiaaltraceerbaarheid 301
 /nl/lasinspectie-fotos.html /nl/lasinspectie-fotos 301
 /nl/en-1090-documentatie.html /nl/en-1090-documentatie 301
 /prijzen-nl /nl/prijzen 302
@@ -104,3 +103,12 @@
 /nl/las-controle-app.html /nl/las-controle-app 301
 /nl/wps-wpqr-software.html /nl/wps-wpqr-software 301
 /nl/lasinspectie-checklist.html /nl/lasinspectie-checklist 301
+/contact-v2 /contact 301
+/contact-v2.html /contact 301
+/nl/contact-v2 /nl/contact 301
+/nl/contact-v2.html /nl/contact 301
+
+# Preserve the previous billing terms URL.
+/nl/algemene-voorwaarden /terms/ 301
+/nl/algemene-voorwaarden/ /terms/ 301
+/nl/algemene-voorwaarden.html /terms/ 301

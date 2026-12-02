@@ -1,0 +1,32 @@
+import { cp, mkdir, readdir, rm, writeFile } from 'node:fs/promises';
+import { dirname, extname, join, relative, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const output = join(root, 'dist');
+const excluded = new Set(['.git', '.github', 'node_modules', 'dist', 'functions', 'scripts', 'docs']);
+const assets = new Set(['.css', '.js', '.svg', '.webp', '.png', '.jpg', '.jpeg', '.gif', '.ico', '.avif', '.webm', '.mp4', '.vtt', '.woff', '.woff2', '.ttf', '.otf', '.pdf']);
+const special = new Set(['_headers', '_redirects', '_routes.json', 'favicon.svg', 'robots.txt', 'sitemap.xml', 'sitemap-nl.xml', 'legal-sitemap.xml']);
+const files = [];
+async function collect(directory) {
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    if (entry.name.startsWith('.') || excluded.has(entry.name)) continue;
+    const path = join(directory, entry.name);
+    if (entry.isSymbolicLink()) throw new Error(`Release does not accept symlinks: ${relative(root, path)}`);
+    if (entry.isDirectory()) { await collect(path); continue; }
+    const name = relative(root, path).replaceAll('\\', '/');
+    if (extname(name) === '.html' || special.has(name) || (name.startsWith('assets/') && assets.has(extname(name)))) files.push(name);
+  }
+}
+await collect(root);
+for (const name of ['index.html', 'nl/index.html', '404.html', '_headers', '_redirects', '_routes.json', 'robots.txt', 'sitemap.xml', 'assets/css/site.css', 'assets/js/site.js']) {
+  if (!files.includes(name)) throw new Error(`Missing public release file: ${name}`);
+}
+await rm(output, { recursive: true, force: true });
+await mkdir(output, { recursive: true });
+for (const name of files.sort()) await cp(join(root, name), join(output, name), { recursive: false });
+const revision = process.env.RELEASE_SHA || process.env.GITHUB_SHA || execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
+if (!/^[a-f\d]{40}$/i.test(revision)) throw new Error('Invalid release revision');
+await writeFile(join(output, 'release.json'), JSON.stringify({ application: 'weldinspect-marketing', revision, files: files.length }, null, 2) + '\n');
+console.log(`Prepared ${files.length} public files in dist for ${revision}. Source, documentation and dependencies are excluded.`);

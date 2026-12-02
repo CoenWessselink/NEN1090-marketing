@@ -1,47 +1,125 @@
 /*
-  X-Frame-Options: SAMEORIGIN
+  X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
-  Content-Security-Policy: default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'sha256-zZWxRMs5taVUYDE28c5FoBuFq5cxWAp7sh+7SsYVvjs=' https://www.googletagmanager.com https://www.google-analytics.com; connect-src 'self' https://weldinspectpro.com https://app.weldinspectpro.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com
-  Cache-Control: no-cache, must-revalidate
+  Content-Security-Policy: default-src 'self'; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'sha256-zZWxRMs5taVUYDE28c5FoBuFq5cxWAp7sh+7SsYVvjs=' https://www.googletagmanager.com https://www.google-analytics.com; connect-src 'self' https://weldinspectpro.com https://app.weldinspectpro.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Transaction pages must remain crawlable so search engines see noindex.
+# Cloudflare serves clean routes as well as .html / index aliases.
+
+/checkout
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/checkout/
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
 
 /checkout.html
-  X-Robots-Tag: noindex, nofollow, noarchive
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
   Cache-Control: no-store, max-age=0
 
-/trial.html
-  X-Robots-Tag: noindex, nofollow, noarchive
+/checkout/index.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
   Cache-Control: no-store, max-age=0
 
-/demo.html
-  X-Robots-Tag: noindex, nofollow, noarchive
+/nl/checkout
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
   Cache-Control: no-store, max-age=0
 
-/nl/demo.html
-  X-Robots-Tag: noindex, nofollow, noarchive
+/nl/checkout/
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
   Cache-Control: no-store, max-age=0
 
-/*.html
-  Cache-Control: no-cache, no-store, must-revalidate
+/nl/checkout.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
 
-/assets/js/*
-  Cache-Control: no-cache, no-store, must-revalidate
+/nl/checkout/index.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
 
-/assets/css/*
-  Cache-Control: no-cache, no-store, must-revalidate
+/nl/betaling-gelukt
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/nl/betaling-gelukt/
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/nl/betaling-gelukt.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/nl/betaling-gelukt/index.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/nl/betaling-geannuleerd
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/nl/betaling-geannuleerd/
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/nl/betaling-geannuleerd.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/nl/betaling-geannuleerd/index.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/404.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-cache, max-age=0
 
 /assets/images/*
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+
+/assets/videos/*
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+
+/assets/fonts/*
+  ! Cache-Control
   Cache-Control: public, max-age=86400
 
 /*.xml
   Content-Type: application/xml; charset=utf-8
-  Cache-Control: no-cache, must-revalidate
-
-/sitemap.xml
-  Content-Type: application/xml; charset=utf-8
-  Cache-Control: no-cache, must-revalidate
 
 /robots.txt
   Content-Type: text/plain; charset=utf-8
-  Cache-Control: no-cache, must-revalidate
+
+/release.json
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+  X-Robots-Tag: noindex, nofollow
+
+# Staging and provider hostnames must not compete with the public domain.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex, follow
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex, follow
