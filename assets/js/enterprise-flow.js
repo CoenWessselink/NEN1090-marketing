@@ -12,11 +12,23 @@
     const button = form.querySelector('[type="submit"]');
     let pending = null;
     let sending = false;
+    let uncertain = false;
+    const buttonLabel = button?.textContent;
+    const controls = new Map(Array.from(form.querySelectorAll('input, select, textarea, button')).map(control => [control, control.disabled]));
+    function lock() {
+      form.setAttribute('aria-busy', String(sending));
+      controls.forEach((disabled, control) => { control.disabled = disabled || (control === button ? sending : sending || uncertain); });
+      if (button) button.textContent = sending ? say('Aanvraag versturen…', 'Sending request…') : uncertain ? say('Dezelfde aanvraag hervatten', 'Resume the same request') : buttonLabel;
+    }
     function status(message, kind = '') {
       if (!feedback) return;
       feedback.className = `status-box${kind ? ` ${kind}` : ''}`;
       feedback.textContent = message;
       feedback.hidden = false;
+      feedback.setAttribute('role', kind === 'error' ? 'alert' : 'status');
+      feedback.setAttribute('aria-live', kind === 'error' ? 'assertive' : 'polite');
+      feedback.tabIndex = -1;
+      if (kind) feedback.focus();
     }
     function payload() {
       const data = Object.fromEntries(new FormData(form).entries());
@@ -30,11 +42,13 @@
       event.preventDefault();
       if (sending || !form.reportValidity()) return;
       if (!globalThis.crypto?.randomUUID) { status(say('Het formulier kan in deze browser niet veilig worden verstuurd. Mail naar info@weldinspectpro.com.', 'This browser cannot safely submit the form. Email info@weldinspectpro.com.'), 'error'); return; }
-      const data = payload();
-      const fingerprint = JSON.stringify(data);
-      if (!pending || pending.fingerprint !== fingerprint) pending = { fingerprint, body: { ...data, request_key: crypto.randomUUID() } };
+      if (!uncertain) {
+        const data = payload();
+        const fingerprint = JSON.stringify(data);
+        if (!pending || pending.fingerprint !== fingerprint) pending = { fingerprint, body: { ...data, request_key: crypto.randomUUID() } };
+      }
       sending = true;
-      if (button) button.disabled = true;
+      lock();
       status(say('Uw aanvraag wordt vastgelegd…', 'Saving your request…'));
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), 20000);
@@ -43,16 +57,19 @@
         const body = await response.json().catch(() => null);
         // email_delivery is part of the durable receipt contract. Its presence
         // distinguishes the new persisted receipt from the historic unverified response.
-        if (!response.ok || body?.ok !== true || body.status !== 'received' || !uuid.test(String(body.lead_id || '')) || !Object.hasOwn(body, 'email_delivery')) throw new Error('Request receipt not confirmed');
+        if (!response.ok || body?.ok !== true || body.status !== 'received' || !uuid.test(String(body.lead_id || '')) || !Object.hasOwn(body, 'email_delivery')) throw Object.assign(new Error('Request receipt not confirmed'), { rejected: response.status === 422, validation: response.status === 422 });
         status(say(`Uw aanvraag is ontvangen. Referentie: ${body.lead_id}.`, `Your request has been received. Reference: ${body.lead_id}.`), 'success');
         pending = null;
+        uncertain = false;
         form.reset();
-      } catch {
-        status(say('De ontvangst kon niet worden bevestigd. Probeer dezelfde aanvraag opnieuw of mail naar info@weldinspectpro.com.', 'Receipt could not be confirmed. Retry the same request or email info@weldinspectpro.com.'), 'error');
+      } catch (error) {
+        uncertain = !error.rejected;
+        if (!uncertain) pending = null;
+        status(error.validation ? say('Controleer de ingevulde gegevens en verstuur uw aanvraag opnieuw.', 'Check the entered details and submit your request again.') : say('De ontvangst kon niet worden bevestigd. Probeer dezelfde aanvraag opnieuw of mail naar info@weldinspectpro.com.', 'Receipt could not be confirmed. Retry the same request or email info@weldinspectpro.com.'), 'error');
       } finally {
         clearTimeout(timer);
         sending = false;
-        if (button) button.disabled = false;
+        lock();
       }
     });
   });

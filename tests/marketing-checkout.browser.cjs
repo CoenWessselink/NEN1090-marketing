@@ -25,6 +25,7 @@ function receipt(status = 'open', overrides = {}) {
   const browser = await playwright.chromium.launch({ headless: true, executablePath, args: ['--no-sandbox'] });
   const results = [];
   async function run(name, fn) {
+    if (process.env.WIP_TEST_FILTER && !name.includes(process.env.WIP_TEST_FILTER)) return;
     const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
     const page = await context.newPage(); page.setDefaultTimeout(6000);
     const requests = [], errors = [], external = [];
@@ -39,8 +40,8 @@ function receipt(status = 'open', overrides = {}) {
         if (url.pathname === '/api/v1/analytics/events') return route.fulfill({ status: 200, contentType: 'application/json', body: '{"ok":true}' });
         requests.push(record);
         const result = await handler(url, record);
-        if (result.abort) return route.abort('failed');
         if (result.delay) await sleep(result.delay);
+        if (result.abort) return route.abort('failed');
         return route.fulfill({ status: result.status || 200, contentType: 'application/json', body: JSON.stringify(result.json) });
       }
       if (url.origin !== origin) { external.push(url.href); return route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html><title>Intercepted provider fixture</title><h1>Intercepted provider fixture</h1>' }); }
@@ -177,6 +178,95 @@ function receipt(status = 'open', overrides = {}) {
     assert.equal(await page.getByRole('button', { name: 'Betaling opnieuw starten' }).count(), 0);
     await page.getByRole('button', { name: 'Dezelfde aanvraag hervatten' }).click(); await page.waitForURL(/www\.mollie\.com/);
     const retryRequests = requests.filter(r => r.path.endsWith('/retry')); assert.equal(retryRequests.length, 2); assert.deepEqual(retryRequests[0].body, retryRequests[1].body);
+  });
+  await run('restored checkout refreshes its existing receipt without creating another payment', async ({ page, context, handle, requests }) => {
+    await context.addInitScript(({ id, token }) => sessionStorage.setItem(`wip:checkout:${id}`, token), { id, token });
+    let restored = false;
+    handle(async () => ({ json: restored ? receipt('paid', { payment_confirmed: true, provider_subscription_ready: true }) : receipt() }));
+    await page.goto(`${origin}/nl/checkout?payment_id=${id}`);
+    await page.getByRole('link', { name: 'Ga verder bij Mollie' }).waitFor();
+    await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true })));
+    restored = true;
+    await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })));
+    await page.getByText('Uw betaling is bevestigd en uw abonnement is ingericht. U kunt inloggen.').waitFor();
+    assert.equal(requests.filter(r => r.path.endsWith('/refresh')).length, 2);
+    assert.equal(requests.some(r => r.path.endsWith('/public-checkout') || r.path.endsWith('/retry')), false);
+    assert.equal(requests.every(r => r.headers['x-checkout-token'] === token), true);
+  });
+  await run('restored checkout renews its quote while preserving entered details and resetting consent', async ({ page, requests }) => {
+    await page.goto(`${origin}/nl/checkout?cycle=monthly`);
+    await page.waitForFunction(() => !document.querySelector('[data-checkout-fields]').disabled);
+    await fill(page); await page.locator('[name=accepted_terms]').check(); await page.locator('[name=accepted_direct_debit]').check();
+    await page.evaluate(() => {
+      window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true }));
+      window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+    });
+    await page.waitForFunction(() => !document.querySelector('[name=accepted_terms]').checked && !document.querySelector('[data-checkout-fields]').disabled);
+    assert.equal(await page.locator('[name=email]').inputValue(), 'buyer@example.invalid');
+    assert.equal(await page.locator('[name=password]').inputValue(), 'OnlyFixture9!Alpha');
+    assert.equal(await page.locator('[name=accepted_direct_debit]').isChecked(), false);
+    assert.equal(requests.filter(r => r.path.endsWith('/public-quote')).length, 2);
+    assert.equal(requests.some(r => r.method === 'POST'), false);
+  });
+  await run('restored checkout retains an interrupted request and only resumes on explicit action', async ({ page, handle, requests }) => {
+    let posts = 0;
+    handle(async url => {
+      if (url.pathname.endsWith('/public-quote')) return { json: quote() };
+      if (url.pathname.endsWith('/public-checkout')) {
+        if (++posts === 1) return { delay: 500, abort: true };
+        return { json: receipt('open', { checkout_url: 'https://untrusted.invalid/blocked' }) };
+      }
+      return { json: receipt() };
+    });
+    await page.goto(`${origin}/nl/checkout?cycle=monthly`);
+    await page.waitForFunction(() => !document.querySelector('[data-checkout-fields]').disabled);
+    await fill(page); await page.locator('[name=accepted_terms]').check(); await page.locator('[name=accepted_direct_debit]').check();
+    await page.locator('[type=submit]').click();
+    await page.waitForFunction(() => document.querySelector('[data-checkout-form]').getAttribute('aria-busy') === 'true');
+    await page.evaluate(() => {
+      window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true }));
+      window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+    });
+    await page.getByRole('button', { name: 'Dezelfde aanvraag hervatten' }).waitFor();
+    assert.equal(requests.filter(r => r.path.endsWith('/public-checkout')).length, 1);
+    assert.equal(await page.locator('[data-checkout-fields]').evaluate(fields => fields.disabled), true);
+    await page.getByRole('button', { name: 'Dezelfde aanvraag hervatten' }).click();
+    await page.getByText(/betaalomgeving kon niet veilig worden geopend/).waitFor();
+    const sent = requests.filter(r => r.path.endsWith('/public-checkout'));
+    assert.equal(sent.length, 2); assert.deepEqual(sent[0].body, sent[1].body);
+    assert.equal(await page.locator('[name=password]').inputValue(), '');
+  });
+  await run('contact protects pending details and resumes the same uncertain request with keyboard feedback', async ({ page, handle, requests }) => {
+    let count = 0;
+    handle(async () => ++count === 1 ? { delay: 500, abort: true } : { json: { ok: true, lead_id: id, status: 'received', email_delivery: 'not_requested' } });
+    await page.goto(`${origin}/nl/contact`);
+    await page.locator('[name=company_name]').fill('Fixture Company'); await page.locator('[name=contact_name]').fill('Test Fixture'); await page.locator('[name=email]').fill('lead@example.invalid');
+    await page.locator('[type=submit]').click();
+    assert.equal(await page.locator('[name=email]').isDisabled(), true);
+    await page.getByRole('button', { name: 'Dezelfde aanvraag hervatten' }).waitFor();
+    assert.equal(await page.locator('[name=email]').isDisabled(), true);
+    assert.equal(await page.locator('[data-enterprise-form]').getAttribute('aria-busy'), 'false');
+    assert.equal(await page.locator('[data-enterprise-status]').evaluate(el => el === document.activeElement), true);
+    // Programmatic edits cannot silently replace an ambiguously received request.
+    await page.locator('[name=email]').evaluate(input => { input.value = 'different@example.invalid'; });
+    await page.getByRole('button', { name: 'Dezelfde aanvraag hervatten' }).click();
+    await page.locator('[data-enterprise-status]').getByText(/Uw aanvraag is ontvangen/).waitFor();
+    assert.deepEqual(requests[0].body, requests[1].body);
+    assert.equal(await page.locator('[name=email]').isDisabled(), false);
+    assert.equal(await page.locator('[name=email]').inputValue(), '');
+    assert.equal(await page.locator('[data-enterprise-status]').evaluate(el => el === document.activeElement), true);
+  });
+  await run('contact unlocks definitively rejected input and gives corrected details a new request key', async ({ page, handle, requests }) => {
+    let count = 0;
+    handle(async () => ++count === 1 ? { status: 422, json: { detail: [{ loc: ['body', 'company_name'], type: 'string_too_short' }] } } : { json: { ok: true, lead_id: id, status: 'received', email_delivery: 'not_requested' } });
+    await page.goto(`${origin}/contact`);
+    await page.locator('[name=company_name]').fill('Fixture Company'); await page.locator('[name=contact_name]').fill('Test Fixture'); await page.locator('[name=email]').fill('lead@example.invalid');
+    await page.locator('[type=submit]').click(); await page.locator('[data-enterprise-status].error').waitFor();
+    assert.equal(await page.locator('[name=email]').isDisabled(), false);
+    await page.locator('[name=company_name]').fill('Corrected Fixture'); await page.locator('[type=submit]').click();
+    await page.locator('[data-enterprise-status]').getByText(/Your request has been received/).waitFor();
+    assert.notEqual(requests[0].body.request_key, requests[1].body.request_key);
+    assert.equal(requests[1].body.company_name, 'Corrected Fixture');
   });
   await run('contact is a durable lead, preserves purpose/workflow and never creates a trial', async ({ page, handle, requests }) => {
     handle(async () => ({ json: { ok: true, lead_id: id, status: 'received', purpose: 'contact', email_delivery: 'not_requested' } }));
