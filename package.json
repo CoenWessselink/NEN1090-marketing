@@ -5,7 +5,7 @@
   "scripts": {
     "build": "npm run prepare:seo && npm run validate && node scripts/build-release.mjs && wrangler pages functions build functions --outdir dist/_worker.js --minify --compatibility-date 2026-12-02",
     "validate": "node scripts/validate-build.mjs && node scripts/validate-seo.mjs",
-    "test": "node scripts/validate-marketing-completion.mjs && node --test tests/marketing-proxy.test.mjs",
+    "test": "node scripts/validate-marketing-completion.mjs && node --test tests/marketing-proxy.test.mjs tests/performance-assets.test.mjs",
     "prepare:seo": "node scripts/sitewide-seo-normalize.mjs && node scripts/update-sitemaps.mjs",
     "validate:seo": "node scripts/validate-seo.mjs",
     "test:browser": "node scripts/verify-website-browser.mjs && node tests/marketing-checkout.browser.cjs"

@@ -10,7 +10,7 @@ import { readFile, readdir, stat, mkdir, writeFile } from 'node:fs/promises';
 import { dirname, extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const root = resolve(process.env.BROWSER_AUDIT_ROOT || resolve(dirname(fileURLToPath(import.meta.url)), '..'));
 const out = resolve(process.env.BROWSER_AUDIT_OUTPUT || '/tmp/weldinspect-website-verification');
 const runtime = process.env.PLAYWRIGHT_MODULE || '@playwright/test';
 const { chromium, expect } = await import(runtime.startsWith('/') ? pathToFileURL(runtime).href : runtime);
@@ -76,6 +76,33 @@ try {
   await page.keyboard.press('Escape'); await expect(page.locator('dialog')).not.toBeVisible(); await expect(screen).toBeFocused();
   result.checks.push('Product tour: keyboard tabs, one selected panel, native image dialog, Escape and focus restoration');
   await page.close();
+
+  for (const path of ['/nl/', '/']) {
+    const videoPage = await isolatedPage();
+    await videoPage.goto(origin + path, { waitUntil: 'load' });
+    const video = videoPage.locator('.product-video video');
+    await expect(video).toHaveAttribute('loading', 'lazy');
+    await expect(video).toHaveAttribute('preload', 'none');
+    const nativeLazy = await video.evaluate(element => 'loading' in element);
+    // The dashboard tab shares this image URL. On an unthrottled fixture its
+    // lazy <img> can win the parser/JS race, so inspect the media initiator.
+    if (nativeLazy) assert.equal(await video.evaluate(element => performance.getEntriesByName(element.poster).filter(entry => entry.initiatorType === 'video').length), 0, 'Closed offscreen video must not initiate its poster download');
+    await videoPage.locator('.product-video summary').click();
+    await expect(video).toBeVisible();
+    await videoPage.waitForFunction(() => {
+      const element = document.querySelector('.product-video video');
+      return performance.getEntriesByName(element.poster).length > 0;
+    });
+    await video.evaluate(async element => { element.muted = true; await element.play(); });
+    await videoPage.waitForFunction(() => {
+      const element = document.querySelector('.product-video video');
+      return element.currentTime > .1 && element.videoWidth > 0 && !element.error;
+    });
+    await video.evaluate(element => { element.pause(); });
+    assert.equal(await video.evaluate(element => element.controls), true);
+    await videoPage.close();
+  }
+  result.checks.push('NL/EN product video: native lazy poster when supported, poster on expand, real decoding/playback and retained controls');
 
   for (const [path, success] of [['/nl/trial/', 'Uw aanvraag is ontvangen'], ['/trial/', 'Your request has been received']]) {
     const p = await isolatedPage(); const calls = [];
