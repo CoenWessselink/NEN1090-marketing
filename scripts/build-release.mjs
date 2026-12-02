@@ -2,6 +2,7 @@ import { cp, mkdir, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, extname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { preparePerformanceAssets } from './prepare-performance-assets.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const output = join(root, 'dist');
@@ -26,6 +27,9 @@ for (const name of ['index.html', 'nl/index.html', '404.html', '_headers', '_red
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 for (const name of files.sort()) await cp(join(root, name), join(output, name), { recursive: false });
+const performanceAssets = await preparePerformanceAssets(output, files);
+const imageAssets = performanceAssets.filter(asset => asset.target.endsWith('.webp'));
+console.log(`Prepared ${performanceAssets.length} content-addressed assets; lossless screenshots ${imageAssets.reduce((sum, asset) => sum + asset.originalBytes, 0)} → ${imageAssets.reduce((sum, asset) => sum + asset.optimizedBytes, 0)} bytes.`);
 const revision = process.env.RELEASE_SHA || process.env.GITHUB_SHA || execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
 if (!/^[a-f\d]{40}$/i.test(revision)) throw new Error('Invalid release revision');
 await writeFile(join(output, 'release.json'), JSON.stringify({ application: 'weldinspect-marketing', revision, files: files.length }, null, 2) + '\n');
