@@ -6,7 +6,7 @@ const root = process.cwd();
 const errors = [];
 const { files, pages } = collectPages(root);
 const policy = JSON.parse(readFileSync(join(root, 'scripts/seo-indexing.json'), 'utf8'));
-const intentionallyExcluded = new Set([...policy.contentReviewRequired, ...policy.transactionRoutes, ...Object.keys(policy.legacyRedirects)]);
+const intentionallyExcluded = new Set([...policy.contentReviewRequired, ...(policy.legalReviewRequired || []), ...policy.transactionRoutes, ...Object.keys(policy.legacyRedirects)]);
 const redirects = readFileSync(join(root, '_redirects'), 'utf8').split(/\r?\n/).map((line) => line.trim().split(/\s+/)).filter((parts) => parts.length >= 2 && !parts[0].startsWith('#'));
 const redirectSources = new Set(redirects.map(([source]) => source));
 const sitemapUrls = new Set();
@@ -20,10 +20,13 @@ for (const [source, destination, status] of redirects) {
   if (destination.startsWith('/') && !destination.includes(':') && !localRouteFile(destination.split(/[?#]/)[0], root) && !redirectSources.has(destination)) errors.push(`_redirects: destination ${destination} does not exist.`);
 }
 
-for (const name of ['sitemap.xml', 'sitemap-nl.xml', 'legal-sitemap.xml']) {
+const sitemapNames = ['sitemap.xml', 'sitemap-nl.xml'];
+if (existsSync(join(root, 'legal-sitemap.xml'))) sitemapNames.push('legal-sitemap.xml');
+for (const name of sitemapNames) {
   const xml = readFileSync(join(root, name), 'utf8');
   const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => decodeHtml(match[1]));
   allSitemapUrls.set(name, urls);
+  if (!urls.length) errors.push(`${name}: empty sitemaps must not be published.`);
   if (new Set(urls).size !== urls.length) errors.push(`${name}: duplicate URLs.`);
   if (!xml.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"')) errors.push(`${name}: missing sitemap namespace.`);
   for (const url of urls) {
@@ -85,6 +88,9 @@ for (const route of policy.transactionRoutes) {
 }
 const robots = readFileSync(join(root, 'robots.txt'), 'utf8');
 for (const name of allSitemapUrls.keys()) if (!robots.includes(`Sitemap: ${SITE_ORIGIN}/${name}`)) errors.push(`robots.txt: missing ${name}.`);
+for (const [, url] of robots.matchAll(/^Sitemap:\s*(\S+)/gm)) {
+  if (!sitemapNames.some((name) => url === `${SITE_ORIGIN}/${name}`)) errors.push(`robots.txt: ${url} is not an available sitemap.`);
+}
 if (/Disallow:\s*\/(?:nl\/)?checkout/i.test(robots)) errors.push('robots.txt must allow checkout crawling so noindex can be seen.');
 if (errors.length) {
   console.error(`SEO validation failed (${errors.length} findings):\n${errors.join('\n')}`);

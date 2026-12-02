@@ -6,7 +6,7 @@ import { SITE_ORIGIN, attributes, collectPages, decodeHtml, descriptionOf, escap
 // keyword paragraphs and changed visible page content during an SEO repair.
 const root = process.cwd();
 const policy = JSON.parse(readFileSync(join(root, 'scripts/seo-indexing.json'), 'utf8'));
-const blocked = new Set([...policy.contentReviewRequired, ...policy.transactionRoutes, ...Object.keys(policy.legacyRedirects)]);
+const blocked = new Set([...policy.contentReviewRequired, ...(policy.legalReviewRequired || []), ...policy.transactionRoutes, ...Object.keys(policy.legacyRedirects)]);
 const { files, pages } = collectPages(root);
 const isSearchPage = (record) => record && !blocked.has(new URL(record.canonical).pathname) && !isNoindex(record.html);
 const byPath = new Map([...pages].map(([url]) => [new URL(url).pathname, url]));

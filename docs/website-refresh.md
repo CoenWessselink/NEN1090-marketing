@@ -65,13 +65,22 @@ Verified on 2 December 2026:
 - All four contact/demo pages send only an enterprise lead; none also starts a trial.
 - Without JavaScript, navigation and product information remain readable; checkout controls stay disabled and consent checkboxes stay unchecked.
 - 23 route families at 320, 390, 768, 1024 and 1440 px, with reduced motion: 115 successful layout checks, no horizontal overflow, one H1, valid skip-link target, no broken loaded image and no browser JavaScript error.
-- Static internal link/image/script checks across all 349 HTML pages found no missing local target or page anchor.
-- `npm run validate` passes on all 349 pages. The pre-integration marketing completion validator still asks for two Dutch discovery links on the English homepage; the coordinated SEO change updates this to validate each page's own language.
+- Static validation passes across 350 HTML pages, including the new real 404 page. The completion validator checks each page's own language.
+- The integrated checkout/contact browser suite passes 14 request-contract scenarios, including provider timeouts, retries, explicit consent, unavailable production billing and prevention of duplicate lead/trial submissions. All provider responses in this suite are fixtures.
+- The SEO validator checks 176 canonical routes and 118 indexable URLs. Transactions, duplicate content awaiting review and incomplete legal documents are excluded from the sitemaps.
 
-This verification proves the local front-end behavior and its request contract. Provider payment settlement, activation-mail delivery, server pricing and callback/webhook processing require the coordinated backend/checkout integration and their own verification.
+This verification proves local front-end behavior and request contracts. It does not prove a live provider payment or mail delivery. Production publication additionally checks the exact release revision, public routes, genuine 404 responses, private checkout headers and the same-origin server price quote.
 
 ## Checkout integration contract
 
 The checkout form posts to `/api/v1/billing/public-checkout`. Its `data-checkout-fields` fieldset starts disabled and must only be enabled after a valid server quote. Existing names/data hooks are preserved. `data-payment-status` is a hidden live-status panel for the checkout handler. `accepted_terms` and `accepted_direct_debit` are explicit, required and unchecked; the latter includes `data-price-total` and `data-recurring-cycle` for the displayed recurring amount/cycle. Net amounts are labeled “excl. btw”, and `data-vat-label` lets the runtime show the actual tax rate. Only Mollie is promised; the provider's page displays available methods.
 
-The design change does not independently enable checkout. Integrate the dedicated checkout-flow, enterprise-flow and API/backend changes before validating the complete paid/trial process or deploying.
+The dedicated checkout-flow, enterprise-flow and API proxy are included in this release. Production checkout remains unavailable until the API reports a fully configured live provider and seller details. A test key cannot enable checkout on the production website. The backend release containing migration 0054 must be live before deploying this marketing release.
+
+## Legal publication status
+
+The previous company, terms, privacy and data-processing pages contained generic product placeholders. They now state their actual incomplete publication status in a simple document layout, with the established contact address. No legal entity, contractual commitment or privacy claim has been invented. The three existing acceptable-use, billing/refund and service-availability policy bodies remain unchanged.
+
+All seven legal routes remain accessible and use `noindex,follow` until their provider details and document content have been confirmed. The sitemap generator omits these pages and does not advertise an empty legal sitemap. Before treating this as a completed legal document set or enabling live commerce, the owner must supply the actual provider details and approved documents.
+
+Cloudflare Pages does not support hostname-based redirects in `_redirects`. A future www-to-apex redirect must use supported domain configuration, such as a Cloudflare Bulk Redirect; the website's canonical URLs already use `https://weldinspectpro.com`.

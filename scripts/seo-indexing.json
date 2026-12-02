@@ -47,6 +47,16 @@
     "/nl/wps-wpq-beheer",
     "/nl/wps-wpq-project-koppeling"
   ],
+  "legalReviewReason": "Provider details and the completeness or approval of the legal documents require owner confirmation. Keep these routes accessible and outside search while their publication status is being resolved.",
+  "legalReviewRequired": [
+    "/legal",
+    "/terms",
+    "/privacy",
+    "/dpa",
+    "/acceptable-use",
+    "/billing-refund-policy",
+    "/service-availability"
+  ],
   "transactionRoutes": [
     "/checkout",
     "/nl/checkout",
