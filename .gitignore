@@ -1,5 +1,8 @@
 node_modules/
 .wrangler/
+dist/
+test-results/
+playwright-report/
 
 # Local/generated marketing build notes and self-check reports.
 # Archive needed notes under docs/archive/root-notes/.

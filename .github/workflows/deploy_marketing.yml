@@ -2,32 +2,58 @@ name: Deploy Marketing to Cloudflare Pages
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: marketing-release-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
-  deploy:
-    runs-on: ubuntu-latest
-
+  validate-and-deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
-      - name: Checkout
+      - name: Checkout the exact release
         uses: actions/checkout@v4
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
         with:
-          node-version: 20
-
-      - name: Install Wrangler
-        run: npm install -g wrangler
-
-      - name: Publish to Cloudflare Pages
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install locked tooling
+        run: npm ci
+      - name: Build and verify public files, SEO and proxy
+        run: |
+          npm run build
+          npm test
+          git diff --exit-code
+      - name: Install the test browser
+        run: npx playwright install --with-deps chromium
+      - name: Verify responsive pages, forms and payment recovery
+        run: npm run test:browser
+      - name: Preserve the validated public release
+        uses: actions/upload-artifact@v4
+        with:
+          name: marketing-public-release-${{ github.sha }}
+          path: dist
+          if-no-files-found: error
+          retention-days: 7
+      - name: Publish the validated release
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-        run: |
-          wrangler pages deploy . \
-            --project-name=nen1090-marketing \
-            --branch=main \
-            --commit-dirty=true
+        run: npx wrangler pages deploy dist --project-name=nen1090-marketing --branch=main --commit-hash="$GITHUB_SHA" --commit-dirty=false
+      - name: Verify public production routes and exact revision
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          EXPECTED_REVISION: ${{ github.sha }}
+        run: node scripts/verify-production.mjs

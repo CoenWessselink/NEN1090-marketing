@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
+import { isNoindex } from './seo-utils.mjs';
 
 const root = process.cwd();
 const required = [
@@ -19,7 +20,6 @@ const required = [
   'acceptable-use.html',
   'billing-refund-policy.html',
   'service-availability.html',
-  'legal-sitemap.xml',
   'assets/css/site.css',
   'assets/js/site.js',
   'functions/api/[[path]].js',
@@ -151,13 +151,19 @@ for (const file of coreHtmlFiles) {
 if (existsSync(join(root, 'robots.txt'))) {
   const robots = readFileSync(join(root, 'robots.txt'), 'utf8');
   if (!robots.includes('https://weldinspectpro.com/sitemap.xml')) violations.push('robots.txt: missing primary sitemap');
-  if (!robots.includes('https://weldinspectpro.com/legal-sitemap.xml')) violations.push('robots.txt: missing legal sitemap');
+  if (existsSync(join(root, 'legal-sitemap.xml')) !== robots.includes('https://weldinspectpro.com/legal-sitemap.xml')) violations.push('robots.txt: legal sitemap declaration must match the generated file');
 }
 
-if (existsSync(join(root, 'legal-sitemap.xml'))) {
-  const legalSitemap = readFileSync(join(root, 'legal-sitemap.xml'), 'utf8');
-  for (const link of requiredLegalLinks) {
-    if (!legalSitemap.includes(`https://weldinspectpro.com${link}`)) violations.push(`legal-sitemap.xml: missing ${link}`);
+const legalRoutes = ['/legal', '/terms', '/privacy', '/dpa', '/acceptable-use', '/billing-refund-policy', '/service-availability'];
+const legalSitemap = existsSync(join(root, 'legal-sitemap.xml')) ? readFileSync(join(root, 'legal-sitemap.xml'), 'utf8') : '';
+for (const route of legalRoutes) {
+  const file = join(root, `${route.slice(1)}.html`);
+  if (!existsSync(file)) continue;
+  const listed = legalSitemap.includes(`<loc>https://weldinspectpro.com${route}</loc>`);
+  if (isNoindex(readFileSync(file, 'utf8'))) {
+    if (listed) violations.push(`legal-sitemap.xml: noindex route ${route} must be excluded`);
+  } else {
+    if (!listed) violations.push(`legal-sitemap.xml: missing indexable legal route ${route}`);
   }
 }
 

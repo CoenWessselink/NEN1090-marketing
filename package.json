@@ -1,1 +1,18 @@
-{"name":"weldinspect-marketing","version":"1.0.0","private":true,"scripts":{"build":"node scripts/validate-build.mjs","validate":"node scripts/validate-build.mjs","test":"node scripts/validate-marketing-completion.mjs"},"devDependencies":{"sharp":"^0.34.5"}}
+{
+  "name": "weldinspect-marketing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm run prepare:seo && npm run validate && node scripts/build-release.mjs && wrangler pages functions build functions --outdir dist/_worker.js --minify --compatibility-date 2026-12-02",
+    "validate": "node scripts/validate-build.mjs && node scripts/validate-seo.mjs",
+    "test": "node scripts/validate-marketing-completion.mjs && node --test tests/marketing-proxy.test.mjs",
+    "prepare:seo": "node scripts/sitewide-seo-normalize.mjs && node scripts/update-sitemaps.mjs",
+    "validate:seo": "node scripts/validate-seo.mjs",
+    "test:browser": "node scripts/verify-website-browser.mjs && node tests/marketing-checkout.browser.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "sharp": "^0.34.5",
+    "wrangler": "4.170.0"
+  }
+}

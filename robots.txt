@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+
 Sitemap: https://weldinspectpro.com/sitemap.xml
-Sitemap: https://weldinspectpro.com/legal-sitemap.xml
+Sitemap: https://weldinspectpro.com/sitemap-nl.xml
