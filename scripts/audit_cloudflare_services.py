@@ -4,6 +4,7 @@ import os
 import re
 import urllib.error
 import urllib.request
+from urllib.parse import urlsplit
 
 DOMAIN = 'weldinspectpro.com'
 ACCOUNT = os.environ.get('CLOUDFLARE_ACCOUNT_ID', '').strip()
@@ -43,6 +44,12 @@ def main():
             'latest_deployment': {k: (p.get('canonical_deployment') or {}).get(k) for k in ('id', 'url', 'created_on')},
             'production_env_presence': {k: bool(v.get('value')) for k, v in production.get('env_vars', {}).items()
                 if k in ('API_BASE_URL', 'WELDINSPECT_API_BASE_URL', 'VITE_API_BASE_URL')}}
+        result['pages']['public_api_origins'] = {}
+        for key in ('API_BASE_URL', 'WELDINSPECT_API_BASE_URL', 'VITE_API_BASE_URL'):
+            value = (production.get('env_vars', {}).get(key) or {}).get('value', '')
+            parsed = urlsplit(value)
+            if parsed.scheme == 'https' and parsed.hostname and parsed.hostname.endswith('.azurewebsites.net'):
+                result['pages']['public_api_origins'][key] = 'https://' + parsed.hostname + parsed.path
     else:
         result['pages'] = pages
     zones = get('zones?name=' + DOMAIN)
