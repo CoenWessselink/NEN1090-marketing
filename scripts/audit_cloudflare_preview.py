@@ -8,7 +8,7 @@ import urllib.request
 
 ACCOUNT = 'f58fe559d1b5def15e9c5f964629bfe5'
 PROJECT = 'nen1090-marketing'
-DEPLOYMENT = 'a521abf5-197b-4233-b786-75ab55caefea'
+DEPLOYMENT = '4e0c0aaa-8d64-4521-a2c6-d035b21c9e96'
 EXPECTED_HEAD = '90a92970f88668aee88d930dbc5f9342c36539d1'
 TOKEN = os.environ.get('CLOUDFLARE_API_TOKEN', '').strip()
 BASE = f'accounts/{ACCOUNT}/pages/projects/{PROJECT}'
