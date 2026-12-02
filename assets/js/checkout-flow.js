@@ -52,6 +52,8 @@
   let attempt = null; // Only memory: may contain the initial password until the receipt is known.
   let busy = false;
   let disposed = false;
+  let lifecycleSequence = 0;
+  const activeRequests = new Set();
   let pollTimer;
   let pollCount = 0;
   let statusSequence = 0;
@@ -141,6 +143,7 @@
   }
   async function api(path, options = {}) {
     const controller = new AbortController();
+    activeRequests.add(controller);
     const timer = setTimeout(() => controller.abort(), 20000);
     const externalSignal = options.signal;
     const abort = () => controller.abort();
@@ -156,6 +159,7 @@
       return body;
     } finally {
       clearTimeout(timer);
+      activeRequests.delete(controller);
       externalSignal?.removeEventListener('abort', abort);
     }
   }
@@ -266,8 +270,10 @@
     panel.querySelectorAll('button').forEach((button) => { button.disabled = true; });
     feedbackText(say('Mollie checkout wordt aangemaakt…', 'Creating Mollie checkout…'));
     const currentAttempt = attempt;
+    const lifecycle = lifecycleSequence;
     try {
       const data = await api(currentAttempt.path, { method: 'POST', headers: currentAttempt.headers, body: JSON.stringify(currentAttempt.payload) });
+      if (lifecycle !== lifecycleSequence || disposed) return;
       if (!saveReceipt(data)) throw Object.assign(new Error('Receipt not retained'), { code: 'RECEIPT_NOT_RETAINED' });
       if (field('password')) field('password').value = '';
       attempt = null;
@@ -283,6 +289,7 @@
       feedbackText(say('U wordt doorgestuurd naar Mollie…', 'Redirecting you to Mollie…'));
       location.assign(checkout);
     } catch (error) {
+      if (lifecycle !== lifecycleSequence || disposed) return;
       const hasReceipt = saveReceipt(error.detail || {});
       if (hasReceipt && fields) { fields.hidden = true; fields.disabled = true; }
       const uncertain = hasReceipt || !error.httpStatus || error.httpStatus >= 500 || error.httpStatus === 429;
@@ -306,7 +313,7 @@
           clearPanel(messageFor(error), 'error'); link(say('Inloggen', 'Log in'), loginUrl());
         }
       }
-    } finally { busy = false; lock(); }
+    } finally { if (lifecycle === lifecycleSequence) { busy = false; lock(); } }
   }
   function retryConsent(name, label) {
     const wrapper = document.createElement('label'); wrapper.className = 'check';
@@ -387,7 +394,7 @@
 
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    if (busy || receipt || attempt?.uncertain || !eligible()) return;
+    if (disposed || busy || receipt || attempt?.uncertain || !eligible()) return;
     validatePassword();
     if (!form.reportValidity() || !field('accepted_terms')?.checked || !field('accepted_direct_debit')?.checked) return;
     if (!storageReady() || !crypto.randomUUID) {
@@ -397,12 +404,40 @@
     sendAttempt();
   });
   function selection(nextSeats, nextCycle) {
-    if (busy || receipt || attempt) return;
+    if (disposed || busy || receipt || attempt) return;
     seats = Math.max(1, Math.min(1000, nextSeats)); cycle = nextCycle; loadQuote();
   }
   document.querySelectorAll('[data-plan]').forEach((button) => button.addEventListener('click', () => selection(seats, button.dataset.plan === 'monthly' ? 'monthly' : 'yearly')));
   for (const [selector, getSeats] of [['[data-seat-minus]', () => seats - 1], ['[data-seat-plus]', () => seats + 1], ['[data-seat-3]', () => 3], ['[data-seat-5]', () => 5]]) document.querySelector(selector)?.addEventListener('click', () => selection(getSeats(), cycle));
-  window.addEventListener('pagehide', () => { disposed = true; quoteController?.abort(); clearTimeout(pollTimer); });
+  window.addEventListener('pagehide', () => {
+    disposed = true;
+    lifecycleSequence += 1;
+    quoteSequence += 1;
+    statusSequence += 1;
+    quoteController?.abort();
+    activeRequests.forEach(controller => controller.abort());
+    clearTimeout(pollTimer);
+    // Aborting a browser request does not prove that the server rejected it.
+    // Keep the exact key and payload in memory for an explicit, safe retry.
+    if (attempt) attempt.uncertain = true;
+    busy = false;
+    lock();
+  });
+  window.addEventListener('pageshow', (event) => {
+    if (!event.persisted || !disposed) return;
+    disposed = false;
+    if (!fields || !field('accepted_terms') || !field('accepted_direct_debit')) return;
+    if (receipt) {
+      clearPanel(say('De betaalstatus wordt opnieuw gecontroleerd…', 'Rechecking payment status…'));
+      checkStatus(true);
+    } else if (attempt?.uncertain) {
+      showUncertain({});
+    } else if (!params.get('payment_id')) {
+      // Preserve the draft, but renew the authoritative quote and its consents.
+      loadQuote();
+    }
+    lock();
+  });
   lock(); unknownPricing();
   if (!fields || !field('accepted_terms') || !field('accepted_direct_debit')) {
     clearPanel(say('Deze betaalpagina is nog niet gereed. Neem contact op om uw abonnement te bespreken.', 'This checkout page is not ready yet. Contact us about your subscription.'), 'error'); supportLink(); return;
