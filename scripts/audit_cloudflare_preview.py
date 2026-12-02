@@ -44,9 +44,13 @@ def get(path):
 
 
 def remember_env_secrets(env):
-    for item in (env or {}).values():
-        value = item.get('value') if isinstance(item, dict) else None
-        if isinstance(value, str) and len(value) >= 8:
+    for key, item in (env or {}).items():
+        if not isinstance(item, dict):
+            continue
+        value = item.get('value')
+        if key in ('NODE_VERSION', 'NPM_VERSION', 'YARN_VERSION') and item.get('type') != 'secret_text':
+            continue
+        if isinstance(value, str) and value:
             REDACT.add(value)
 
 
@@ -58,10 +62,16 @@ def scrub(value):
     if not isinstance(value, str):
         return value
     for secret in sorted(REDACT, key=len, reverse=True):
-        value = value.replace(secret, '[REDACTED]')
-    value = re.sub(r'(?i)\bBearer\s+\S+', 'Bearer [REDACTED]', value)
-    value = re.sub(r'(?i)((?:password|secret|api[_-]?key|access[_-]?token|authorization)\s*[=:]\s*)[^\s,;]+',
+        if len(secret) >= 8:
+            value = value.replace(secret, '[REDACTED]')
+        else:
+            value = re.sub(r'(?<!\w)' + re.escape(secret) + r'(?!\w)', '[REDACTED]', value)
+    value = re.sub(r'(?i)\b(Bearer|Basic)\s+\S+', r'\1 [REDACTED]', value)
+    sensitive_key = r'[\w-]*(?:password|passwd|secret|token|key|credential|connectionstring|database_url)[\w-]*|authorization'
+    value = re.sub(r'''(?i)(["']?(?:''' + sensitive_key + r''')["']?\s*[=:]\s*)(?:"[^"]*"|'[^']*'|[^\s,;]+)''',
                    r'\1[REDACTED]', value)
+    value = re.sub(r'(?i)(--(?:' + sensitive_key + r')\s+)(?:"[^"]*"|\S+)', r'\1[REDACTED]', value)
+    value = re.sub(r'(?i)([a-z][a-z0-9+.-]*://)[^/\s@]+@', r'\1[REDACTED]@', value)
     value = re.sub(r'\b(?:gh[pousr]_[A-Za-z0-9_]+|github_pat_[A-Za-z0-9_]+|(?:sk|rk)_(?:live|test)_[A-Za-z0-9_]+)\b',
                    '[REDACTED]', value)
     return value
@@ -129,22 +139,28 @@ def main():
     else:
         report['deployment'] = deployment
 
-    logs = get(ALLOWED_PATHS[2])
+    logs = get(ALLOWED_PATHS[2]) if project['available'] and deployment['available'] else {
+        'available': False, 'reason': 'SECRET_METADATA_UNAVAILABLE'}
+    logs_complete = False
     if logs['available']:
         result = logs.get('result') or {}
         rows = result.get('data') or []
         indexed = list(enumerate(rows))
         selected = indexed if len(indexed) <= 600 else indexed[:100] + indexed[-500:]
+        clean_lines = [{'index': index, 'ts': row.get('ts'), 'line': scrub(str(row.get('line', '')))}
+                       for index, row in selected]
+        line_truncations = sum(len(row['line']) > 4000 for row in clean_lines)
+        logs_complete = result.get('total') == len(rows) and len(rows) == len(selected) and not line_truncations
         report['build_logs'] = {
             'available': True, 'total': result.get('total'), 'returned': len(rows),
             'includes_container_logs': result.get('includes_container_logs'),
-            'omitted_lines': len(rows) - len(selected),
-            'lines': [{'index': index, 'ts': row.get('ts'), 'line': str(row.get('line', ''))[:4000]}
-                      for index, row in selected]
+            'omitted_lines': len(rows) - len(selected), 'truncated_lines': line_truncations,
+            'output_complete': logs_complete,
+            'lines': [{**row, 'line': row['line'][:4000]} for row in clean_lines]
         }
     else:
         report['build_logs'] = logs
-    report['audit_complete'] = project['available'] and deployment['available'] and logs['available'] and identity_matches
+    report['audit_complete'] = project['available'] and deployment['available'] and logs['available'] and identity_matches and logs_complete
     print(json.dumps(scrub(report), indent=2))
     return 0 if report['audit_complete'] else 1
 
