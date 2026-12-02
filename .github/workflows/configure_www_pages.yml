@@ -1,0 +1,43 @@
+name: Configure only www WeldInspectPro Pages binding
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize]
+    paths:
+      - .github/workflows/configure_www_pages.yml
+      - scripts/configure-www-pages.mjs
+
+permissions:
+  contents: read
+
+concurrency:
+  group: configure-www-weldinspectpro-pages
+  cancel-in-progress: false
+
+jobs:
+  configure-www-binding:
+    if: github.event.pull_request.head.repo.full_name == 'CoenWessselink/NEN1090-marketing' && github.head_ref == 'codex/configure-www-pages-20261202'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Confirm account, active zone and apex before attaching only www
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: node scripts/configure-www-pages.mjs
+      - name: Preserve the sanitized configuration result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: www-pages-configuration-result
+          path: www-pages-result.json
+          if-no-files-found: warn
+          retention-days: 7
