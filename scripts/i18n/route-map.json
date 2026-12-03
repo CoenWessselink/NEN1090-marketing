@@ -1,0 +1,2032 @@
+{
+  "/demo": {
+    "en": "/demo",
+    "nl": "/nl/demo",
+    "de": "/de/demo"
+  },
+  "/nl/demo": {
+    "en": "/demo",
+    "nl": "/nl/demo",
+    "de": "/de/demo"
+  },
+  "/de/demo": {
+    "en": "/demo",
+    "nl": "/nl/demo",
+    "de": "/de/demo"
+  },
+  "/trial": {
+    "en": "/trial",
+    "nl": "/nl/trial",
+    "de": "/de/trial"
+  },
+  "/nl/trial": {
+    "en": "/trial",
+    "nl": "/nl/trial",
+    "de": "/de/trial"
+  },
+  "/de/trial": {
+    "en": "/trial",
+    "nl": "/nl/trial",
+    "de": "/de/trial"
+  },
+  "/": {
+    "en": "/",
+    "nl": "/nl/",
+    "de": "/de/"
+  },
+  "/nl": {
+    "en": "/",
+    "nl": "/nl/",
+    "de": "/de/"
+  },
+  "/de": {
+    "en": "/",
+    "nl": "/nl/",
+    "de": "/de/"
+  },
+  "/contact": {
+    "en": "/contact",
+    "nl": "/nl/contact",
+    "de": "/de/contact"
+  },
+  "/nl/contact": {
+    "en": "/contact",
+    "nl": "/nl/contact",
+    "de": "/de/contact"
+  },
+  "/de/contact": {
+    "en": "/contact",
+    "nl": "/nl/contact",
+    "de": "/de/contact"
+  },
+  "/pricing": {
+    "en": "/pricing",
+    "nl": "/nl/prijzen",
+    "de": "/de/pricing"
+  },
+  "/nl/prijzen": {
+    "en": "/pricing",
+    "nl": "/nl/prijzen",
+    "de": "/de/pricing"
+  },
+  "/de/pricing": {
+    "en": "/pricing",
+    "nl": "/nl/prijzen",
+    "de": "/de/pricing"
+  },
+  "/en-1090": {
+    "en": "/en-1090",
+    "nl": "/nl/en-1090",
+    "de": "/de/en-1090"
+  },
+  "/nl/en-1090": {
+    "en": "/en-1090",
+    "nl": "/nl/en-1090",
+    "de": "/de/en-1090"
+  },
+  "/de/en-1090": {
+    "en": "/en-1090",
+    "nl": "/nl/en-1090",
+    "de": "/de/en-1090"
+  },
+  "/reports": {
+    "en": "/reports",
+    "nl": "/nl/reports",
+    "de": "/de/reports"
+  },
+  "/nl/reports": {
+    "en": "/reports",
+    "nl": "/nl/reports",
+    "de": "/de/reports"
+  },
+  "/de/reports": {
+    "en": "/reports",
+    "nl": "/nl/reports",
+    "de": "/de/reports"
+  },
+  "/iso-3834": {
+    "en": "/iso-3834",
+    "nl": "/nl/iso-3834",
+    "de": "/de/iso-3834"
+  },
+  "/nl/iso-3834": {
+    "en": "/iso-3834",
+    "nl": "/nl/iso-3834",
+    "de": "/de/iso-3834"
+  },
+  "/de/iso-3834": {
+    "en": "/iso-3834",
+    "nl": "/nl/iso-3834",
+    "de": "/de/iso-3834"
+  },
+  "/checkout": {
+    "en": "/checkout",
+    "nl": "/nl/checkout",
+    "de": "/de/checkout"
+  },
+  "/nl/checkout": {
+    "en": "/checkout",
+    "nl": "/nl/checkout",
+    "de": "/de/checkout"
+  },
+  "/de/checkout": {
+    "en": "/checkout",
+    "nl": "/nl/checkout",
+    "de": "/de/checkout"
+  },
+  "/iso-9712": {
+    "en": "/iso-9712",
+    "nl": "/nl/iso-9712",
+    "de": "/de/iso-9712"
+  },
+  "/nl/iso-9712": {
+    "en": "/iso-9712",
+    "nl": "/nl/iso-9712",
+    "de": "/de/iso-9712"
+  },
+  "/de/iso-9712": {
+    "en": "/iso-9712",
+    "nl": "/nl/iso-9712",
+    "de": "/de/iso-9712"
+  },
+  "/security": {
+    "en": "/security",
+    "nl": "/nl/security",
+    "de": "/de/security"
+  },
+  "/nl/security": {
+    "en": "/security",
+    "nl": "/nl/security",
+    "de": "/de/security"
+  },
+  "/de/security": {
+    "en": "/security",
+    "nl": "/nl/security",
+    "de": "/de/security"
+  },
+  "/platform": {
+    "en": "/platform",
+    "nl": "/nl/platform",
+    "de": "/de/platform"
+  },
+  "/nl/platform": {
+    "en": "/platform",
+    "nl": "/nl/platform",
+    "de": "/de/platform"
+  },
+  "/de/platform": {
+    "en": "/platform",
+    "nl": "/nl/platform",
+    "de": "/de/platform"
+  },
+  "/iso-5817": {
+    "en": "/iso-5817",
+    "nl": "/nl/iso-5817",
+    "de": "/de/iso-5817"
+  },
+  "/nl/iso-5817": {
+    "en": "/iso-5817",
+    "nl": "/nl/iso-5817",
+    "de": "/de/iso-5817"
+  },
+  "/de/iso-5817": {
+    "en": "/iso-5817",
+    "nl": "/nl/iso-5817",
+    "de": "/de/iso-5817"
+  },
+  "/en-10204": {
+    "en": "/en-10204",
+    "nl": "/nl/en-10204",
+    "de": "/de/en-10204"
+  },
+  "/nl/en-10204": {
+    "en": "/en-10204",
+    "nl": "/nl/en-10204",
+    "de": "/de/en-10204"
+  },
+  "/de/en-10204": {
+    "en": "/en-10204",
+    "nl": "/nl/en-10204",
+    "de": "/de/en-10204"
+  },
+  "/resources": {
+    "en": "/resources",
+    "nl": "/nl/blog/",
+    "de": "/de/resources"
+  },
+  "/nl/blog": {
+    "en": "/resources",
+    "nl": "/nl/blog/",
+    "de": "/de/resources"
+  },
+  "/de/resources": {
+    "en": "/resources",
+    "nl": "/nl/blog/",
+    "de": "/de/resources"
+  },
+  "/en-1090-3": {
+    "en": "/en-1090-3",
+    "nl": "/nl/en-1090-3",
+    "de": "/de/en-1090-3"
+  },
+  "/nl/en-1090-3": {
+    "en": "/en-1090-3",
+    "nl": "/nl/en-1090-3",
+    "de": "/de/en-1090-3"
+  },
+  "/de/en-1090-3": {
+    "en": "/en-1090-3",
+    "nl": "/nl/en-1090-3",
+    "de": "/de/en-1090-3"
+  },
+  "/iso-17637": {
+    "en": "/iso-17637",
+    "nl": "/nl/iso-17637",
+    "de": "/de/iso-17637"
+  },
+  "/nl/iso-17637": {
+    "en": "/iso-17637",
+    "nl": "/nl/iso-17637",
+    "de": "/de/iso-17637"
+  },
+  "/de/iso-17637": {
+    "en": "/iso-17637",
+    "nl": "/nl/iso-17637",
+    "de": "/de/iso-17637"
+  },
+  "/iso-17635": {
+    "en": "/iso-17635",
+    "nl": "/nl/iso-17635",
+    "de": "/de/iso-17635"
+  },
+  "/nl/iso-17635": {
+    "en": "/iso-17635",
+    "nl": "/nl/iso-17635",
+    "de": "/de/iso-17635"
+  },
+  "/de/iso-17635": {
+    "en": "/iso-17635",
+    "nl": "/nl/iso-17635",
+    "de": "/de/iso-17635"
+  },
+  "/standards": {
+    "en": "/standards",
+    "nl": "/nl/standards",
+    "de": "/de/standards"
+  },
+  "/nl/standards": {
+    "en": "/standards",
+    "nl": "/nl/standards",
+    "de": "/de/standards"
+  },
+  "/de/standards": {
+    "en": "/standards",
+    "nl": "/nl/standards",
+    "de": "/de/standards"
+  },
+  "/en-1090-1": {
+    "en": "/en-1090-1",
+    "nl": "/nl/en-1090-1",
+    "de": "/de/en-1090-1"
+  },
+  "/nl/en-1090-1": {
+    "en": "/en-1090-1",
+    "nl": "/nl/en-1090-1",
+    "de": "/de/en-1090-1"
+  },
+  "/de/en-1090-1": {
+    "en": "/en-1090-1",
+    "nl": "/nl/en-1090-1",
+    "de": "/de/en-1090-1"
+  },
+  "/en-1090-2": {
+    "en": "/en-1090-2",
+    "nl": "/nl/en-1090-2",
+    "de": "/de/en-1090-2"
+  },
+  "/nl/en-1090-2": {
+    "en": "/en-1090-2",
+    "nl": "/nl/en-1090-2",
+    "de": "/de/en-1090-2"
+  },
+  "/de/en-1090-2": {
+    "en": "/en-1090-2",
+    "nl": "/nl/en-1090-2",
+    "de": "/de/en-1090-2"
+  },
+  "/use-cases": {
+    "en": "/use-cases",
+    "nl": "/nl/use-cases",
+    "de": "/de/use-cases"
+  },
+  "/nl/use-cases": {
+    "en": "/use-cases",
+    "nl": "/nl/use-cases",
+    "de": "/de/use-cases"
+  },
+  "/de/use-cases": {
+    "en": "/use-cases",
+    "nl": "/nl/use-cases",
+    "de": "/de/use-cases"
+  },
+  "/iso-14731": {
+    "en": "/iso-14731",
+    "nl": "/nl/iso-14731",
+    "de": "/de/iso-14731"
+  },
+  "/nl/iso-14731": {
+    "en": "/iso-14731",
+    "nl": "/nl/iso-14731",
+    "de": "/de/iso-14731"
+  },
+  "/de/iso-14731": {
+    "en": "/iso-14731",
+    "nl": "/nl/iso-14731",
+    "de": "/de/iso-14731"
+  },
+  "/iso-15609": {
+    "en": "/iso-15609",
+    "nl": "/nl/iso-15609",
+    "de": "/de/iso-15609"
+  },
+  "/nl/iso-15609": {
+    "en": "/iso-15609",
+    "nl": "/nl/iso-15609",
+    "de": "/de/iso-15609"
+  },
+  "/de/iso-15609": {
+    "en": "/iso-15609",
+    "nl": "/nl/iso-15609",
+    "de": "/de/iso-15609"
+  },
+  "/iso-3834-4": {
+    "en": "/iso-3834-4",
+    "nl": "/nl/iso-3834-4",
+    "de": "/de/iso-3834-4"
+  },
+  "/nl/iso-3834-4": {
+    "en": "/iso-3834-4",
+    "nl": "/nl/iso-3834-4",
+    "de": "/de/iso-3834-4"
+  },
+  "/de/iso-3834-4": {
+    "en": "/iso-3834-4",
+    "nl": "/nl/iso-3834-4",
+    "de": "/de/iso-3834-4"
+  },
+  "/iso-3834-2": {
+    "en": "/iso-3834-2",
+    "nl": "/nl/iso-3834-2",
+    "de": "/de/iso-3834-2"
+  },
+  "/nl/iso-3834-2": {
+    "en": "/iso-3834-2",
+    "nl": "/nl/iso-3834-2",
+    "de": "/de/iso-3834-2"
+  },
+  "/de/iso-3834-2": {
+    "en": "/iso-3834-2",
+    "nl": "/nl/iso-3834-2",
+    "de": "/de/iso-3834-2"
+  },
+  "/iso-3834-3": {
+    "en": "/iso-3834-3",
+    "nl": "/nl/iso-3834-3",
+    "de": "/de/iso-3834-3"
+  },
+  "/nl/iso-3834-3": {
+    "en": "/iso-3834-3",
+    "nl": "/nl/iso-3834-3",
+    "de": "/de/iso-3834-3"
+  },
+  "/de/iso-3834-3": {
+    "en": "/iso-3834-3",
+    "nl": "/nl/iso-3834-3",
+    "de": "/de/iso-3834-3"
+  },
+  "/iso-9606-1": {
+    "en": "/iso-9606-1",
+    "nl": "/nl/iso-9606-1",
+    "de": "/de/iso-9606-1"
+  },
+  "/nl/iso-9606-1": {
+    "en": "/iso-9606-1",
+    "nl": "/nl/iso-9606-1",
+    "de": "/de/iso-9606-1"
+  },
+  "/de/iso-9606-1": {
+    "en": "/iso-9606-1",
+    "nl": "/nl/iso-9606-1",
+    "de": "/de/iso-9606-1"
+  },
+  "/inspections": {
+    "en": "/inspections",
+    "nl": "/nl/inspections",
+    "de": "/de/inspections"
+  },
+  "/nl/inspections": {
+    "en": "/inspections",
+    "nl": "/nl/inspections",
+    "de": "/de/inspections"
+  },
+  "/de/inspections": {
+    "en": "/inspections",
+    "nl": "/nl/inspections",
+    "de": "/de/inspections"
+  },
+  "/iso-15614-1": {
+    "en": "/iso-15614-1",
+    "nl": "/nl/iso-15614-1",
+    "de": "/de/iso-15614-1"
+  },
+  "/nl/iso-15614-1": {
+    "en": "/iso-15614-1",
+    "nl": "/nl/iso-15614-1",
+    "de": "/de/iso-15614-1"
+  },
+  "/de/iso-15614-1": {
+    "en": "/iso-15614-1",
+    "nl": "/nl/iso-15614-1",
+    "de": "/de/iso-15614-1"
+  },
+  "/case-studies": {
+    "en": "/case-studies",
+    "nl": "/nl/case-studies",
+    "de": "/de/case-studies"
+  },
+  "/nl/case-studies": {
+    "en": "/case-studies",
+    "nl": "/nl/case-studies",
+    "de": "/de/case-studies"
+  },
+  "/de/case-studies": {
+    "en": "/case-studies",
+    "nl": "/nl/case-studies",
+    "de": "/de/case-studies"
+  },
+  "/en-1090-software": {
+    "en": "/en-1090-software",
+    "nl": "/nl/en-1090-software",
+    "de": "/de/en-1090-software"
+  },
+  "/nl/en-1090-software": {
+    "en": "/en-1090-software",
+    "nl": "/nl/en-1090-software",
+    "de": "/de/en-1090-software"
+  },
+  "/de/en-1090-software": {
+    "en": "/en-1090-software",
+    "nl": "/nl/en-1090-software",
+    "de": "/de/en-1090-software"
+  },
+  "/welding-standards": {
+    "en": "/welding-standards",
+    "nl": "/nl/welding-standards",
+    "de": "/de/welding-standards"
+  },
+  "/nl/welding-standards": {
+    "en": "/welding-standards",
+    "nl": "/nl/welding-standards",
+    "de": "/de/welding-standards"
+  },
+  "/de/welding-standards": {
+    "en": "/welding-standards",
+    "nl": "/nl/welding-standards",
+    "de": "/de/welding-standards"
+  },
+  "/wps-wpqr-software": {
+    "en": "/wps-wpqr-software",
+    "nl": "/nl/wps-wpqr-software",
+    "de": "/de/wps-wpqr-software"
+  },
+  "/nl/wps-wpqr-software": {
+    "en": "/wps-wpqr-software",
+    "nl": "/nl/wps-wpqr-software",
+    "de": "/de/wps-wpqr-software"
+  },
+  "/de/wps-wpqr-software": {
+    "en": "/wps-wpqr-software",
+    "nl": "/nl/wps-wpqr-software",
+    "de": "/de/wps-wpqr-software"
+  },
+  "/welding-compliance": {
+    "en": "/welding-compliance",
+    "nl": "/nl/welding-compliance",
+    "de": "/de/welding-compliance"
+  },
+  "/nl/welding-compliance": {
+    "en": "/welding-compliance",
+    "nl": "/nl/welding-compliance",
+    "de": "/de/welding-compliance"
+  },
+  "/de/welding-compliance": {
+    "en": "/welding-compliance",
+    "nl": "/nl/welding-compliance",
+    "de": "/de/welding-compliance"
+  },
+  "/weld-inspection-app": {
+    "en": "/weld-inspection-app",
+    "nl": "/nl/las-controle-app",
+    "de": "/de/weld-inspection-app"
+  },
+  "/nl/las-controle-app": {
+    "en": "/weld-inspection-app",
+    "nl": "/nl/las-controle-app",
+    "de": "/de/weld-inspection-app"
+  },
+  "/de/weld-inspection-app": {
+    "en": "/weld-inspection-app",
+    "nl": "/nl/las-controle-app",
+    "de": "/de/weld-inspection-app"
+  },
+  "/ce-dossier-software": {
+    "en": "/ce-dossier-software",
+    "nl": "/nl/ce-dossier-software",
+    "de": "/de/ce-dossier-software"
+  },
+  "/nl/ce-dossier-software": {
+    "en": "/ce-dossier-software",
+    "nl": "/nl/ce-dossier-software",
+    "de": "/de/ce-dossier-software"
+  },
+  "/de/ce-dossier-software": {
+    "en": "/ce-dossier-software",
+    "nl": "/nl/ce-dossier-software",
+    "de": "/de/ce-dossier-software"
+  },
+  "/inspection-reporting": {
+    "en": "/inspection-reporting",
+    "nl": "/nl/inspection-reporting",
+    "de": "/de/inspection-reporting"
+  },
+  "/nl/inspection-reporting": {
+    "en": "/inspection-reporting",
+    "nl": "/nl/inspection-reporting",
+    "de": "/de/inspection-reporting"
+  },
+  "/de/inspection-reporting": {
+    "en": "/inspection-reporting",
+    "nl": "/nl/inspection-reporting",
+    "de": "/de/inspection-reporting"
+  },
+  "/weld-inspection-tools": {
+    "en": "/weld-inspection-tools",
+    "nl": "/nl/weld-inspection-tools",
+    "de": "/de/weld-inspection-tools"
+  },
+  "/nl/weld-inspection-tools": {
+    "en": "/weld-inspection-tools",
+    "nl": "/nl/weld-inspection-tools",
+    "de": "/de/weld-inspection-tools"
+  },
+  "/de/weld-inspection-tools": {
+    "en": "/weld-inspection-tools",
+    "nl": "/nl/weld-inspection-tools",
+    "de": "/de/weld-inspection-tools"
+  },
+  "/qa-qc-software-welding": {
+    "en": "/qa-qc-software-welding",
+    "nl": "/nl/kwaliteitscontrole-staalbouw",
+    "de": "/de/qa-qc-software-welding"
+  },
+  "/nl/kwaliteitscontrole-staalbouw": {
+    "en": "/qa-qc-software-welding",
+    "nl": "/nl/kwaliteitscontrole-staalbouw",
+    "de": "/de/qa-qc-software-welding"
+  },
+  "/de/qa-qc-software-welding": {
+    "en": "/qa-qc-software-welding",
+    "nl": "/nl/kwaliteitscontrole-staalbouw",
+    "de": "/de/qa-qc-software-welding"
+  },
+  "/weld-inspection-software": {
+    "en": "/weld-inspection-software",
+    "nl": "/nl/lasinspectie-software",
+    "de": "/de/weld-inspection-software"
+  },
+  "/nl/lasinspectie-software": {
+    "en": "/weld-inspection-software",
+    "nl": "/nl/lasinspectie-software",
+    "de": "/de/weld-inspection-software"
+  },
+  "/de/weld-inspection-software": {
+    "en": "/weld-inspection-software",
+    "nl": "/nl/lasinspectie-software",
+    "de": "/de/weld-inspection-software"
+  },
+  "/welding-inspection-checklist": {
+    "en": "/welding-inspection-checklist",
+    "nl": "/nl/lasinspectie-checklist",
+    "de": "/de/welding-inspection-checklist"
+  },
+  "/nl/lasinspectie-checklist": {
+    "en": "/welding-inspection-checklist",
+    "nl": "/nl/lasinspectie-checklist",
+    "de": "/de/welding-inspection-checklist"
+  },
+  "/de/welding-inspection-checklist": {
+    "en": "/welding-inspection-checklist",
+    "nl": "/nl/lasinspectie-checklist",
+    "de": "/de/welding-inspection-checklist"
+  },
+  "/case-studies/tasche-staalbouw": {
+    "en": "/case-studies/tasche-staalbouw",
+    "nl": "/nl/case-studies/tasche-staalbouw",
+    "de": "/de/case-studies/tasche-staalbouw"
+  },
+  "/nl/case-studies/tasche-staalbouw": {
+    "en": "/case-studies/tasche-staalbouw",
+    "nl": "/nl/case-studies/tasche-staalbouw",
+    "de": "/de/case-studies/tasche-staalbouw"
+  },
+  "/de/case-studies/tasche-staalbouw": {
+    "en": "/case-studies/tasche-staalbouw",
+    "nl": "/nl/case-studies/tasche-staalbouw",
+    "de": "/de/case-studies/tasche-staalbouw"
+  },
+  "/wps-wpq-documentation-software": {
+    "en": "/wps-wpq-documentation-software",
+    "nl": "/nl/wps-wpq-documentatie",
+    "de": "/de/wps-wpq-documentation-software"
+  },
+  "/nl/wps-wpq-documentatie": {
+    "en": "/wps-wpq-documentation-software",
+    "nl": "/nl/wps-wpq-documentatie",
+    "de": "/de/wps-wpq-documentation-software"
+  },
+  "/de/wps-wpq-documentation-software": {
+    "en": "/wps-wpq-documentation-software",
+    "nl": "/nl/wps-wpq-documentatie",
+    "de": "/de/wps-wpq-documentation-software"
+  },
+  "/material-traceability-software": {
+    "en": "/material-traceability-software",
+    "nl": "/nl/materiaaltraceerbaarheid",
+    "de": "/de/material-traceability-software"
+  },
+  "/nl/materiaaltraceerbaarheid": {
+    "en": "/material-traceability-software",
+    "nl": "/nl/materiaaltraceerbaarheid",
+    "de": "/de/material-traceability-software"
+  },
+  "/de/material-traceability-software": {
+    "en": "/material-traceability-software",
+    "nl": "/nl/materiaaltraceerbaarheid",
+    "de": "/de/material-traceability-software"
+  },
+  "/resources/what-is-a-ce-dossier": {
+    "en": "/resources/what-is-a-ce-dossier",
+    "nl": "/nl/blog/wat-is-een-ce-dossier",
+    "de": "/de/resources/what-is-a-ce-dossier"
+  },
+  "/nl/blog/wat-is-een-ce-dossier": {
+    "en": "/resources/what-is-a-ce-dossier",
+    "nl": "/nl/blog/wat-is-een-ce-dossier",
+    "de": "/de/resources/what-is-a-ce-dossier"
+  },
+  "/de/resources/what-is-a-ce-dossier": {
+    "en": "/resources/what-is-a-ce-dossier",
+    "nl": "/nl/blog/wat-is-een-ce-dossier",
+    "de": "/de/resources/what-is-a-ce-dossier"
+  },
+  "/resources/wps-vs-wpq-explained": {
+    "en": "/resources/wps-vs-wpq-explained",
+    "nl": "/nl/blog/verschil-tussen-wps-en-wpq",
+    "de": "/de/resources/wps-vs-wpq-explained"
+  },
+  "/nl/blog/verschil-tussen-wps-en-wpq": {
+    "en": "/resources/wps-vs-wpq-explained",
+    "nl": "/nl/blog/verschil-tussen-wps-en-wpq",
+    "de": "/de/resources/wps-vs-wpq-explained"
+  },
+  "/de/resources/wps-vs-wpq-explained": {
+    "en": "/resources/wps-vs-wpq-explained",
+    "nl": "/nl/blog/verschil-tussen-wps-en-wpq",
+    "de": "/de/resources/wps-vs-wpq-explained"
+  },
+  "/weld-inspection-report-software": {
+    "en": "/weld-inspection-report-software",
+    "nl": "/nl/lasinspectie-rapportage",
+    "de": "/de/weld-inspection-report-software"
+  },
+  "/nl/lasinspectie-rapportage": {
+    "en": "/weld-inspection-report-software",
+    "nl": "/nl/lasinspectie-rapportage",
+    "de": "/de/weld-inspection-report-software"
+  },
+  "/de/weld-inspection-report-software": {
+    "en": "/weld-inspection-report-software",
+    "nl": "/nl/lasinspectie-rapportage",
+    "de": "/de/weld-inspection-report-software"
+  },
+  "/resources/open-actions-in-qa-qc": {
+    "en": "/resources/open-actions-in-qa-qc",
+    "nl": "/nl/blog/open-punten-in-kwaliteitscontrole",
+    "de": "/de/resources/open-actions-in-qa-qc"
+  },
+  "/nl/blog/open-punten-in-kwaliteitscontrole": {
+    "en": "/resources/open-actions-in-qa-qc",
+    "nl": "/nl/blog/open-punten-in-kwaliteitscontrole",
+    "de": "/de/resources/open-actions-in-qa-qc"
+  },
+  "/de/resources/open-actions-in-qa-qc": {
+    "en": "/resources/open-actions-in-qa-qc",
+    "nl": "/nl/blog/open-punten-in-kwaliteitscontrole",
+    "de": "/de/resources/open-actions-in-qa-qc"
+  },
+  "/resources/weld-inspection-documents": {
+    "en": "/resources/weld-inspection-documents",
+    "nl": "/nl/blog/documenten-bij-lasinspectie",
+    "de": "/de/resources/weld-inspection-documents"
+  },
+  "/nl/blog/documenten-bij-lasinspectie": {
+    "en": "/resources/weld-inspection-documents",
+    "nl": "/nl/blog/documenten-bij-lasinspectie",
+    "de": "/de/resources/weld-inspection-documents"
+  },
+  "/de/resources/weld-inspection-documents": {
+    "en": "/resources/weld-inspection-documents",
+    "nl": "/nl/blog/documenten-bij-lasinspectie",
+    "de": "/de/resources/weld-inspection-documents"
+  },
+  "/steel-construction-documentation-software": {
+    "en": "/steel-construction-documentation-software",
+    "nl": "/nl/projectdocumentatie-staalbouw",
+    "de": "/de/steel-construction-documentation-software"
+  },
+  "/nl/projectdocumentatie-staalbouw": {
+    "en": "/steel-construction-documentation-software",
+    "nl": "/nl/projectdocumentatie-staalbouw",
+    "de": "/de/steel-construction-documentation-software"
+  },
+  "/de/steel-construction-documentation-software": {
+    "en": "/steel-construction-documentation-software",
+    "nl": "/nl/projectdocumentatie-staalbouw",
+    "de": "/de/steel-construction-documentation-software"
+  },
+  "/resources/digital-weld-inspection-records": {
+    "en": "/resources/digital-weld-inspection-records",
+    "nl": "/nl/blog/lasinspecties-digitaal-vastleggen",
+    "de": "/de/resources/digital-weld-inspection-records"
+  },
+  "/nl/blog/lasinspecties-digitaal-vastleggen": {
+    "en": "/resources/digital-weld-inspection-records",
+    "nl": "/nl/blog/lasinspecties-digitaal-vastleggen",
+    "de": "/de/resources/digital-weld-inspection-records"
+  },
+  "/de/resources/digital-weld-inspection-records": {
+    "en": "/resources/digital-weld-inspection-records",
+    "nl": "/nl/blog/lasinspecties-digitaal-vastleggen",
+    "de": "/de/resources/digital-weld-inspection-records"
+  },
+  "/resources/en-1090-documentation-checklist": {
+    "en": "/resources/en-1090-documentation-checklist",
+    "nl": "/nl/blog/en-1090-documentatie-checklist",
+    "de": "/de/resources/en-1090-documentation-checklist"
+  },
+  "/nl/blog/en-1090-documentatie-checklist": {
+    "en": "/resources/en-1090-documentation-checklist",
+    "nl": "/nl/blog/en-1090-documentatie-checklist",
+    "de": "/de/resources/en-1090-documentation-checklist"
+  },
+  "/de/resources/en-1090-documentation-checklist": {
+    "en": "/resources/en-1090-documentation-checklist",
+    "nl": "/nl/blog/en-1090-documentatie-checklist",
+    "de": "/de/resources/en-1090-documentation-checklist"
+  },
+  "/resources/material-traceability-explained": {
+    "en": "/resources/material-traceability-explained",
+    "nl": "/nl/blog/materiaaltraceerbaarheid-uitgelegd",
+    "de": "/de/resources/material-traceability-explained"
+  },
+  "/nl/blog/materiaaltraceerbaarheid-uitgelegd": {
+    "en": "/resources/material-traceability-explained",
+    "nl": "/nl/blog/materiaaltraceerbaarheid-uitgelegd",
+    "de": "/de/resources/material-traceability-explained"
+  },
+  "/de/resources/material-traceability-explained": {
+    "en": "/resources/material-traceability-explained",
+    "nl": "/nl/blog/materiaaltraceerbaarheid-uitgelegd",
+    "de": "/de/resources/material-traceability-explained"
+  },
+  "/resources/reporting-during-project-execution": {
+    "en": "/resources/reporting-during-project-execution",
+    "nl": "/nl/blog/rapportage-tijdens-uitvoering",
+    "de": "/de/resources/reporting-during-project-execution"
+  },
+  "/nl/blog/rapportage-tijdens-uitvoering": {
+    "en": "/resources/reporting-during-project-execution",
+    "nl": "/nl/blog/rapportage-tijdens-uitvoering",
+    "de": "/de/resources/reporting-during-project-execution"
+  },
+  "/de/resources/reporting-during-project-execution": {
+    "en": "/resources/reporting-during-project-execution",
+    "nl": "/nl/blog/rapportage-tijdens-uitvoering",
+    "de": "/de/resources/reporting-during-project-execution"
+  },
+  "/resources/combining-wps-inspections-and-ce-dossier": {
+    "en": "/resources/combining-wps-inspections-and-ce-dossier",
+    "nl": "/nl/blog/wps-inspecties-en-ce-dossier-combineren",
+    "de": "/de/resources/combining-wps-inspections-and-ce-dossier"
+  },
+  "/nl/blog/wps-inspecties-en-ce-dossier-combineren": {
+    "en": "/resources/combining-wps-inspections-and-ce-dossier",
+    "nl": "/nl/blog/wps-inspecties-en-ce-dossier-combineren",
+    "de": "/de/resources/combining-wps-inspections-and-ce-dossier"
+  },
+  "/de/resources/combining-wps-inspections-and-ce-dossier": {
+    "en": "/resources/combining-wps-inspections-and-ce-dossier",
+    "nl": "/nl/blog/wps-inspecties-en-ce-dossier-combineren",
+    "de": "/de/resources/combining-wps-inspections-and-ce-dossier"
+  },
+  "/resources/linking-inspection-photos-to-weld-records": {
+    "en": "/resources/linking-inspection-photos-to-weld-records",
+    "nl": "/nl/blog/inspectiefotos-koppelen-aan-lasrecords",
+    "de": "/de/resources/linking-inspection-photos-to-weld-records"
+  },
+  "/nl/blog/inspectiefotos-koppelen-aan-lasrecords": {
+    "en": "/resources/linking-inspection-photos-to-weld-records",
+    "nl": "/nl/blog/inspectiefotos-koppelen-aan-lasrecords",
+    "de": "/de/resources/linking-inspection-photos-to-weld-records"
+  },
+  "/de/resources/linking-inspection-photos-to-weld-records": {
+    "en": "/resources/linking-inspection-photos-to-weld-records",
+    "nl": "/nl/blog/inspectiefotos-koppelen-aan-lasrecords",
+    "de": "/de/resources/linking-inspection-photos-to-weld-records"
+  },
+  "/resources/preventing-dossier-stress-before-handover": {
+    "en": "/resources/preventing-dossier-stress-before-handover",
+    "nl": "/nl/blog/dossierstress-voorkomen-bij-oplevering",
+    "de": "/de/resources/preventing-dossier-stress-before-handover"
+  },
+  "/nl/blog/dossierstress-voorkomen-bij-oplevering": {
+    "en": "/resources/preventing-dossier-stress-before-handover",
+    "nl": "/nl/blog/dossierstress-voorkomen-bij-oplevering",
+    "de": "/de/resources/preventing-dossier-stress-before-handover"
+  },
+  "/de/resources/preventing-dossier-stress-before-handover": {
+    "en": "/resources/preventing-dossier-stress-before-handover",
+    "nl": "/nl/blog/dossierstress-voorkomen-bij-oplevering",
+    "de": "/de/resources/preventing-dossier-stress-before-handover"
+  },
+  "/resources/why-spreadsheets-fall-short-for-weld-documentation": {
+    "en": "/resources/why-spreadsheets-fall-short-for-weld-documentation",
+    "nl": "/nl/blog/waarom-spreadsheets-tekortschieten-bij-lasdocumentatie",
+    "de": "/de/resources/why-spreadsheets-fall-short-for-weld-documentation"
+  },
+  "/nl/blog/waarom-spreadsheets-tekortschieten-bij-lasdocumentatie": {
+    "en": "/resources/why-spreadsheets-fall-short-for-weld-documentation",
+    "nl": "/nl/blog/waarom-spreadsheets-tekortschieten-bij-lasdocumentatie",
+    "de": "/de/resources/why-spreadsheets-fall-short-for-weld-documentation"
+  },
+  "/de/resources/why-spreadsheets-fall-short-for-weld-documentation": {
+    "en": "/resources/why-spreadsheets-fall-short-for-weld-documentation",
+    "nl": "/nl/blog/waarom-spreadsheets-tekortschieten-bij-lasdocumentatie",
+    "de": "/de/resources/why-spreadsheets-fall-short-for-weld-documentation"
+  },
+  "/nl/gidsen": {
+    "nl": "/nl/gidsen/",
+    "en": "/en/gidsen",
+    "de": "/de/gidsen"
+  },
+  "/en/gidsen": {
+    "nl": "/nl/gidsen/",
+    "en": "/en/gidsen",
+    "de": "/de/gidsen"
+  },
+  "/de/gidsen": {
+    "nl": "/nl/gidsen/",
+    "en": "/en/gidsen",
+    "de": "/de/gidsen"
+  },
+  "/nl/exc2-software": {
+    "nl": "/nl/exc2-software",
+    "en": "/en/exc2-software",
+    "de": "/de/exc2-software"
+  },
+  "/en/exc2-software": {
+    "nl": "/nl/exc2-software",
+    "en": "/en/exc2-software",
+    "de": "/de/exc2-software"
+  },
+  "/de/exc2-software": {
+    "nl": "/nl/exc2-software",
+    "en": "/en/exc2-software",
+    "de": "/de/exc2-software"
+  },
+  "/nl/en-1090-eisen": {
+    "nl": "/nl/en-1090-eisen",
+    "en": "/en/en-1090-eisen",
+    "de": "/de/en-1090-eisen"
+  },
+  "/en/en-1090-eisen": {
+    "nl": "/nl/en-1090-eisen",
+    "en": "/en/en-1090-eisen",
+    "de": "/de/en-1090-eisen"
+  },
+  "/de/en-1090-eisen": {
+    "nl": "/nl/en-1090-eisen",
+    "en": "/en/en-1090-eisen",
+    "de": "/de/en-1090-eisen"
+  },
+  "/nl/wps-wpq-beheer": {
+    "nl": "/nl/wps-wpq-beheer",
+    "en": "/en/wps-wpq-beheer",
+    "de": "/de/wps-wpq-beheer"
+  },
+  "/en/wps-wpq-beheer": {
+    "nl": "/nl/wps-wpq-beheer",
+    "en": "/en/wps-wpq-beheer",
+    "de": "/de/wps-wpq-beheer"
+  },
+  "/de/wps-wpq-beheer": {
+    "nl": "/nl/wps-wpq-beheer",
+    "en": "/en/wps-wpq-beheer",
+    "de": "/de/wps-wpq-beheer"
+  },
+  "/nl/betaling-gelukt": {
+    "nl": "/nl/betaling-gelukt",
+    "en": "/en/betaling-gelukt",
+    "de": "/de/betaling-gelukt"
+  },
+  "/en/betaling-gelukt": {
+    "nl": "/nl/betaling-gelukt",
+    "en": "/en/betaling-gelukt",
+    "de": "/de/betaling-gelukt"
+  },
+  "/de/betaling-gelukt": {
+    "nl": "/nl/betaling-gelukt",
+    "en": "/en/betaling-gelukt",
+    "de": "/de/betaling-gelukt"
+  },
+  "/nl/ndo-lasinspectie": {
+    "nl": "/nl/ndo-lasinspectie",
+    "en": "/en/ndo-lasinspectie",
+    "de": "/de/ndo-lasinspectie"
+  },
+  "/en/ndo-lasinspectie": {
+    "nl": "/nl/ndo-lasinspectie",
+    "en": "/en/ndo-lasinspectie",
+    "de": "/de/ndo-lasinspectie"
+  },
+  "/de/ndo-lasinspectie": {
+    "nl": "/nl/ndo-lasinspectie",
+    "en": "/en/ndo-lasinspectie",
+    "de": "/de/ndo-lasinspectie"
+  },
+  "/nl/ce-dossier-eisen": {
+    "nl": "/nl/ce-dossier-eisen",
+    "en": "/en/ce-dossier-eisen",
+    "de": "/de/ce-dossier-eisen"
+  },
+  "/en/ce-dossier-eisen": {
+    "nl": "/nl/ce-dossier-eisen",
+    "en": "/en/ce-dossier-eisen",
+    "de": "/de/ce-dossier-eisen"
+  },
+  "/de/ce-dossier-eisen": {
+    "nl": "/nl/ce-dossier-eisen",
+    "en": "/en/ce-dossier-eisen",
+    "de": "/de/ce-dossier-eisen"
+  },
+  "/nl/en-1090-checklist": {
+    "nl": "/nl/en-1090-checklist",
+    "en": "/en/en-1090-checklist",
+    "de": "/de/en-1090-checklist"
+  },
+  "/en/en-1090-checklist": {
+    "nl": "/nl/en-1090-checklist",
+    "en": "/en/en-1090-checklist",
+    "de": "/de/en-1090-checklist"
+  },
+  "/de/en-1090-checklist": {
+    "nl": "/nl/en-1090-checklist",
+    "en": "/en/en-1090-checklist",
+    "de": "/de/en-1090-checklist"
+  },
+  "/nl/iso-3834-software": {
+    "nl": "/nl/iso-3834-software",
+    "en": "/en/iso-3834-software",
+    "de": "/de/iso-3834-software"
+  },
+  "/en/iso-3834-software": {
+    "nl": "/nl/iso-3834-software",
+    "en": "/en/iso-3834-software",
+    "de": "/de/iso-3834-software"
+  },
+  "/de/iso-3834-software": {
+    "nl": "/nl/iso-3834-software",
+    "en": "/en/iso-3834-software",
+    "de": "/de/iso-3834-software"
+  },
+  "/nl/lasinspectie-qa-qc": {
+    "nl": "/nl/lasinspectie-qa-qc",
+    "en": "/en/lasinspectie-qa-qc",
+    "de": "/de/lasinspectie-qa-qc"
+  },
+  "/en/lasinspectie-qa-qc": {
+    "nl": "/nl/lasinspectie-qa-qc",
+    "en": "/en/lasinspectie-qa-qc",
+    "de": "/de/lasinspectie-qa-qc"
+  },
+  "/de/lasinspectie-qa-qc": {
+    "nl": "/nl/lasinspectie-qa-qc",
+    "en": "/en/lasinspectie-qa-qc",
+    "de": "/de/lasinspectie-qa-qc"
+  },
+  "/nl/lasinspectie-fotos": {
+    "nl": "/nl/lasinspectie-fotos",
+    "en": "/en/lasinspectie-fotos",
+    "de": "/de/lasinspectie-fotos"
+  },
+  "/en/lasinspectie-fotos": {
+    "nl": "/nl/lasinspectie-fotos",
+    "en": "/en/lasinspectie-fotos",
+    "de": "/de/lasinspectie-fotos"
+  },
+  "/de/lasinspectie-fotos": {
+    "nl": "/nl/lasinspectie-fotos",
+    "en": "/en/lasinspectie-fotos",
+    "de": "/de/lasinspectie-fotos"
+  },
+  "/nl/exc-klassen-uitleg": {
+    "nl": "/nl/exc-klassen-uitleg",
+    "en": "/en/exc-klassen-uitleg",
+    "de": "/de/exc-klassen-uitleg"
+  },
+  "/en/exc-klassen-uitleg": {
+    "nl": "/nl/exc-klassen-uitleg",
+    "en": "/en/exc-klassen-uitleg",
+    "de": "/de/exc-klassen-uitleg"
+  },
+  "/de/exc-klassen-uitleg": {
+    "nl": "/nl/exc-klassen-uitleg",
+    "en": "/en/exc-klassen-uitleg",
+    "de": "/de/exc-klassen-uitleg"
+  },
+  "/nl/lasdossier-software": {
+    "nl": "/nl/lasdossier-software",
+    "en": "/en/lasdossier-software",
+    "de": "/de/lasdossier-software"
+  },
+  "/en/lasdossier-software": {
+    "nl": "/nl/lasdossier-software",
+    "en": "/en/lasdossier-software",
+    "de": "/de/lasdossier-software"
+  },
+  "/de/lasdossier-software": {
+    "nl": "/nl/lasdossier-software",
+    "en": "/en/lasdossier-software",
+    "de": "/de/lasdossier-software"
+  },
+  "/nl/wps-beheer-software": {
+    "nl": "/nl/wps-beheer-software",
+    "en": "/en/wps-beheer-software",
+    "de": "/de/wps-beheer-software"
+  },
+  "/en/wps-beheer-software": {
+    "nl": "/nl/wps-beheer-software",
+    "en": "/en/wps-beheer-software",
+    "de": "/de/wps-beheer-software"
+  },
+  "/de/wps-beheer-software": {
+    "nl": "/nl/wps-beheer-software",
+    "en": "/en/wps-beheer-software",
+    "de": "/de/wps-beheer-software"
+  },
+  "/nl/wpq-beheer-software": {
+    "nl": "/nl/wpq-beheer-software",
+    "en": "/en/wpq-beheer-software",
+    "de": "/de/wpq-beheer-software"
+  },
+  "/en/wpq-beheer-software": {
+    "nl": "/nl/wpq-beheer-software",
+    "en": "/en/wpq-beheer-software",
+    "de": "/de/wpq-beheer-software"
+  },
+  "/de/wpq-beheer-software": {
+    "nl": "/nl/wpq-beheer-software",
+    "en": "/en/wpq-beheer-software",
+    "de": "/de/wpq-beheer-software"
+  },
+  "/nl/blog/iso-3834-eisen": {
+    "nl": "/nl/blog/iso-3834-eisen",
+    "en": "/en/blog/iso-3834-eisen",
+    "de": "/de/blog/iso-3834-eisen"
+  },
+  "/en/blog/iso-3834-eisen": {
+    "nl": "/nl/blog/iso-3834-eisen",
+    "en": "/en/blog/iso-3834-eisen",
+    "de": "/de/blog/iso-3834-eisen"
+  },
+  "/de/blog/iso-3834-eisen": {
+    "nl": "/nl/blog/iso-3834-eisen",
+    "en": "/en/blog/iso-3834-eisen",
+    "de": "/de/blog/iso-3834-eisen"
+  },
+  "/nl/blog/wat-is-en-1090": {
+    "nl": "/nl/blog/wat-is-en-1090",
+    "en": "/en/blog/wat-is-en-1090",
+    "de": "/de/blog/wat-is-en-1090"
+  },
+  "/en/blog/wat-is-en-1090": {
+    "nl": "/nl/blog/wat-is-en-1090",
+    "en": "/en/blog/wat-is-en-1090",
+    "de": "/de/blog/wat-is-en-1090"
+  },
+  "/de/blog/wat-is-en-1090": {
+    "nl": "/nl/blog/wat-is-en-1090",
+    "en": "/en/blog/wat-is-en-1090",
+    "de": "/de/blog/wat-is-en-1090"
+  },
+  "/nl/blog/wps-wat-is-dat": {
+    "nl": "/nl/blog/wps-wat-is-dat",
+    "en": "/en/blog/wps-wat-is-dat",
+    "de": "/de/blog/wps-wat-is-dat"
+  },
+  "/en/blog/wps-wat-is-dat": {
+    "nl": "/nl/blog/wps-wat-is-dat",
+    "en": "/en/blog/wps-wat-is-dat",
+    "de": "/de/blog/wps-wat-is-dat"
+  },
+  "/de/blog/wps-wat-is-dat": {
+    "nl": "/nl/blog/wps-wat-is-dat",
+    "en": "/en/blog/wps-wat-is-dat",
+    "de": "/de/blog/wps-wat-is-dat"
+  },
+  "/nl/blog/wpq-wat-is-dat": {
+    "nl": "/nl/blog/wpq-wat-is-dat",
+    "en": "/en/blog/wpq-wat-is-dat",
+    "de": "/de/blog/wpq-wat-is-dat"
+  },
+  "/en/blog/wpq-wat-is-dat": {
+    "nl": "/nl/blog/wpq-wat-is-dat",
+    "en": "/en/blog/wpq-wat-is-dat",
+    "de": "/de/blog/wpq-wat-is-dat"
+  },
+  "/de/blog/wpq-wat-is-dat": {
+    "nl": "/nl/blog/wpq-wat-is-dat",
+    "en": "/en/blog/wpq-wat-is-dat",
+    "de": "/de/blog/wpq-wat-is-dat"
+  },
+  "/nl/laskwaliteit-borging": {
+    "nl": "/nl/laskwaliteit-borging",
+    "en": "/en/laskwaliteit-borging",
+    "de": "/de/laskwaliteit-borging"
+  },
+  "/en/laskwaliteit-borging": {
+    "nl": "/nl/laskwaliteit-borging",
+    "en": "/en/laskwaliteit-borging",
+    "de": "/de/laskwaliteit-borging"
+  },
+  "/de/laskwaliteit-borging": {
+    "nl": "/nl/laskwaliteit-borging",
+    "en": "/en/laskwaliteit-borging",
+    "de": "/de/laskwaliteit-borging"
+  },
+  "/nl/ce-dossier-staalbouw": {
+    "nl": "/nl/ce-dossier-staalbouw",
+    "en": "/en/ce-dossier-staalbouw",
+    "de": "/de/ce-dossier-staalbouw"
+  },
+  "/en/ce-dossier-staalbouw": {
+    "nl": "/nl/ce-dossier-staalbouw",
+    "en": "/en/ce-dossier-staalbouw",
+    "de": "/de/ce-dossier-staalbouw"
+  },
+  "/de/ce-dossier-staalbouw": {
+    "nl": "/nl/ce-dossier-staalbouw",
+    "en": "/en/ce-dossier-staalbouw",
+    "de": "/de/ce-dossier-staalbouw"
+  },
+  "/nl/betaling-geannuleerd": {
+    "nl": "/nl/betaling-geannuleerd",
+    "en": "/en/betaling-geannuleerd",
+    "de": "/de/betaling-geannuleerd"
+  },
+  "/en/betaling-geannuleerd": {
+    "nl": "/nl/betaling-geannuleerd",
+    "en": "/en/betaling-geannuleerd",
+    "de": "/de/betaling-geannuleerd"
+  },
+  "/de/betaling-geannuleerd": {
+    "nl": "/nl/betaling-geannuleerd",
+    "en": "/en/betaling-geannuleerd",
+    "de": "/de/betaling-geannuleerd"
+  },
+  "/nl/en-1090-documentatie": {
+    "nl": "/nl/en-1090-documentatie",
+    "en": "/en/en-1090-documentatie",
+    "de": "/de/en-1090-documentatie"
+  },
+  "/en/en-1090-documentatie": {
+    "nl": "/nl/en-1090-documentatie",
+    "en": "/en/en-1090-documentatie",
+    "de": "/de/en-1090-documentatie"
+  },
+  "/de/en-1090-documentatie": {
+    "nl": "/nl/en-1090-documentatie",
+    "en": "/en/en-1090-documentatie",
+    "de": "/de/en-1090-documentatie"
+  },
+  "/nl/visuele-lasinspectie": {
+    "nl": "/nl/visuele-lasinspectie",
+    "en": "/en/visuele-lasinspectie",
+    "de": "/de/visuele-lasinspectie"
+  },
+  "/en/visuele-lasinspectie": {
+    "nl": "/nl/visuele-lasinspectie",
+    "en": "/en/visuele-lasinspectie",
+    "de": "/de/visuele-lasinspectie"
+  },
+  "/de/visuele-lasinspectie": {
+    "nl": "/nl/visuele-lasinspectie",
+    "en": "/en/visuele-lasinspectie",
+    "de": "/de/visuele-lasinspectie"
+  },
+  "/nl/ce-dossier-checklist": {
+    "nl": "/nl/ce-dossier-checklist",
+    "en": "/en/ce-dossier-checklist",
+    "de": "/de/ce-dossier-checklist"
+  },
+  "/en/ce-dossier-checklist": {
+    "nl": "/nl/ce-dossier-checklist",
+    "en": "/en/ce-dossier-checklist",
+    "de": "/de/ce-dossier-checklist"
+  },
+  "/de/ce-dossier-checklist": {
+    "nl": "/nl/ce-dossier-checklist",
+    "en": "/en/ce-dossier-checklist",
+    "de": "/de/ce-dossier-checklist"
+  },
+  "/nl/lascontrole-software": {
+    "nl": "/nl/lascontrole-software",
+    "en": "/en/lascontrole-software",
+    "de": "/de/lascontrole-software"
+  },
+  "/en/lascontrole-software": {
+    "nl": "/nl/lascontrole-software",
+    "en": "/en/lascontrole-software",
+    "de": "/de/lascontrole-software"
+  },
+  "/de/lascontrole-software": {
+    "nl": "/nl/lascontrole-software",
+    "en": "/en/lascontrole-software",
+    "de": "/de/lascontrole-software"
+  },
+  "/nl/laskwaliteit-software": {
+    "nl": "/nl/laskwaliteit-software",
+    "en": "/en/laskwaliteit-software",
+    "de": "/de/laskwaliteit-software"
+  },
+  "/en/laskwaliteit-software": {
+    "nl": "/nl/laskwaliteit-software",
+    "en": "/en/laskwaliteit-software",
+    "de": "/de/laskwaliteit-software"
+  },
+  "/de/laskwaliteit-software": {
+    "nl": "/nl/laskwaliteit-software",
+    "en": "/en/laskwaliteit-software",
+    "de": "/de/laskwaliteit-software"
+  },
+  "/nl/digitale-lasinspectie": {
+    "nl": "/nl/digitale-lasinspectie",
+    "en": "/en/digitale-lasinspectie",
+    "de": "/de/digitale-lasinspectie"
+  },
+  "/en/digitale-lasinspectie": {
+    "nl": "/nl/digitale-lasinspectie",
+    "en": "/en/digitale-lasinspectie",
+    "de": "/de/digitale-lasinspectie"
+  },
+  "/de/digitale-lasinspectie": {
+    "nl": "/nl/digitale-lasinspectie",
+    "en": "/en/digitale-lasinspectie",
+    "de": "/de/digitale-lasinspectie"
+  },
+  "/nl/en-1090-certificering": {
+    "nl": "/nl/en-1090-certificering",
+    "en": "/en/en-1090-certificering",
+    "de": "/de/en-1090-certificering"
+  },
+  "/en/en-1090-certificering": {
+    "nl": "/nl/en-1090-certificering",
+    "en": "/en/en-1090-certificering",
+    "de": "/de/en-1090-certificering"
+  },
+  "/de/en-1090-certificering": {
+    "nl": "/nl/en-1090-certificering",
+    "en": "/en/en-1090-certificering",
+    "de": "/de/en-1090-certificering"
+  },
+  "/nl/ce-markering-staalbouw": {
+    "nl": "/nl/ce-markering-staalbouw",
+    "en": "/en/ce-markering-staalbouw",
+    "de": "/de/ce-markering-staalbouw"
+  },
+  "/en/ce-markering-staalbouw": {
+    "nl": "/nl/ce-markering-staalbouw",
+    "en": "/en/ce-markering-staalbouw",
+    "de": "/de/ce-markering-staalbouw"
+  },
+  "/de/ce-markering-staalbouw": {
+    "nl": "/nl/ce-markering-staalbouw",
+    "en": "/en/ce-markering-staalbouw",
+    "de": "/de/ce-markering-staalbouw"
+  },
+  "/nl/lasinspectie-werkvloer": {
+    "nl": "/nl/lasinspectie-werkvloer",
+    "en": "/en/lasinspectie-werkvloer",
+    "de": "/de/lasinspectie-werkvloer"
+  },
+  "/en/lasinspectie-werkvloer": {
+    "nl": "/nl/lasinspectie-werkvloer",
+    "en": "/en/lasinspectie-werkvloer",
+    "de": "/de/lasinspectie-werkvloer"
+  },
+  "/de/lasinspectie-werkvloer": {
+    "nl": "/nl/lasinspectie-werkvloer",
+    "en": "/en/lasinspectie-werkvloer",
+    "de": "/de/lasinspectie-werkvloer"
+  },
+  "/nl/iso-3834-certificering": {
+    "nl": "/nl/iso-3834-certificering",
+    "en": "/en/iso-3834-certificering",
+    "de": "/de/iso-3834-certificering"
+  },
+  "/en/iso-3834-certificering": {
+    "nl": "/nl/iso-3834-certificering",
+    "en": "/en/iso-3834-certificering",
+    "de": "/de/iso-3834-certificering"
+  },
+  "/de/iso-3834-certificering": {
+    "nl": "/nl/iso-3834-certificering",
+    "en": "/en/iso-3834-certificering",
+    "de": "/de/iso-3834-certificering"
+  },
+  "/nl/lasinspectie-normering": {
+    "nl": "/nl/lasinspectie-normering",
+    "en": "/en/lasinspectie-normering",
+    "de": "/de/lasinspectie-normering"
+  },
+  "/en/lasinspectie-normering": {
+    "nl": "/nl/lasinspectie-normering",
+    "en": "/en/lasinspectie-normering",
+    "de": "/de/lasinspectie-normering"
+  },
+  "/de/lasinspectie-normering": {
+    "nl": "/nl/lasinspectie-normering",
+    "en": "/en/lasinspectie-normering",
+    "de": "/de/lasinspectie-normering"
+  },
+  "/nl/lasdocumentatie-beheren": {
+    "nl": "/nl/lasdocumentatie-beheren",
+    "en": "/en/lasdocumentatie-beheren",
+    "de": "/de/lasdocumentatie-beheren"
+  },
+  "/en/lasdocumentatie-beheren": {
+    "nl": "/nl/lasdocumentatie-beheren",
+    "en": "/en/lasdocumentatie-beheren",
+    "de": "/de/lasdocumentatie-beheren"
+  },
+  "/de/lasdocumentatie-beheren": {
+    "nl": "/nl/lasdocumentatie-beheren",
+    "en": "/en/lasdocumentatie-beheren",
+    "de": "/de/lasdocumentatie-beheren"
+  },
+  "/nl/iso-3834-eisen-software": {
+    "nl": "/nl/iso-3834-eisen-software",
+    "en": "/en/iso-3834-eisen-software",
+    "de": "/de/iso-3834-eisen-software"
+  },
+  "/en/iso-3834-eisen-software": {
+    "nl": "/nl/iso-3834-eisen-software",
+    "en": "/en/iso-3834-eisen-software",
+    "de": "/de/iso-3834-eisen-software"
+  },
+  "/de/iso-3834-eisen-software": {
+    "nl": "/nl/iso-3834-eisen-software",
+    "en": "/en/iso-3834-eisen-software",
+    "de": "/de/iso-3834-eisen-software"
+  },
+  "/nl/kwaliteitsborging-lassen": {
+    "nl": "/nl/kwaliteitsborging-lassen",
+    "en": "/en/kwaliteitsborging-lassen",
+    "de": "/de/kwaliteitsborging-lassen"
+  },
+  "/en/kwaliteitsborging-lassen": {
+    "nl": "/nl/kwaliteitsborging-lassen",
+    "en": "/en/kwaliteitsborging-lassen",
+    "de": "/de/kwaliteitsborging-lassen"
+  },
+  "/de/kwaliteitsborging-lassen": {
+    "nl": "/nl/kwaliteitsborging-lassen",
+    "en": "/en/kwaliteitsborging-lassen",
+    "de": "/de/kwaliteitsborging-lassen"
+  },
+  "/nl/inspectiepunten-opvolgen": {
+    "nl": "/nl/inspectiepunten-opvolgen",
+    "en": "/en/inspectiepunten-opvolgen",
+    "de": "/de/inspectiepunten-opvolgen"
+  },
+  "/en/inspectiepunten-opvolgen": {
+    "nl": "/nl/inspectiepunten-opvolgen",
+    "en": "/en/inspectiepunten-opvolgen",
+    "de": "/de/inspectiepunten-opvolgen"
+  },
+  "/de/inspectiepunten-opvolgen": {
+    "nl": "/nl/inspectiepunten-opvolgen",
+    "en": "/en/inspectiepunten-opvolgen",
+    "de": "/de/inspectiepunten-opvolgen"
+  },
+  "/nl/documentbeheer-staalbouw": {
+    "nl": "/nl/documentbeheer-staalbouw",
+    "en": "/en/documentbeheer-staalbouw",
+    "de": "/de/documentbeheer-staalbouw"
+  },
+  "/en/documentbeheer-staalbouw": {
+    "nl": "/nl/documentbeheer-staalbouw",
+    "en": "/en/documentbeheer-staalbouw",
+    "de": "/de/documentbeheer-staalbouw"
+  },
+  "/de/documentbeheer-staalbouw": {
+    "nl": "/nl/documentbeheer-staalbouw",
+    "en": "/en/documentbeheer-staalbouw",
+    "de": "/de/documentbeheer-staalbouw"
+  },
+  "/nl/afwijkingen-lasinspectie": {
+    "nl": "/nl/afwijkingen-lasinspectie",
+    "en": "/en/afwijkingen-lasinspectie",
+    "de": "/de/afwijkingen-lasinspectie"
+  },
+  "/en/afwijkingen-lasinspectie": {
+    "nl": "/nl/afwijkingen-lasinspectie",
+    "en": "/en/afwijkingen-lasinspectie",
+    "de": "/de/afwijkingen-lasinspectie"
+  },
+  "/de/afwijkingen-lasinspectie": {
+    "nl": "/nl/afwijkingen-lasinspectie",
+    "en": "/en/afwijkingen-lasinspectie",
+    "de": "/de/afwijkingen-lasinspectie"
+  },
+  "/nl/blog/lasfouten-herkennen": {
+    "nl": "/nl/blog/lasfouten-herkennen",
+    "en": "/en/blog/lasfouten-herkennen",
+    "de": "/de/blog/lasfouten-herkennen"
+  },
+  "/en/blog/lasfouten-herkennen": {
+    "nl": "/nl/blog/lasfouten-herkennen",
+    "en": "/en/blog/lasfouten-herkennen",
+    "de": "/de/blog/lasfouten-herkennen"
+  },
+  "/de/blog/lasfouten-herkennen": {
+    "nl": "/nl/blog/lasfouten-herkennen",
+    "en": "/en/blog/lasfouten-herkennen",
+    "de": "/de/blog/lasfouten-herkennen"
+  },
+  "/nl/verschil-en-1090-iso-3834": {
+    "nl": "/nl/verschil-en-1090-iso-3834",
+    "en": "/en/verschil-en-1090-iso-3834",
+    "de": "/de/verschil-en-1090-iso-3834"
+  },
+  "/en/verschil-en-1090-iso-3834": {
+    "nl": "/nl/verschil-en-1090-iso-3834",
+    "en": "/en/verschil-en-1090-iso-3834",
+    "de": "/de/verschil-en-1090-iso-3834"
+  },
+  "/de/verschil-en-1090-iso-3834": {
+    "nl": "/nl/verschil-en-1090-iso-3834",
+    "en": "/en/verschil-en-1090-iso-3834",
+    "de": "/de/verschil-en-1090-iso-3834"
+  },
+  "/nl/wps-wpq-project-koppeling": {
+    "nl": "/nl/wps-wpq-project-koppeling",
+    "en": "/en/wps-wpq-project-koppeling",
+    "de": "/de/wps-wpq-project-koppeling"
+  },
+  "/en/wps-wpq-project-koppeling": {
+    "nl": "/nl/wps-wpq-project-koppeling",
+    "en": "/en/wps-wpq-project-koppeling",
+    "de": "/de/wps-wpq-project-koppeling"
+  },
+  "/de/wps-wpq-project-koppeling": {
+    "nl": "/nl/wps-wpq-project-koppeling",
+    "en": "/en/wps-wpq-project-koppeling",
+    "de": "/de/wps-wpq-project-koppeling"
+  },
+  "/nl/lasinspectie-rapport-maken": {
+    "nl": "/nl/lasinspectie-rapport-maken",
+    "en": "/en/lasinspectie-rapport-maken",
+    "de": "/de/lasinspectie-rapport-maken"
+  },
+  "/en/lasinspectie-rapport-maken": {
+    "nl": "/nl/lasinspectie-rapport-maken",
+    "en": "/en/lasinspectie-rapport-maken",
+    "de": "/de/lasinspectie-rapport-maken"
+  },
+  "/de/lasinspectie-rapport-maken": {
+    "nl": "/nl/lasinspectie-rapport-maken",
+    "en": "/en/lasinspectie-rapport-maken",
+    "de": "/de/lasinspectie-rapport-maken"
+  },
+  "/nl/en-1090-staalbouw-software": {
+    "nl": "/nl/en-1090-staalbouw-software",
+    "en": "/en/en-1090-staalbouw-software",
+    "de": "/de/en-1090-staalbouw-software"
+  },
+  "/en/en-1090-staalbouw-software": {
+    "nl": "/nl/en-1090-staalbouw-software",
+    "en": "/en/en-1090-staalbouw-software",
+    "de": "/de/en-1090-staalbouw-software"
+  },
+  "/de/en-1090-staalbouw-software": {
+    "nl": "/nl/en-1090-staalbouw-software",
+    "en": "/en/en-1090-staalbouw-software",
+    "de": "/de/en-1090-staalbouw-software"
+  },
+  "/nl/blog/complete-gids-en-1090": {
+    "nl": "/nl/blog/complete-gids-en-1090",
+    "en": "/en/blog/complete-gids-en-1090",
+    "de": "/de/blog/complete-gids-en-1090"
+  },
+  "/en/blog/complete-gids-en-1090": {
+    "nl": "/nl/blog/complete-gids-en-1090",
+    "en": "/en/blog/complete-gids-en-1090",
+    "de": "/de/blog/complete-gids-en-1090"
+  },
+  "/de/blog/complete-gids-en-1090": {
+    "nl": "/nl/blog/complete-gids-en-1090",
+    "en": "/en/blog/complete-gids-en-1090",
+    "de": "/de/blog/complete-gids-en-1090"
+  },
+  "/nl/en-1090-audit-voorbereiding": {
+    "nl": "/nl/en-1090-audit-voorbereiding",
+    "en": "/en/en-1090-audit-voorbereiding",
+    "de": "/de/en-1090-audit-voorbereiding"
+  },
+  "/en/en-1090-audit-voorbereiding": {
+    "nl": "/nl/en-1090-audit-voorbereiding",
+    "en": "/en/en-1090-audit-voorbereiding",
+    "de": "/de/en-1090-audit-voorbereiding"
+  },
+  "/de/en-1090-audit-voorbereiding": {
+    "nl": "/nl/en-1090-audit-voorbereiding",
+    "en": "/en/en-1090-audit-voorbereiding",
+    "de": "/de/en-1090-audit-voorbereiding"
+  },
+  "/nl/lasserkwalificaties-beheren": {
+    "nl": "/nl/lasserkwalificaties-beheren",
+    "en": "/en/lasserkwalificaties-beheren",
+    "de": "/de/lasserkwalificaties-beheren"
+  },
+  "/en/lasserkwalificaties-beheren": {
+    "nl": "/nl/lasserkwalificaties-beheren",
+    "en": "/en/lasserkwalificaties-beheren",
+    "de": "/de/lasserkwalificaties-beheren"
+  },
+  "/de/lasserkwalificaties-beheren": {
+    "nl": "/nl/lasserkwalificaties-beheren",
+    "en": "/en/lasserkwalificaties-beheren",
+    "de": "/de/lasserkwalificaties-beheren"
+  },
+  "/nl/blog/hoe-werkt-lasinspectie": {
+    "nl": "/nl/blog/hoe-werkt-lasinspectie",
+    "en": "/en/blog/hoe-werkt-lasinspectie",
+    "de": "/de/blog/hoe-werkt-lasinspectie"
+  },
+  "/en/blog/hoe-werkt-lasinspectie": {
+    "nl": "/nl/blog/hoe-werkt-lasinspectie",
+    "en": "/en/blog/hoe-werkt-lasinspectie",
+    "de": "/de/blog/hoe-werkt-lasinspectie"
+  },
+  "/de/blog/hoe-werkt-lasinspectie": {
+    "nl": "/nl/blog/hoe-werkt-lasinspectie",
+    "en": "/en/blog/hoe-werkt-lasinspectie",
+    "de": "/de/blog/hoe-werkt-lasinspectie"
+  },
+  "/nl/blog/lasinspectie-checklist": {
+    "nl": "/nl/blog/lasinspectie-checklist",
+    "en": "/en/blog/lasinspectie-checklist",
+    "de": "/de/blog/lasinspectie-checklist"
+  },
+  "/en/blog/lasinspectie-checklist": {
+    "nl": "/nl/blog/lasinspectie-checklist",
+    "en": "/en/blog/lasinspectie-checklist",
+    "de": "/de/blog/lasinspectie-checklist"
+  },
+  "/de/blog/lasinspectie-checklist": {
+    "nl": "/nl/blog/lasinspectie-checklist",
+    "en": "/en/blog/lasinspectie-checklist",
+    "de": "/de/blog/lasinspectie-checklist"
+  },
+  "/nl/blog/complete-gids-iso-3834": {
+    "nl": "/nl/blog/complete-gids-iso-3834",
+    "en": "/en/blog/complete-gids-iso-3834",
+    "de": "/de/blog/complete-gids-iso-3834"
+  },
+  "/en/blog/complete-gids-iso-3834": {
+    "nl": "/nl/blog/complete-gids-iso-3834",
+    "en": "/en/blog/complete-gids-iso-3834",
+    "de": "/de/blog/complete-gids-iso-3834"
+  },
+  "/de/blog/complete-gids-iso-3834": {
+    "nl": "/nl/blog/complete-gids-iso-3834",
+    "en": "/en/blog/complete-gids-iso-3834",
+    "de": "/de/blog/complete-gids-iso-3834"
+  },
+  "/nl/constructiedossier-staalbouw": {
+    "nl": "/nl/constructiedossier-staalbouw",
+    "en": "/en/constructiedossier-staalbouw",
+    "de": "/de/constructiedossier-staalbouw"
+  },
+  "/en/constructiedossier-staalbouw": {
+    "nl": "/nl/constructiedossier-staalbouw",
+    "en": "/en/constructiedossier-staalbouw",
+    "de": "/de/constructiedossier-staalbouw"
+  },
+  "/de/constructiedossier-staalbouw": {
+    "nl": "/nl/constructiedossier-staalbouw",
+    "en": "/en/constructiedossier-staalbouw",
+    "de": "/de/constructiedossier-staalbouw"
+  },
+  "/nl/gidsen/en-1090-complete-gids": {
+    "nl": "/nl/gidsen/en-1090-complete-gids",
+    "en": "/en/gidsen/en-1090-complete-gids",
+    "de": "/de/gidsen/en-1090-complete-gids"
+  },
+  "/en/gidsen/en-1090-complete-gids": {
+    "nl": "/nl/gidsen/en-1090-complete-gids",
+    "en": "/en/gidsen/en-1090-complete-gids",
+    "de": "/de/gidsen/en-1090-complete-gids"
+  },
+  "/de/gidsen/en-1090-complete-gids": {
+    "nl": "/nl/gidsen/en-1090-complete-gids",
+    "en": "/en/gidsen/en-1090-complete-gids",
+    "de": "/de/gidsen/en-1090-complete-gids"
+  },
+  "/nl/gidsen/complete-gids-en-1090": {
+    "nl": "/nl/gidsen/complete-gids-en-1090",
+    "en": "/en/gidsen/complete-gids-en-1090",
+    "de": "/de/gidsen/complete-gids-en-1090"
+  },
+  "/en/gidsen/complete-gids-en-1090": {
+    "nl": "/nl/gidsen/complete-gids-en-1090",
+    "en": "/en/gidsen/complete-gids-en-1090",
+    "de": "/de/gidsen/complete-gids-en-1090"
+  },
+  "/de/gidsen/complete-gids-en-1090": {
+    "nl": "/nl/gidsen/complete-gids-en-1090",
+    "en": "/en/gidsen/complete-gids-en-1090",
+    "de": "/de/gidsen/complete-gids-en-1090"
+  },
+  "/nl/lasinspectie-staalconstructie": {
+    "nl": "/nl/lasinspectie-staalconstructie",
+    "en": "/en/lasinspectie-staalconstructie",
+    "de": "/de/lasinspectie-staalconstructie"
+  },
+  "/en/lasinspectie-staalconstructie": {
+    "nl": "/nl/lasinspectie-staalconstructie",
+    "en": "/en/lasinspectie-staalconstructie",
+    "de": "/de/lasinspectie-staalconstructie"
+  },
+  "/de/lasinspectie-staalconstructie": {
+    "nl": "/nl/lasinspectie-staalconstructie",
+    "en": "/en/lasinspectie-staalconstructie",
+    "de": "/de/lasinspectie-staalconstructie"
+  },
+  "/nl/blog/wps-wpq-koppelen-aan-las": {
+    "nl": "/nl/blog/wps-wpq-koppelen-aan-las",
+    "en": "/en/blog/wps-wpq-koppelen-aan-las",
+    "de": "/de/blog/wps-wpq-koppelen-aan-las"
+  },
+  "/en/blog/wps-wpq-koppelen-aan-las": {
+    "nl": "/nl/blog/wps-wpq-koppelen-aan-las",
+    "en": "/en/blog/wps-wpq-koppelen-aan-las",
+    "de": "/de/blog/wps-wpq-koppelen-aan-las"
+  },
+  "/de/blog/wps-wpq-koppelen-aan-las": {
+    "nl": "/nl/blog/wps-wpq-koppelen-aan-las",
+    "en": "/en/blog/wps-wpq-koppelen-aan-las",
+    "de": "/de/blog/wps-wpq-koppelen-aan-las"
+  },
+  "/nl/gidsen/complete-gids-iso-3834": {
+    "nl": "/nl/gidsen/complete-gids-iso-3834",
+    "en": "/en/gidsen/complete-gids-iso-3834",
+    "de": "/de/gidsen/complete-gids-iso-3834"
+  },
+  "/en/gidsen/complete-gids-iso-3834": {
+    "nl": "/nl/gidsen/complete-gids-iso-3834",
+    "en": "/en/gidsen/complete-gids-iso-3834",
+    "de": "/de/gidsen/complete-gids-iso-3834"
+  },
+  "/de/gidsen/complete-gids-iso-3834": {
+    "nl": "/nl/gidsen/complete-gids-iso-3834",
+    "en": "/en/gidsen/complete-gids-iso-3834",
+    "de": "/de/gidsen/complete-gids-iso-3834"
+  },
+  "/nl/gidsen/iso-3834-complete-gids": {
+    "nl": "/nl/gidsen/iso-3834-complete-gids",
+    "en": "/en/gidsen/iso-3834-complete-gids",
+    "de": "/de/gidsen/iso-3834-complete-gids"
+  },
+  "/en/gidsen/iso-3834-complete-gids": {
+    "nl": "/nl/gidsen/iso-3834-complete-gids",
+    "en": "/en/gidsen/iso-3834-complete-gids",
+    "de": "/de/gidsen/iso-3834-complete-gids"
+  },
+  "/de/gidsen/iso-3834-complete-gids": {
+    "nl": "/nl/gidsen/iso-3834-complete-gids",
+    "en": "/en/gidsen/iso-3834-complete-gids",
+    "de": "/de/gidsen/iso-3834-complete-gids"
+  },
+  "/nl/blog/qa-qc-dashboard-staalbouw": {
+    "nl": "/nl/blog/qa-qc-dashboard-staalbouw",
+    "en": "/en/blog/qa-qc-dashboard-staalbouw",
+    "de": "/de/blog/qa-qc-dashboard-staalbouw"
+  },
+  "/en/blog/qa-qc-dashboard-staalbouw": {
+    "nl": "/nl/blog/qa-qc-dashboard-staalbouw",
+    "en": "/en/blog/qa-qc-dashboard-staalbouw",
+    "de": "/de/blog/qa-qc-dashboard-staalbouw"
+  },
+  "/de/blog/qa-qc-dashboard-staalbouw": {
+    "nl": "/nl/blog/qa-qc-dashboard-staalbouw",
+    "en": "/en/blog/qa-qc-dashboard-staalbouw",
+    "de": "/de/blog/qa-qc-dashboard-staalbouw"
+  },
+  "/nl/lasinspectie-software-nederland": {
+    "nl": "/nl/lasinspectie-software-nederland",
+    "en": "/en/lasinspectie-software-nederland",
+    "de": "/de/lasinspectie-software-nederland"
+  },
+  "/en/lasinspectie-software-nederland": {
+    "nl": "/nl/lasinspectie-software-nederland",
+    "en": "/en/lasinspectie-software-nederland",
+    "de": "/de/lasinspectie-software-nederland"
+  },
+  "/de/lasinspectie-software-nederland": {
+    "nl": "/nl/lasinspectie-software-nederland",
+    "en": "/en/lasinspectie-software-nederland",
+    "de": "/de/lasinspectie-software-nederland"
+  },
+  "/nl/blog/complete-gids-lasinspectie": {
+    "nl": "/nl/blog/complete-gids-lasinspectie",
+    "en": "/en/blog/complete-gids-lasinspectie",
+    "de": "/de/blog/complete-gids-lasinspectie"
+  },
+  "/en/blog/complete-gids-lasinspectie": {
+    "nl": "/nl/blog/complete-gids-lasinspectie",
+    "en": "/en/blog/complete-gids-lasinspectie",
+    "de": "/de/blog/complete-gids-lasinspectie"
+  },
+  "/de/blog/complete-gids-lasinspectie": {
+    "nl": "/nl/blog/complete-gids-lasinspectie",
+    "en": "/en/blog/complete-gids-lasinspectie",
+    "de": "/de/blog/complete-gids-lasinspectie"
+  },
+  "/nl/blog/ce-dossier-uitleg-staalbouw": {
+    "nl": "/nl/blog/ce-dossier-uitleg-staalbouw",
+    "en": "/en/blog/ce-dossier-uitleg-staalbouw",
+    "de": "/de/blog/ce-dossier-uitleg-staalbouw"
+  },
+  "/en/blog/ce-dossier-uitleg-staalbouw": {
+    "nl": "/nl/blog/ce-dossier-uitleg-staalbouw",
+    "en": "/en/blog/ce-dossier-uitleg-staalbouw",
+    "de": "/de/blog/ce-dossier-uitleg-staalbouw"
+  },
+  "/de/blog/ce-dossier-uitleg-staalbouw": {
+    "nl": "/nl/blog/ce-dossier-uitleg-staalbouw",
+    "en": "/en/blog/ce-dossier-uitleg-staalbouw",
+    "de": "/de/blog/ce-dossier-uitleg-staalbouw"
+  },
+  "/nl/blog/kwaliteitscontrole-staalbouw": {
+    "nl": "/nl/blog/kwaliteitscontrole-staalbouw",
+    "en": "/en/blog/kwaliteitscontrole-staalbouw",
+    "de": "/de/blog/kwaliteitscontrole-staalbouw"
+  },
+  "/en/blog/kwaliteitscontrole-staalbouw": {
+    "nl": "/nl/blog/kwaliteitscontrole-staalbouw",
+    "en": "/en/blog/kwaliteitscontrole-staalbouw",
+    "de": "/de/blog/kwaliteitscontrole-staalbouw"
+  },
+  "/de/blog/kwaliteitscontrole-staalbouw": {
+    "nl": "/nl/blog/kwaliteitscontrole-staalbouw",
+    "en": "/en/blog/kwaliteitscontrole-staalbouw",
+    "de": "/de/blog/kwaliteitscontrole-staalbouw"
+  },
+  "/nl/gidsen/complete-gids-lasinspectie": {
+    "nl": "/nl/gidsen/complete-gids-lasinspectie",
+    "en": "/en/gidsen/complete-gids-lasinspectie",
+    "de": "/de/gidsen/complete-gids-lasinspectie"
+  },
+  "/en/gidsen/complete-gids-lasinspectie": {
+    "nl": "/nl/gidsen/complete-gids-lasinspectie",
+    "en": "/en/gidsen/complete-gids-lasinspectie",
+    "de": "/de/gidsen/complete-gids-lasinspectie"
+  },
+  "/de/gidsen/complete-gids-lasinspectie": {
+    "nl": "/nl/gidsen/complete-gids-lasinspectie",
+    "en": "/en/gidsen/complete-gids-lasinspectie",
+    "de": "/de/gidsen/complete-gids-lasinspectie"
+  },
+  "/nl/gidsen/lasinspectie-complete-gids": {
+    "nl": "/nl/gidsen/lasinspectie-complete-gids",
+    "en": "/en/gidsen/lasinspectie-complete-gids",
+    "de": "/de/gidsen/lasinspectie-complete-gids"
+  },
+  "/en/gidsen/lasinspectie-complete-gids": {
+    "nl": "/nl/gidsen/lasinspectie-complete-gids",
+    "en": "/en/gidsen/lasinspectie-complete-gids",
+    "de": "/de/gidsen/lasinspectie-complete-gids"
+  },
+  "/de/gidsen/lasinspectie-complete-gids": {
+    "nl": "/nl/gidsen/lasinspectie-complete-gids",
+    "en": "/en/gidsen/lasinspectie-complete-gids",
+    "de": "/de/gidsen/lasinspectie-complete-gids"
+  },
+  "/nl/blog/lasinspectie-fotos-bewijslast": {
+    "nl": "/nl/blog/lasinspectie-fotos-bewijslast",
+    "en": "/en/blog/lasinspectie-fotos-bewijslast",
+    "de": "/de/blog/lasinspectie-fotos-bewijslast"
+  },
+  "/en/blog/lasinspectie-fotos-bewijslast": {
+    "nl": "/nl/blog/lasinspectie-fotos-bewijslast",
+    "en": "/en/blog/lasinspectie-fotos-bewijslast",
+    "de": "/de/blog/lasinspectie-fotos-bewijslast"
+  },
+  "/de/blog/lasinspectie-fotos-bewijslast": {
+    "nl": "/nl/blog/lasinspectie-fotos-bewijslast",
+    "en": "/en/blog/lasinspectie-fotos-bewijslast",
+    "de": "/de/blog/lasinspectie-fotos-bewijslast"
+  },
+  "/nl/blog/visuele-lasinspectie-uitgelegd": {
+    "nl": "/nl/blog/visuele-lasinspectie-uitgelegd",
+    "en": "/en/blog/visuele-lasinspectie-uitgelegd",
+    "de": "/de/blog/visuele-lasinspectie-uitgelegd"
+  },
+  "/en/blog/visuele-lasinspectie-uitgelegd": {
+    "nl": "/nl/blog/visuele-lasinspectie-uitgelegd",
+    "en": "/en/blog/visuele-lasinspectie-uitgelegd",
+    "de": "/de/blog/visuele-lasinspectie-uitgelegd"
+  },
+  "/de/blog/visuele-lasinspectie-uitgelegd": {
+    "nl": "/nl/blog/visuele-lasinspectie-uitgelegd",
+    "en": "/en/blog/visuele-lasinspectie-uitgelegd",
+    "de": "/de/blog/visuele-lasinspectie-uitgelegd"
+  },
+  "/nl/blog/en-1090-checklist-projectstart": {
+    "nl": "/nl/blog/en-1090-checklist-projectstart",
+    "en": "/en/blog/en-1090-checklist-projectstart",
+    "de": "/de/blog/en-1090-checklist-projectstart"
+  },
+  "/en/blog/en-1090-checklist-projectstart": {
+    "nl": "/nl/blog/en-1090-checklist-projectstart",
+    "en": "/en/blog/en-1090-checklist-projectstart",
+    "de": "/de/blog/en-1090-checklist-projectstart"
+  },
+  "/de/blog/en-1090-checklist-projectstart": {
+    "nl": "/nl/blog/en-1090-checklist-projectstart",
+    "en": "/en/blog/en-1090-checklist-projectstart",
+    "de": "/de/blog/en-1090-checklist-projectstart"
+  },
+  "/nl/gidsen/complete-gids-wps-wpq-beheer": {
+    "nl": "/nl/gidsen/complete-gids-wps-wpq-beheer",
+    "en": "/en/gidsen/complete-gids-wps-wpq-beheer",
+    "de": "/de/gidsen/complete-gids-wps-wpq-beheer"
+  },
+  "/en/gidsen/complete-gids-wps-wpq-beheer": {
+    "nl": "/nl/gidsen/complete-gids-wps-wpq-beheer",
+    "en": "/en/gidsen/complete-gids-wps-wpq-beheer",
+    "de": "/de/gidsen/complete-gids-wps-wpq-beheer"
+  },
+  "/de/gidsen/complete-gids-wps-wpq-beheer": {
+    "nl": "/nl/gidsen/complete-gids-wps-wpq-beheer",
+    "en": "/en/gidsen/complete-gids-wps-wpq-beheer",
+    "de": "/de/gidsen/complete-gids-wps-wpq-beheer"
+  },
+  "/nl/blog/digitale-lasinspectie-voordelen": {
+    "nl": "/nl/blog/digitale-lasinspectie-voordelen",
+    "en": "/en/blog/digitale-lasinspectie-voordelen",
+    "de": "/de/blog/digitale-lasinspectie-voordelen"
+  },
+  "/en/blog/digitale-lasinspectie-voordelen": {
+    "nl": "/nl/blog/digitale-lasinspectie-voordelen",
+    "en": "/en/blog/digitale-lasinspectie-voordelen",
+    "de": "/de/blog/digitale-lasinspectie-voordelen"
+  },
+  "/de/blog/digitale-lasinspectie-voordelen": {
+    "nl": "/nl/blog/digitale-lasinspectie-voordelen",
+    "en": "/en/blog/digitale-lasinspectie-voordelen",
+    "de": "/de/blog/digitale-lasinspectie-voordelen"
+  },
+  "/nl/blog/open-punten-lasprojecten-beheren": {
+    "nl": "/nl/blog/open-punten-lasprojecten-beheren",
+    "en": "/en/blog/open-punten-lasprojecten-beheren",
+    "de": "/de/blog/open-punten-lasprojecten-beheren"
+  },
+  "/en/blog/open-punten-lasprojecten-beheren": {
+    "nl": "/nl/blog/open-punten-lasprojecten-beheren",
+    "en": "/en/blog/open-punten-lasprojecten-beheren",
+    "de": "/de/blog/open-punten-lasprojecten-beheren"
+  },
+  "/de/blog/open-punten-lasprojecten-beheren": {
+    "nl": "/nl/blog/open-punten-lasprojecten-beheren",
+    "en": "/en/blog/open-punten-lasprojecten-beheren",
+    "de": "/de/blog/open-punten-lasprojecten-beheren"
+  },
+  "/nl/blog/ce-dossier-opbouwen-tijdens-project": {
+    "nl": "/nl/blog/ce-dossier-opbouwen-tijdens-project",
+    "en": "/en/blog/ce-dossier-opbouwen-tijdens-project",
+    "de": "/de/blog/ce-dossier-opbouwen-tijdens-project"
+  },
+  "/en/blog/ce-dossier-opbouwen-tijdens-project": {
+    "nl": "/nl/blog/ce-dossier-opbouwen-tijdens-project",
+    "en": "/en/blog/ce-dossier-opbouwen-tijdens-project",
+    "de": "/de/blog/ce-dossier-opbouwen-tijdens-project"
+  },
+  "/de/blog/ce-dossier-opbouwen-tijdens-project": {
+    "nl": "/nl/blog/ce-dossier-opbouwen-tijdens-project",
+    "en": "/en/blog/ce-dossier-opbouwen-tijdens-project",
+    "de": "/de/blog/ce-dossier-opbouwen-tijdens-project"
+  },
+  "/nl/gidsen/complete-gids-ce-dossier-staalbouw": {
+    "nl": "/nl/gidsen/complete-gids-ce-dossier-staalbouw",
+    "en": "/en/gidsen/complete-gids-ce-dossier-staalbouw",
+    "de": "/de/gidsen/complete-gids-ce-dossier-staalbouw"
+  },
+  "/en/gidsen/complete-gids-ce-dossier-staalbouw": {
+    "nl": "/nl/gidsen/complete-gids-ce-dossier-staalbouw",
+    "en": "/en/gidsen/complete-gids-ce-dossier-staalbouw",
+    "de": "/de/gidsen/complete-gids-ce-dossier-staalbouw"
+  },
+  "/de/gidsen/complete-gids-ce-dossier-staalbouw": {
+    "nl": "/nl/gidsen/complete-gids-ce-dossier-staalbouw",
+    "en": "/en/gidsen/complete-gids-ce-dossier-staalbouw",
+    "de": "/de/gidsen/complete-gids-ce-dossier-staalbouw"
+  },
+  "/nl/gidsen/complete-gids-kwaliteitsborging-lassen": {
+    "nl": "/nl/gidsen/complete-gids-kwaliteitsborging-lassen",
+    "en": "/en/gidsen/complete-gids-kwaliteitsborging-lassen",
+    "de": "/de/gidsen/complete-gids-kwaliteitsborging-lassen"
+  },
+  "/en/gidsen/complete-gids-kwaliteitsborging-lassen": {
+    "nl": "/nl/gidsen/complete-gids-kwaliteitsborging-lassen",
+    "en": "/en/gidsen/complete-gids-kwaliteitsborging-lassen",
+    "de": "/de/gidsen/complete-gids-kwaliteitsborging-lassen"
+  },
+  "/de/gidsen/complete-gids-kwaliteitsborging-lassen": {
+    "nl": "/nl/gidsen/complete-gids-kwaliteitsborging-lassen",
+    "en": "/en/gidsen/complete-gids-kwaliteitsborging-lassen",
+    "de": "/de/gidsen/complete-gids-kwaliteitsborging-lassen"
+  },
+  "/nl/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten": {
+    "nl": "/nl/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten",
+    "en": "/en/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten",
+    "de": "/de/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten"
+  },
+  "/en/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten": {
+    "nl": "/nl/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten",
+    "en": "/en/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten",
+    "de": "/de/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten"
+  },
+  "/de/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten": {
+    "nl": "/nl/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten",
+    "en": "/en/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten",
+    "de": "/de/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten"
+  },
+  "/nl/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie": {
+    "nl": "/nl/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie",
+    "en": "/en/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie",
+    "de": "/de/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie"
+  },
+  "/en/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie": {
+    "nl": "/nl/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie",
+    "en": "/en/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie",
+    "de": "/de/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie"
+  },
+  "/de/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie": {
+    "nl": "/nl/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie",
+    "en": "/en/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie",
+    "de": "/de/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie"
+  },
+  "/contact-v2": {
+    "en": "/contact",
+    "nl": "/nl/contact",
+    "de": "/de/contact"
+  },
+  "/nl/contact-v2": {
+    "en": "/contact",
+    "nl": "/nl/contact",
+    "de": "/de/contact"
+  },
+  "/nl/contact-sales": {
+    "en": "/contact",
+    "nl": "/nl/contact",
+    "de": "/de/contact"
+  },
+  "/en/checkout": {
+    "nl": "/nl/checkout",
+    "en": "/en/checkout",
+    "de": "/de/checkout"
+  }
+}

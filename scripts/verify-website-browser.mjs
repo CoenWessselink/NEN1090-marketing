@@ -137,7 +137,7 @@ try {
     await p.route('**/api/v1/onboarding/trial-signup', route => route.fulfill({ status: 409, json: { code: 'ACCOUNT_EXISTS_SIGN_IN' } }));
     await fillContact(p); await p.locator('form button[type=submit]').click();
     await expect(p.locator('.error-box')).toBeVisible();
-    await expect(p.locator('.error-box a')).toHaveAttribute('href', 'https://app.weldinspectpro.com/login');
+    await expect(p.locator('.error-box a')).toHaveAttribute('href', 'https://app.weldinspectpro.com/login?lang=' + (path.startsWith('/nl/') ? 'nl' : 'en'));
     await expect(p.locator('.error-box')).toBeFocused();
     await p.close();
   }

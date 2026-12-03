@@ -1,0 +1,222 @@
+{
+  "2159": {
+    "en": "Weld inspection and documentation software for projects, welds, inspections, WPS/WPQ context, evidence, reporting and CE dossier preparation.",
+    "nl": "Lasinspectie- en documentatiesoftware voor projecten, lassen, inspecties, WPS/WPQ-context, bewijsmateriaal, rapportage en voorbereiding van CE-dossiers.",
+    "de": "Software für Schweißnahtprüfung und Dokumentation von Projekten, Schweißnähten, Prüfungen, WPS/WPQ-Kontext, Nachweisen, Berichten und CE-Dossiervorbereitung."
+  },
+  "2160": {
+    "en": "Is pricing shown as a starting point?",
+    "nl": "Zijn de getoonde prijzen een uitgangspunt?",
+    "de": "Dienen die angezeigten Preise als Ausgangspunkt?"
+  },
+  "2161": {
+    "en": "Yes. The pricing page gives evaluation routes for small teams, growing QA/QC workflows and larger organisations. Final scope can depend on team size and implementation needs.",
+    "nl": "Ja. De prijspagina biedt mogelijkheden voor kleine teams, groeiende QA/QC-werkprocessen en grotere organisaties. De uiteindelijke omvang kan afhangen van de teamgrootte en de implementatiebehoeften.",
+    "de": "Ja. Die Preisseite zeigt Einstiegsmöglichkeiten für kleine Teams, wachsende QA/QC-Abläufe und größere Organisationen. Der endgültige Umfang kann von der Teamgröße und den Anforderungen an die Einführung abhängen."
+  },
+  "2162": {
+    "en": "Can we start with a trial before choosing a plan?",
+    "nl": "Kunnen we eerst een proefperiode starten voordat we een abonnement kiezen?",
+    "de": "Können wir vor der Wahl eines Abonnements eine Testphase starten?"
+  },
+  "2163": {
+    "en": "Yes. Teams can request trial access or book a demo to review projects, welds, inspections, WPS/WPQ, evidence and documentation workflows.",
+    "nl": "Ja. Teams kunnen proeftoegang aanvragen of een demo boeken om projecten, lassen, inspecties, WPS/WPQ, bewijsmateriaal en documentatiewerkprocessen te bekijken.",
+    "de": "Ja. Teams können einen Testzugang anfordern oder eine Demo buchen, um Projekte, Schweißnähte, Prüfungen, WPS/WPQ, Nachweise und Dokumentationsabläufe kennenzulernen."
+  },
+  "2164": {
+    "en": "Does the software guarantee compliance?",
+    "nl": "Garandeert de software naleving van de normen?",
+    "de": "Garantiert die Software die Einhaltung der Normen?"
+  },
+  "2165": {
+    "en": "No. WeldInspect Pro supports documentation workflows. Official standard texts, certification and formal conformity decisions remain leading.",
+    "nl": "Nee. WeldInspect Pro ondersteunt documentatiewerkprocessen. Officiële normteksten, certificering en formele conformiteitsbesluiten blijven leidend.",
+    "de": "Nein. WeldInspect Pro unterstützt Dokumentationsabläufe. Offizielle Normtexte, Zertifizierung und formelle Konformitätsentscheidungen bleiben maßgeblich."
+  },
+  "2166": {
+    "en": "Knowledge hub for weld inspection and dossier preparation",
+    "nl": "Kennisbank lasinspectie en dossieropbouw",
+    "de": "Wissensbereich für Schweißnahtprüfung und Dossiererstellung"
+  },
+  "2167": {
+    "en": "ISO 9712 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens ISO 9712",
+    "de": "Arbeitsablauf für Schweißdokumentation nach ISO 9712"
+  },
+  "2168": {
+    "en": "Weld Inspection Knowledge Hub",
+    "nl": "Kennisbank lasinspectie",
+    "de": "Wissensbereich Schweißnahtprüfung"
+  },
+  "2169": {
+    "en": "EN 1090-3 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens EN 1090-3",
+    "de": "Arbeitsablauf für Schweißdokumentation nach EN 1090-3"
+  },
+  "2170": {
+    "en": "ISO 17637 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens ISO 17637",
+    "de": "Arbeitsablauf für Schweißdokumentation nach ISO 17637"
+  },
+  "2171": {
+    "en": "ISO 17635 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens ISO 17635",
+    "de": "Arbeitsablauf für Schweißdokumentation nach ISO 17635"
+  },
+  "2172": {
+    "en": "EN 1090-1 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens EN 1090-1",
+    "de": "Arbeitsablauf für Schweißdokumentation nach EN 1090-1"
+  },
+  "2173": {
+    "en": "EN 1090-2 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens EN 1090-2",
+    "de": "Arbeitsablauf für Schweißdokumentation nach EN 1090-2"
+  },
+  "2174": {
+    "en": "ISO 14731 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens ISO 14731",
+    "de": "Arbeitsablauf für Schweißdokumentation nach ISO 14731"
+  },
+  "2175": {
+    "en": "ISO 3834-4 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens ISO 3834-4",
+    "de": "Arbeitsablauf für Schweißdokumentation nach ISO 3834-4"
+  },
+  "2176": {
+    "en": "ISO 3834-2 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens ISO 3834-2",
+    "de": "Arbeitsablauf für Schweißdokumentation nach ISO 3834-2"
+  },
+  "2177": {
+    "en": "ISO 3834-3 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens ISO 3834-3",
+    "de": "Arbeitsablauf für Schweißdokumentation nach ISO 3834-3"
+  },
+  "2178": {
+    "en": "ISO 15614-1 welding compliance workflow",
+    "nl": "Werkproces voor lasdocumentatie volgens ISO 15614-1",
+    "de": "Arbeitsablauf für Schweißdokumentation nach ISO 15614-1"
+  },
+  "2179": {
+    "en": "Customer Stories | WeldInspect Pro",
+    "nl": "Klantverhalen | WeldInspect Pro",
+    "de": "Kundenerfahrungen | WeldInspect Pro"
+  },
+  "2180": {
+    "en": "Verified customer experience with WeldInspect Pro for weld inspection, project documentation, dossier preparation and reporting.",
+    "nl": "Geverifieerde klantervaring met WeldInspect Pro voor lasinspectie, projectdocumentatie, dossieropbouw en rapportage.",
+    "de": "Verifizierte Kundenerfahrung mit WeldInspect Pro für Schweißnahtprüfung, Projektdokumentation, Dossiererstellung und Berichterstellung."
+  },
+  "2181": {
+    "en": "Tasche Staalbouw Customer Reference",
+    "nl": "Klantreferentie Tasche Staalbouw",
+    "de": "Kundenreferenz Tasche Staalbouw"
+  },
+  "2182": {
+    "en": "Weld inspection software for EN 1090, ISO 3834, CE dossiers and reporting.",
+    "nl": "Lasinspectie software voor EN 1090, ISO 3834, CE-dossiers en rapportage.",
+    "de": "Software für Schweißnahtprüfung, EN 1090, ISO 3834, CE-Dossiers und Berichte."
+  },
+  "2183": {
+    "en": "Use structured workflows around EN 1090, ISO 3834, ISO 5817 and project documentation context.",
+    "nl": "Gebruik gestructureerde werkprocessen rond EN 1090, ISO 3834, ISO 5817 en projectdocumentatie.",
+    "de": "Nutzen Sie strukturierte Abläufe rund um EN 1090, ISO 3834, ISO 5817 und Projektdokumentation."
+  },
+  "2184": {
+    "en": "Home",
+    "nl": "Startpagina",
+    "de": "Startseite"
+  },
+  "2185": {
+    "en": "QA/QC Software for Welding",
+    "nl": "QA/QC-software voor laswerk",
+    "de": "QA/QC-Software für Schweißarbeiten"
+  },
+  "2186": {
+    "en": "Welding dossier software",
+    "nl": "Lasdossier software",
+    "de": "Software für Schweißdokumentation"
+  },
+  "2187": {
+    "en": "For steel fabricators, QA/QC teams, welding coordinators and documentation teams seeking better control of inspection and documentation.",
+    "nl": "Voor staalbouwers, QA/QC-teams, lascoördinatoren en documentatieteams die meer grip willen op inspectie en documentatie.",
+    "de": "Für Stahlbauunternehmen, QA/QC-Teams, Schweißaufsichtspersonal und Dokumentationsteams, die mehr Übersicht bei Prüfungen und Dokumentation wünschen."
+  },
+  "2188": {
+    "en": "No. The software supports workflows and documentation; assessment by authorised professionals and official standard texts remain authoritative.",
+    "nl": "Nee. De software ondersteunt werkprocessen en documentatie; bevoegde beoordeling en officiële normteksten blijven leidend.",
+    "de": "Nein. Die Software unterstützt Arbeitsabläufe und Dokumentation; die Beurteilung durch befugte Personen und offizielle Normtexte bleiben maßgeblich."
+  },
+  "2189": {
+    "en": "Organise EN 1090 documentation",
+    "nl": "EN 1090-documentatie organiseren",
+    "de": "EN-1090-Dokumentation organisieren"
+  },
+  "2190": {
+    "en": "Link WPS/WPQ documentation",
+    "nl": "WPS/WPQ-documentatie koppelen",
+    "de": "WPS/WPQ-Dokumentation verknüpfen"
+  },
+  "2191": {
+    "en": "CE dossier checklist for steel construction",
+    "nl": "CE-dossier checklist staalbouw",
+    "de": "CE-Dossier-Checkliste für den Stahlbau"
+  },
+  "2192": {
+    "en": "Weld inspection reporting software",
+    "nl": "Lasinspectierapportage software",
+    "de": "Software für Schweißnahtprüfberichte"
+  },
+  "2193": {
+    "en": "Material traceability in steel construction",
+    "nl": "Materiaaltraceerbaarheid staalbouw",
+    "de": "Werkstoffrückverfolgbarkeit im Stahlbau"
+  },
+  "2194": {
+    "en": "Follow up inspection points",
+    "nl": "Inspectiepunten opvolgen",
+    "de": "Prüfpunkte nachverfolgen"
+  },
+  "2195": {
+    "en": "WPS/WPQ Documentation Software",
+    "nl": "WPS/WPQ-documentatiesoftware",
+    "de": "Software für WPS/WPQ-Dokumentation"
+  },
+  "2196": {
+    "en": "Material Traceability Software",
+    "nl": "Software voor materiaaltraceerbaarheid",
+    "de": "Software für Werkstoffrückverfolgbarkeit"
+  },
+  "2197": {
+    "en": "Weld Inspection Report Software",
+    "nl": "Software voor lasinspectierapporten",
+    "de": "Software für Schweißnahtprüfberichte"
+  },
+  "2198": {
+    "en": "Quality control software for steel construction",
+    "nl": "Kwaliteitscontrole staalbouw software",
+    "de": "Software für Qualitätskontrolle im Stahlbau"
+  },
+  "2199": {
+    "en": "Manage steel construction project documentation",
+    "nl": "Projectdocumentatie staalbouw beheren",
+    "de": "Projektdokumentation im Stahlbau verwalten"
+  },
+  "2200": {
+    "en": "Inspection photos as evidence in weld inspection",
+    "nl": "Inspectiefoto's als bewijs bij lasinspectie",
+    "de": "Prüffotos als Nachweise bei der Schweißnahtprüfung"
+  },
+  "2201": {
+    "en": "Steel Construction Documentation Software",
+    "nl": "Documentatiesoftware voor staalbouw",
+    "de": "Dokumentationssoftware für den Stahlbau"
+  },
+  "2202": {
+    "en": "Link inspection photos to weld records",
+    "nl": "Inspectiefoto’s koppelen aan lasrecords",
+    "de": "Prüffotos mit Schweißnahtdatensätzen verknüpfen"
+  }
+}

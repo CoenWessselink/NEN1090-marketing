@@ -1,0 +1,22 @@
+{
+  "2153": {
+    "en": "Check your payment status",
+    "de": "Prüfen Sie Ihren Zahlungsstatus",
+    "nl": "Controleer je betaalstatus"
+  },
+  "2154": {
+    "en": "This page does not confirm a payment. Open the payment status in the same browser or sign in to check your subscription.",
+    "de": "Diese Seite bestätigt keine Zahlung. Öffnen Sie den Zahlungsstatus im selben Browser oder melden Sie sich an, um Ihr Abonnement zu prüfen.",
+    "nl": "Deze pagina bevestigt geen betaling. Open de betaalstatus in dezelfde browser of meld je aan om je abonnement te controleren."
+  },
+  "2155": {
+    "en": "You have returned from the payment environment. Check the current status before paying again.",
+    "de": "Sie sind aus der Zahlungsumgebung zurückgekehrt. Prüfen Sie den aktuellen Status, bevor Sie erneut bezahlen.",
+    "nl": "Je bent teruggekeerd uit de betaalomgeving. Controleer de actuele status voordat je opnieuw betaalt."
+  },
+  "2156": {
+    "en": "Payment status | WeldInspect Pro",
+    "de": "Zahlungsstatus | WeldInspect Pro",
+    "nl": "Betaalstatus | WeldInspect Pro"
+  }
+}

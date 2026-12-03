@@ -6,8 +6,10 @@
   form.method = 'post';
   form.action = '/api/v1/billing/public-checkout';
 
-  const nl = document.documentElement.lang.toLowerCase().startsWith('nl');
-  const say = (dutch, english) => nl ? dutch : english;
+  const language = () => window.WIPLanguage?.get() || document.documentElement.lang.slice(0, 2);
+  const locale = () => window.WIPLanguage?.locale() || (language() === 'nl' ? 'nl-NL' : language() === 'de' ? 'de-DE' : 'en-GB');
+  const say = (dutch, english, german) => window.WIPLanguage?.say(dutch, english, german) || (language() === 'nl' ? dutch : language() === 'de' && german ? german : english);
+  const label = (element, value) => window.WIPLanguage ? window.WIPLanguage.bindText(element, value) : element && (element.textContent = typeof value === 'function' ? value() : value);
   const fields = form.querySelector('[data-checkout-fields]');
   const submit = form.querySelector('button[type="submit"]');
   const feedback = form.querySelector('[data-checkout-status]') || document.getElementById('checkoutStatus');
@@ -31,9 +33,9 @@
     passwordInput.setCustomValidity(!password || valid ? '' : say('Gebruik 10 tot 200 tekens, met een hoofdletter, kleine letter, cijfer en speciaal teken.', 'Use 10 to 200 characters, including an uppercase letter, lowercase letter, number and special character.'));
   }
   passwordInput?.addEventListener('input', validatePassword);
-  const text = (selector, value) => document.querySelectorAll(selector).forEach((el) => { el.textContent = value; });
+  const text = (selector, value) => document.querySelectorAll(selector).forEach((el) => label(el, value));
   const value = (name, fallback = '') => String(field(name)?.value || fallback).trim();
-  const money = (cents) => new Intl.NumberFormat(nl ? 'nl-NL' : 'en-GB', { style: 'currency', currency: 'EUR' }).format(cents / 100);
+  const money = (cents) => new Intl.NumberFormat(locale(), { style: 'currency', currency: 'EUR' }).format(cents / 100);
   const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
   const validToken = (token) => typeof token === 'string' && /^[0-9a-f]{64}$/i.test(token);
   const storageKey = (id) => `wip:checkout:${id}`;
@@ -109,7 +111,7 @@
       for (const method of data.methods) {
         if (!method || typeof method.id !== 'string' || !/^[a-z0-9_-]{1,40}$/.test(method.id) || seen.has(method.id) || typeof method.name !== 'string') continue;
         seen.add(method.id);
-        const label = method.id === 'ideal' ? 'iDEAL | Wero' : method.name.slice(0, 100);
+        const methodLabel = method.id === 'ideal' ? 'iDEAL | Wero' : method.id === 'creditcard' ? say('Creditcard', 'Card', 'Kreditkarte') : method.id === 'directdebit' ? say('SEPA-incasso', 'SEPA direct debit', 'SEPA-Lastschrift') : method.name.slice(0, 100);
         const badge = document.createElement('span');
         badge.className = 'payment-method-badge';
         badge.dataset.paymentMethod = method.id;
@@ -120,7 +122,7 @@
           icon.addEventListener('error', () => icon.remove(), { once: true });
           badge.append(icon);
         }
-        const name = document.createElement('span'); name.textContent = label; badge.append(name); target.append(badge);
+        const name = document.createElement('span'); label(name, methodLabel); badge.append(name); target.append(badge);
       }
       if (seen.size) text('[data-methods-status]', say('Kies uw betaalmethode in de volgende stap bij Mollie.', 'Choose your payment method in the next step at Mollie.'));
       const sepa = Array.isArray(data.recurring_methods) ? data.recurring_methods.find(method => method?.id === 'directdebit') : null;
@@ -131,14 +133,14 @@
         const image = methodImage(sepa.image, sepa.id);
         if (logo && image) { logo.src = image; logo.hidden = false; logo.onerror = () => { logo.hidden = true; }; }
         explainer.hidden = false;
-        explainer.querySelector('p').textContent = say('Bij een eerste betaling via een ondersteunde bankmethode geeft u toestemming om volgende termijnen automatisch van dezelfde rekening af te schrijven.', 'With a first payment using a supported bank method, you authorise subsequent instalments to be collected automatically from the same account.');
+        label(explainer.querySelector('p'), say('Bij een eerste betaling via een ondersteunde bankmethode geeft u toestemming om volgende termijnen automatisch van dezelfde rekening af te schrijven.', 'With a first payment using a supported bank method, you authorise subsequent instalments to be collected automatically from the same account.'));
       }
     } catch { /* Method discovery is informative; Mollie remains the authoritative selector. */ }
   }
 
   function feedbackText(message, kind = '') {
     if (!feedback) return;
-    feedback.textContent = message;
+    label(feedback, message);
     feedback.className = `status-box${kind ? ` ${kind}` : ''}`;
   }
   function clearPanel(message, kind = '') {
@@ -146,14 +148,14 @@
     panel.hidden = false;
     panel.className = `status-box${kind ? ` ${kind}` : ''}`;
     const paragraph = document.createElement('p');
-    paragraph.textContent = message;
+    label(paragraph, message);
     panel.append(paragraph);
   }
   function action(label, callback) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'btn btn-primary';
-    button.textContent = label;
+    window.WIPLanguage ? window.WIPLanguage.bindText(button, label) : button.textContent = label;
     button.addEventListener('click', callback);
     panel.append(button);
     return button;
@@ -161,8 +163,8 @@
   function link(label, href) {
     const anchor = document.createElement('a');
     anchor.className = 'btn btn-outline';
-    anchor.textContent = label;
-    anchor.href = href;
+    window.WIPLanguage ? window.WIPLanguage.bindText(anchor, label) : anchor.textContent = label;
+    anchor.href = window.WIPLanguage?.url(href) || href;
     panel.append(anchor);
   }
   function supportLink() { link(say('Neem contact op', 'Contact us'), 'mailto:info@weldinspectpro.com'); }
@@ -173,9 +175,8 @@
     } catch { return null; }
   }
   function checkoutLanguage() {
-    const requestedLanguage = params.get('lang');
-    const language = ['nl', 'de', 'en'].includes(requestedLanguage) ? requestedLanguage : document.documentElement.lang.slice(0, 2);
-    return ['nl', 'de', 'en'].includes(language) ? language : 'nl';
+    const selected = language();
+    return ['nl', 'de', 'en'].includes(selected) ? selected : 'nl';
   }
   function loginUrl(_raw, destination = 'billing') {
     // Login is always on our app host. A pre-existing account must continue in
@@ -219,15 +220,15 @@
     target.replaceChildren();
     target.hidden = !validLegal(legal, false);
     if (target.hidden) return;
-    const heading = document.createElement('strong'); heading.textContent = say(`Afspraken bij deze bestelling · versie ${legal.version}`, `Terms for this order · version ${legal.version}`);
-    const note = document.createElement('p'); note.textContent = say('Nederlands is de contracttaal. Open en bewaar de voorwaarden met de verwerkersovereenkomst vóór u bestelt. Privacy en cookies zijn informatie over de verwerking van gegevens.', 'The contract language is Dutch. Open and save the complete Dutch terms and data processing agreement before ordering. Privacy and cookie notices explain how data is processed.');
+    const heading = document.createElement('strong'); label(heading, () => say(`Afspraken bij deze bestelling · versie ${legal.version}`, `Terms for this order · version ${legal.version}`, `Vereinbarungen zu dieser Bestellung · Version ${legal.version}`));
+    const note = document.createElement('p'); label(note, () => say('Nederlands is de contracttaal. Open en bewaar de voorwaarden met de verwerkersovereenkomst vóór u bestelt. Privacy en cookies zijn informatie over de verwerking van gegevens.', 'The contract language is Dutch. Open and save the complete Dutch terms and data processing agreement before ordering. Privacy and cookie notices explain how data is processed.', 'Die Vertragssprache ist Niederländisch. Öffnen und speichern Sie vor der Bestellung die vollständigen niederländischen Bedingungen und den Auftragsverarbeitungsvertrag. Die Datenschutz- und Cookiehinweise erläutern die Datenverarbeitung.'));
     const list = document.createElement('ul');
     for (const id of legalIds) {
       const doc = legal.documents.find(item => item.id === id);
       const item = document.createElement('li'); const anchor = document.createElement('a');
-      anchor.href = doc.url; anchor.textContent = doc.title; anchor.target = '_blank'; anchor.rel = 'noopener'; item.append(anchor);
+      anchor.href = doc.url; anchor.textContent = doc.title; anchor.dataset.noTranslate = ''; anchor.lang = 'nl'; anchor.target = '_blank'; anchor.rel = 'noopener'; item.append(anchor);
       if (doc.download_url) {
-        const download = document.createElement('a'); download.href = doc.download_url; download.textContent = say('Bewaren als tekst', 'Save text'); download.setAttribute('download', ''); item.append(document.createTextNode(' · '), download);
+        const download = document.createElement('a'); download.href = doc.download_url; label(download, () => say('Bewaren als tekst', 'Save text', 'Als Text speichern')); download.setAttribute('download', ''); item.append(document.createTextNode(' · '), download);
       }
       list.append(item);
       if (['terms', 'dpa', 'privacy'].includes(id)) document.querySelectorAll(`[data-legal-${id}]`).forEach(link => { link.href = doc.url; });
@@ -255,10 +256,10 @@
     document.querySelectorAll('a.checkout-login').forEach(anchor => { anchor.href = loginUrl(); });
     text('[data-plan-label]', pricing.billing_cycle === 'monthly' ? say('Maandelijks', 'Monthly') : say('Jaarlijks', 'Yearly'));
     text('[data-recurring-cycle]', pricing.billing_cycle === 'monthly' ? say('maand', 'month') : say('jaar', 'year'));
-    text('[data-seat-label]', `${pricing.seats} ${say(pricing.seats === 1 ? 'gebruiker' : 'gebruikers', pricing.seats === 1 ? 'user' : 'users')}`);
+    text('[data-seat-label]', `${pricing.seats} ${say(pricing.seats === 1 ? 'gebruiker' : 'gebruikers', pricing.seats === 1 ? 'user' : 'users', 'Benutzer')}`);
     text('[data-seat-count]', String(pricing.seats));
     for (const [selector, key] of [['unit', 'unit_amount_cents'], ['subtotal', 'subtotal_cents'], ['vat', 'vat_cents'], ['total', 'total_cents']]) text(`[data-price-${selector}]`, money(pricing[key]));
-    text('[data-vat-label]', `${new Intl.NumberFormat(nl ? 'nl-NL' : 'en-GB').format(pricing.vat_percent)}% ${say('btw', 'VAT')}`);
+    text('[data-vat-label]', `${new Intl.NumberFormat(locale()).format(pricing.vat_percent)}% ${say('btw', 'VAT')}`);
     text('[data-price-saving]', say('Bedrag bevestigd voor deze selectie', 'Amount confirmed for this selection'));
     document.querySelectorAll('[data-plan]').forEach((el) => {
       const selected = el.dataset.plan === pricing.billing_cycle;
@@ -299,9 +300,9 @@
       ACCOUNT_EXISTS_SIGN_IN: say('Dit e-mailadres heeft al een account. Log in om uw abonnement te beheren.', 'This email already has an account. Log in to manage your subscription.'),
       BILLING_QUOTE_CHANGED: say('Het bedrag is gewijzigd. Controleer de nieuwe berekening en bevestig de voorwaarden opnieuw.', 'The amount has changed. Review the new quote and confirm the terms again.'),
       BILLING_CONSENT_REQUIRED: say('Bevestig de voorwaarden en de terugkerende betaling.', 'Confirm the terms and recurring payment.'),
-      BILLING_LEGAL_ACCEPTANCE_REQUIRED: say('Bevestig de getoonde voorwaardenversie en dat u bevoegd zakelijk bestelt.', 'Confirm the displayed terms version and that you are authorised to place a business order.'),
-      BILLING_LEGAL_CHANGED: say('De voorwaardenversie is gewijzigd. Lees de nieuwe documenten en bevestig uw keuzes opnieuw.', 'The terms version has changed. Read the new documents and confirm your choices again.'),
-      BILLING_LEGAL_UNAVAILABLE: say('De voorwaarden bij deze bestelling kunnen nog niet worden bevestigd. Er is geen nieuwe betaalopdracht gestart. Neem contact op.', 'The terms for this order cannot be confirmed yet. No new payment was started. Please contact us.'),
+      BILLING_LEGAL_ACCEPTANCE_REQUIRED: say('Bevestig de getoonde voorwaardenversie en dat u bevoegd zakelijk bestelt.', 'Confirm the displayed terms version and that you are authorised to place a business order.', 'Bestätigen Sie die angezeigte Version der Bedingungen und Ihre Berechtigung zur geschäftlichen Bestellung.'),
+      BILLING_LEGAL_CHANGED: say('De voorwaardenversie is gewijzigd. Lees de nieuwe documenten en bevestig uw keuzes opnieuw.', 'The terms version has changed. Read the new documents and confirm your choices again.', 'Die Version der Bedingungen hat sich geändert. Lesen Sie die neuen Dokumente und bestätigen Sie Ihre Auswahl erneut.'),
+      BILLING_LEGAL_UNAVAILABLE: say('De voorwaarden bij deze bestelling kunnen nog niet worden bevestigd. Er is geen nieuwe betaalopdracht gestart. Neem contact op.', 'The terms for this order cannot be confirmed yet. No new payment was started. Please contact us.', 'Die Bedingungen für diese Bestellung können noch nicht bestätigt werden. Es wurde keine neue Zahlung gestartet. Bitte kontaktieren Sie uns.'),
       PLAN_SEAT_LIMIT: say('Dit aantal gebruikers past niet binnen het abonnement. Kies een kleiner aantal of neem contact op.', 'This plan does not support that number of users. Choose fewer users or contact us.'),
       BILLING_PROVIDER_UNAVAILABLE: say('Online betalen is nog niet beschikbaar. Neem contact op voor uw abonnement.', 'Online payment is not available yet. Contact us about your subscription.'),
       CHECKOUT_RECONCILIATION_REQUIRED: say('Deze betaalpoging moet eerst worden gecontroleerd. Er wordt geen nieuwe betaling gestart. Neem contact op met uw betaalreferentie.', 'This payment attempt needs review before another payment can be started. Contact us with your payment reference.'),
@@ -387,7 +388,7 @@
     clearPanel(error.code === 'CHECKOUT_RECONCILIATION_REQUIRED' ? messageFor(error) : say('De betaalopdracht is nog niet bevestigd. Start geen tweede aanvraag. U kunt dezelfde aanvraag veilig opnieuw controleren.', 'The payment request has not been confirmed yet. Do not start a second request. You can safely check the same request again.'), 'error');
     if (receipt) {
       const paragraph = document.createElement('p');
-      paragraph.textContent = `${say('Betaalreferentie', 'Payment reference')}: ${receipt.id}`;
+      label(paragraph, () => `${say('Betaalreferentie', 'Payment reference')}: ${receipt.id}`);
       panel.append(paragraph);
       action(say('Betaalstatus controleren', 'Check payment status'), () => checkStatus(true));
     }
@@ -455,12 +456,14 @@
   function retryConsent(name, label) {
     const wrapper = document.createElement('label'); wrapper.className = 'check';
     const checkbox = document.createElement('input'); checkbox.type = 'checkbox'; checkbox.name = name; checkbox.required = true;
-    const span = document.createElement('span'); span.textContent = label;
+    const span = document.createElement('span'); window.WIPLanguage ? window.WIPLanguage.bindText(span, label) : span.textContent = typeof label === 'function' ? label() : label;
     wrapper.append(checkbox, span); panel.append(wrapper); return checkbox;
   }
   function renderReceipt(data) {
     if (!receipt || data.payment_id !== receipt.id || !validPricing(data.pricing) || data.amount_cents !== data.pricing.total_cents) throw new Error('Receipt status could not be verified');
     lastReceipt = data;
+    seats = data.pricing.seats;
+    cycle = data.pricing.billing_cycle;
     if (fields) { fields.hidden = true; fields.disabled = true; }
     renderPricing(data.pricing);
     const confirmed = data.payment_confirmed === true;
@@ -476,9 +479,9 @@
     else message = say('De betaling is nog niet bevestigd. We controleren de status.', 'The payment is not confirmed yet. We are checking its status.');
     clearPanel(message, ready ? 'success' : terminal || data.status === 'reconciliation_required' ? 'error' : '');
     if (data.provider_mode === 'test' && !ready) {
-      const note = document.createElement('p'); note.textContent = say('Testomgeving: dit is geen echte betaling.', 'Test environment: this is not a real payment.'); panel.append(note);
+      const note = document.createElement('p'); label(note, say('Testomgeving: dit is geen echte betaling.', 'Test environment: this is not a real payment.')); panel.append(note);
     }
-    const reference = document.createElement('p'); reference.textContent = `${say('Betaalreferentie', 'Payment reference')}: ${data.payment_id} · ${money(data.amount_cents)}`; panel.append(reference);
+    const reference = document.createElement('p'); label(reference, () => `${say('Betaalreferentie', 'Payment reference')}: ${data.payment_id} · ${money(data.amount_cents)}`); panel.append(reference);
     if (ready || confirmed) link(say('Naar mijn account', 'Go to my account'), loginUrl(data.login_url, 'account'));
     if (!ready) action(say('Status opnieuw controleren', 'Check status again'), () => checkStatus(true));
     if (!confirmed && ['open', 'pending', 'prepared', 'authorized'].includes(data.status)) {
@@ -491,9 +494,9 @@
     }
     if (terminal && data.can_retry === true && !uncertain && validLegal(retryLegal) && (!production || data.provider_mode === 'live')) {
       if (retryLegal !== data.legal) { const updated = document.createElement('div'); updated.className = 'checkout-legal-details'; panel.append(updated); renderLegal(retryLegal, updated); }
-      const business = retryConsent('retry_accepted_business_order', say('Ik bestel voor beroep of bedrijf en mag deze organisatie vertegenwoordigen.', 'I am ordering for business purposes and am authorised to represent this organisation.'));
-      const terms = retryConsent('retry_accepted_terms', say(`Ik ga opnieuw akkoord met de Nederlandse voorwaarden en verwerkersovereenkomst, versie ${retryLegal.version}.`, `I agree again to the Dutch terms and data processing agreement, version ${retryLegal.version}.`));
-      const recurring = retryConsent('retry_accepted_recurring_payment', say(`Ik geef toestemming voor ${money(data.amount_cents)} per ${data.billing_cycle === 'monthly' ? 'maand' : 'jaar'} voor dit abonnement.`, `I authorise ${money(data.amount_cents)} per ${data.billing_cycle === 'monthly' ? 'month' : 'year'} for this subscription.`));
+      const business = retryConsent('retry_accepted_business_order', () => say('Ik bestel voor beroep of bedrijf en mag deze organisatie vertegenwoordigen.', 'I am ordering for business purposes and am authorised to represent this organisation.', 'Ich bestelle für berufliche oder geschäftliche Zwecke und bin berechtigt, diese Organisation zu vertreten.'));
+      const terms = retryConsent('retry_accepted_terms', () => say(`Ik ga opnieuw akkoord met de Nederlandse voorwaarden en verwerkersovereenkomst, versie ${retryLegal.version}.`, `I agree again to the Dutch terms and data processing agreement, version ${retryLegal.version}.`, `Ich stimme den niederländischen Bedingungen und dem Auftragsverarbeitungsvertrag in der Version ${retryLegal.version} erneut zu.`));
+      const recurring = retryConsent('retry_accepted_recurring_payment', () => say(`Ik geef toestemming voor ${money(data.amount_cents)} per ${data.billing_cycle === 'monthly' ? 'maand' : 'jaar'} voor dit abonnement.`, `I authorise ${money(data.amount_cents)} per ${data.billing_cycle === 'monthly' ? 'month' : 'year'} for this subscription.`, `Ich ermächtige die Zahlung von ${money(data.amount_cents)} pro ${data.billing_cycle === 'monthly' ? 'Monat' : 'Jahr'} für dieses Abonnement.`));
       action(say('Betaling opnieuw starten', 'Retry payment'), () => {
         if (busy || !business.reportValidity() || !terms.reportValidity() || !recurring.reportValidity()) return;
         attempt = { path: `public-payment-status/${receipt.id}/retry`, headers: { 'X-Checkout-Token': receipt.token }, payload: { request_key: crypto.randomUUID(), language: checkoutLanguage(), expected_total_cents: data.amount_cents, accepted_terms: terms.checked, accepted_recurring_payment: recurring.checked, accepted_business_order: business.checked, ...legalEvidence(retryLegal) }, uncertain: false };
@@ -505,7 +508,7 @@
     if (!ready && !terminal && data.status !== 'reconciliation_required' && pollCount < maxPolls) {
       pollTimer = setTimeout(() => checkStatus(false), 2500);
     } else if (!ready && !terminal && data.status !== 'reconciliation_required') {
-      const note = document.createElement('p'); note.textContent = say('Er is nog geen definitieve bevestiging. Controleer de status later opnieuw of neem contact op.', 'There is no final confirmation yet. Check the status again later or contact us.'); panel.append(note);
+      const note = document.createElement('p'); label(note, say('Er is nog geen definitieve bevestiging. Controleer de status later opnieuw of neem contact op.', 'There is no final confirmation yet. Check the status again later or contact us.')); panel.append(note);
     }
     if (!ready) supportLink();
   }
@@ -581,6 +584,20 @@
     lock();
   });
   document.querySelectorAll('a.checkout-login').forEach(anchor => { anchor.href = loginUrl(); });
+  window.addEventListener('wip:languagechange', () => {
+    // Language changes never submit or restart a request. Preserve the exact
+    // pending idempotency payload and all entered fields, including passwords.
+    validatePassword();
+    document.querySelectorAll('a.checkout-login').forEach(anchor => { anchor.href = loginUrl(); });
+    if (lastReceipt) renderPricing(lastReceipt.pricing);
+    else if (quote) renderPricing(quote);
+    document.querySelectorAll('a[href*="app.weldinspectpro.com/login"]').forEach(anchor => {
+      const target = new URL(anchor.href);
+      const next = new URL(target.searchParams.get('next') || '/billing', target.origin);
+      anchor.href = loginUrl(undefined, next.pathname === '/dashboard' ? 'account' : 'billing');
+    });
+    lock();
+  });
   lock(); unknownPricing();
   if (!fields || !field('accepted_terms') || !field('accepted_direct_debit') || !field('accepted_business_order')) {
     clearPanel(say('Deze betaalpagina is nog niet gereed. Neem contact op om uw abonnement te bespreken.', 'This checkout page is not ready yet. Contact us about your subscription.'), 'error'); supportLink(); return;

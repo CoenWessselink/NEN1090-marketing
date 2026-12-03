@@ -1,7 +1,7 @@
 (() => {
   'use strict';
-  const nl = document.documentElement.lang.toLowerCase().startsWith('nl');
-  const say = (dutch, english) => nl ? dutch : english;
+  const say = (dutch, english, german) => window.WIPLanguage?.say(dutch, english, german) || (document.documentElement.lang.startsWith('nl') ? dutch : english);
+  const label = (element, value) => window.WIPLanguage ? window.WIPLanguage.bindText(element, value) : element && (element.textContent = typeof value === 'function' ? value() : value);
   const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
   document.querySelectorAll('[data-enterprise-form]').forEach((form) => {
     if (form.dataset.enterpriseBound === 'true') return;
@@ -18,12 +18,12 @@
     function lock() {
       form.setAttribute('aria-busy', String(sending));
       controls.forEach((disabled, control) => { control.disabled = disabled || (control === button ? sending : sending || uncertain); });
-      if (button) button.textContent = sending ? say('Aanvraag versturen…', 'Sending request…') : uncertain ? say('Dezelfde aanvraag hervatten', 'Resume the same request') : buttonLabel;
+      if (button) label(button, sending ? say('Aanvraag versturen…', 'Sending request…') : uncertain ? say('Dezelfde aanvraag hervatten', 'Resume the same request') : buttonLabel);
     }
     function status(message, kind = '') {
       if (!feedback) return;
       feedback.className = `status-box${kind ? ` ${kind}` : ''}`;
-      feedback.textContent = message;
+      label(feedback, message);
       feedback.hidden = false;
       feedback.setAttribute('role', kind === 'error' ? 'alert' : 'status');
       feedback.setAttribute('aria-live', kind === 'error' ? 'assertive' : 'polite');
@@ -36,7 +36,7 @@
       const team = clean('estimated_users') || clean('teamSize');
       const count = team ? Number(team) : null;
       const purpose = ['contact', 'demo', 'enterprise'].includes(form.dataset.formPurpose) ? form.dataset.formPurpose : /(?:^|\/)demo(?:\/|\.|$)/.test(location.pathname) ? 'demo' : 'contact';
-      return { company_name: clean('company_name'), contact_name: clean('contact_name'), email: clean('email').toLowerCase(), phone: clean('phone') || null, estimated_users: Number.isInteger(count) && count >= 1 && count <= 10000 ? count : null, locations: clean('locations') || null, message: [team && !(Number.isInteger(count) && count >= 1 && count <= 10000) ? `${say('Teamgrootte', 'Team size')}: ${team}` : '', clean('message')].filter(Boolean).join('\n').slice(0, 4000) || null, purpose, workflow: (clean('workflow') || clean('standard')).slice(0, 200) || null };
+      return { language: window.WIPLanguage?.get() || document.documentElement.lang.slice(0, 2), company_name: clean('company_name'), contact_name: clean('contact_name'), email: clean('email').toLowerCase(), phone: clean('phone') || null, estimated_users: Number.isInteger(count) && count >= 1 && count <= 10000 ? count : null, locations: clean('locations') || null, message: [team && !(Number.isInteger(count) && count >= 1 && count <= 10000) ? `${say('Teamgrootte', 'Team size')}: ${team}` : '', clean('message')].filter(Boolean).join('\n').slice(0, 4000) || null, purpose, workflow: (clean('workflow') || clean('standard')).slice(0, 200) || null };
     }
     form.addEventListener('submit', async (event) => {
       event.preventDefault();
@@ -58,7 +58,7 @@
         // email_delivery is part of the durable receipt contract. Its presence
         // distinguishes the new persisted receipt from the historic unverified response.
         if (!response.ok || body?.ok !== true || body.status !== 'received' || !uuid.test(String(body.lead_id || '')) || !Object.hasOwn(body, 'email_delivery')) throw Object.assign(new Error('Request receipt not confirmed'), { rejected: response.status === 422, validation: response.status === 422 });
-        status(say(`Uw aanvraag is ontvangen. Referentie: ${body.lead_id}.`, `Your request has been received. Reference: ${body.lead_id}.`), 'success');
+        status(() => say(`Uw aanvraag is ontvangen. Referentie: ${body.lead_id}.`, `Your request has been received. Reference: ${body.lead_id}.`, `Ihre Anfrage ist eingegangen. Referenz: ${body.lead_id}.`), 'success');
         pending = null;
         uncertain = false;
         form.reset();

@@ -1,0 +1,2082 @@
+{
+  "1633": [
+    ",",
+    ","
+  ],
+  "1634": [
+    "1 source",
+    "1 Quelle"
+  ],
+  "1635": [
+    "Actions",
+    "Maßnahmen"
+  ],
+  "1636": [
+    "Complete the process with follow-up, review and reporting.",
+    "Schließen Sie den Prozess mit Nachverfolgung, Prüfung und Berichterstellung ab."
+  ],
+  "1637": [
+    "Managing weld inspection deviations | WeldInspect Pro",
+    "Abweichungen bei der Schweißnahtprüfung verwalten | WeldInspect Pro"
+  ],
+  "1638": [
+    "Weld inspection deviations: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Abweichungen bei der Schweißnahtprüfung: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1639": [
+    "Working with audits in mind",
+    "Auditvorbereitung im Arbeitsalltag"
+  ],
+  "1640": [
+    "Manage checkpoints, corrective actions and project status.",
+    "Verwalten Sie Prüfpunkte, Korrekturmaßnahmen und den Projektstatus."
+  ],
+  "1641": [
+    "Manage a weld inspection checklist with clear statuses, findings, photos, comments, open actions and technical file context.",
+    "Verwalten Sie eine Checkliste für die Schweißnahtprüfung mit klaren Statusangaben, Befunden, Fotos, Anmerkungen, offenen Maßnahmen und zugehöriger Dokumentation."
+  ],
+  "1642": [
+    "Keep weld records, WPS/WPQ, inspections, evidence, reporting and handover organised in a digital welding file.",
+    "Verwalten Sie Schweißnahtdatensätze, WPS/WPQ, Prüfungen, Nachweise, Berichte und Übergabe übersichtlich in einer digitalen Schweißdokumentation."
+  ],
+  "1643": [
+    "Manage welds, checkpoints, findings, corrective actions, inspection status and reporting in a structured workflow.",
+    "Verwalten Sie Schweißnähte, Prüfpunkte, Befunde, Korrekturmaßnahmen, Prüfstatus und Berichte in einem strukturierten Arbeitsablauf."
+  ],
+  "1644": [
+    "Controlled weld inspection",
+    "Geregelte Schweißnahtprüfung"
+  ],
+  "1645": [
+    "See the practical connections with inspection, evidence, documents and handover.",
+    "Erfahren Sie, wie Prüfung, Nachweise, Dokumente und Übergabe in der Praxis zusammenhängen."
+  ],
+  "1646": [
+    "See how WeldInspect Pro helps project teams keep documentation structured during execution.",
+    "Erfahren Sie, wie WeldInspect Pro Projektteams dabei unterstützt, ihre Dokumentation während der Ausführung strukturiert zu halten."
+  ],
+  "1647": [
+    "Also see the pages on",
+    "Lesen Sie auch die Seiten zu"
+  ],
+  "1648": [
+    "Explore WeldInspect Pro pricing and evaluation options, including the trial, demo, monthly plan, annual plan and custom arrangements.",
+    "Informieren Sie sich über Preise und Testmöglichkeiten von WeldInspect Pro, einschließlich Testphase, Demo, Monatsabonnement, Jahresabonnement und individuellen Vereinbarungen."
+  ],
+  "1649": [
+    "Explore projects, welds, inspections, WPS/WPQ context, evidence, documents and technical file preparation before choosing a paid option.",
+    "Sehen Sie sich Projekte, Schweißnähte, Prüfungen, WPS/WPQ-Zusammenhänge, Nachweise, Dokumente und den Dokumentationsaufbau an, bevor Sie ein kostenpflichtiges Angebot wählen."
+  ],
+  "1650": [
+    "Review together how projects, welds, inspections, WPS/WPQ, evidence and CE technical file context come together in a controlled process.",
+    "Sehen Sie sich gemeinsam an, wie Projekte, Schweißnähte, Prüfungen, WPS/WPQ, Nachweise und CE-Dokumentation in einem geregelten Prozess zusammengeführt werden."
+  ],
+  "1651": [
+    "Key Dutch discovery links",
+    "Wichtige niederländische Themenseiten"
+  ],
+  "1652": [
+    "Key links",
+    "Wichtige Links"
+  ],
+  "1653": [
+    "Key benefits",
+    "Wichtigste Vorteile"
+  ],
+  "1654": [
+    "Evaluate the product workflow, commercial options and documentation context, using Tasche Staalbouw's experience as a practical reference.",
+    "Bewerten Sie den Produktarbeitsablauf, die kommerziellen Angebote und den Dokumentationskontext anhand der Erfahrungen von Tasche Staalbouw als Praxisbeispiel."
+  ],
+  "1655": [
+    "Assess how inspections, evidence and technical file preparation remain connected.",
+    "Prüfen Sie, wie Prüfungen, Nachweise und Dokumentationsaufbau miteinander verbunden bleiben."
+  ],
+  "1656": [
+    "Determine which inspections and reports are required at each stage.",
+    "Legen Sie fest, welche Prüfungen und Berichte in jeder Phase erforderlich sind."
+  ],
+  "1657": [
+    "Prepare CE technical file information during execution with linked projects, welds, inspections, evidence, documents and open items.",
+    "Bereiten Sie Informationen für die CE-Dokumentation während der Ausführung vor, mit verknüpften Projekten, Schweißnähten, Prüfungen, Nachweisen, Dokumenten und offenen Punkten."
+  ],
+  "1658": [
+    "Prepare project documentation during execution.",
+    "Bereiten Sie die Projektdokumentation während der Ausführung vor."
+  ],
+  "1659": [
+    "Does a complete technical file mean the project has been formally accepted?",
+    "Bedeutet eine vollständige Dokumentation, dass das Projekt formell abgenommen wurde?"
+  ],
+  "1660": [
+    "Clearer status for each weld, inspection and project stage.",
+    "Klarer Status für jede Schweißnaht, Prüfung und Projektphase."
+  ],
+  "1661": [
+    "Record findings clearly",
+    "Befunde klar dokumentieren"
+  ],
+  "1662": [
+    "Record findings and corrective actions",
+    "Befunde und Korrekturmaßnahmen dokumentieren"
+  ],
+  "1663": [
+    "Findings become more valuable when photos, locations and follow-up are recorded immediately.",
+    "Befunde werden aussagekräftiger, wenn Foto, Ort und Nachverfolgung unmittelbar dokumentiert werden."
+  ],
+  "1664": [
+    "Keep documents with the correct project structure and version.",
+    "Ordnen Sie Dokumente der richtigen Projektstruktur und Version zu."
+  ],
+  "1665": [
+    "Store photos with clear weld and inspection context.",
+    "Speichern Sie Fotos mit eindeutigem Bezug zur Schweißnaht und Prüfung."
+  ],
+  "1666": [
+    "Keep references consistent within project records.",
+    "Pflegen Sie Verweise in Projektdatensätzen einheitlich."
+  ],
+  "1667": [
+    "Evidence immediately available",
+    "Nachweise sofort verfügbar"
+  ],
+  "1668": [
+    "Evidence, certificates and reporting items are available earlier for review.",
+    "Nachweise, Zertifikate und Berichtspunkte stehen früher zur Prüfung bereit."
+  ],
+  "1669": [
+    "Prepare evidence more effectively",
+    "Nachweise besser vorbereiten"
+  ],
+  "1670": [
+    "Controlled weld inspection connects execution, evidence and responsibility. The team can retrieve source information, discuss open questions and record who carries out a follow-up action or reviews a record under its own procedure.",
+    "Geregelte Schweißnahtprüfung verbindet Ausführung, Nachweise und Verantwortung. Das Team kann die Ausgangsinformationen wiederfinden, offene Fragen besprechen und festhalten, wer gemäß dem eigenen Verfahren eine Folgemaßnahme ausführt oder einen Datensatz prüft."
+  ],
+  "1671": [
+    "EN 1090 documentation in a project context connects execution, evidence and responsibility. The team can retrieve source information, discuss open questions and record who carries out a follow-up action or reviews a record under its own procedure.",
+    "EN-1090-Dokumentation im Projektkontext verbindet Ausführung, Nachweise und Verantwortung. Das Team kann die Ausgangsinformationen wiederfinden, offene Fragen besprechen und festhalten, wer gemäß dem eigenen Verfahren eine Folgemaßnahme ausführt oder einen Datensatz prüft."
+  ],
+  "1672": [
+    "The process from shop floor to handover connects execution, evidence and responsibility. The team can retrieve source information, discuss open questions and record who carries out a follow-up action or reviews a record under its own procedure.",
+    "Der Ablauf von der Werkstatt bis zur Übergabe verbindet Ausführung, Nachweise und Verantwortung. Das Team kann die Ausgangsinformationen wiederfinden, offene Fragen besprechen und festhalten, wer gemäß dem eigenen Verfahren eine Folgemaßnahme ausführt oder einen Datensatz prüft."
+  ],
+  "1673": [
+    "Blog",
+    "Blog"
+  ],
+  "1674": [
+    "Build up the technical file status at each project stage instead of collecting everything afterwards.",
+    "Bauen Sie den Dokumentationsstand in jeder Projektphase auf, statt alles nachträglich zusammenzutragen."
+  ],
+  "1675": [
+    "CE technical file requirements: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Anforderungen an die CE-Dokumentation: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1676": [
+    "CE technical files for structural steelwork: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "CE-Dokumentation im Stahlbau: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1677": [
+    "CE marking in structural steelwork | WeldInspect Pro",
+    "CE-Kennzeichnung im Stahlbau | WeldInspect Pro"
+  ],
+  "1678": [
+    "CE marking in structural steelwork: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "CE-Kennzeichnung im Stahlbau: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1679": [
+    "CE technical file checklist for structural steelwork | WeldInspect Pro",
+    "Checkliste für die CE-Dokumentation im Stahlbau | WeldInspect Pro"
+  ],
+  "1680": [
+    "CE technical file checklist for structural steelwork projects.",
+    "Checkliste für die CE-Dokumentation bei Stahlbauprojekten."
+  ],
+  "1681": [
+    "CE technical file requirements | WeldInspect Pro",
+    "Anforderungen an die CE-Dokumentation | WeldInspect Pro"
+  ],
+  "1682": [
+    "Prepare the CE technical file",
+    "CE-Dokumentation fertigstellen"
+  ],
+  "1683": [
+    "Build the CE technical file during the project",
+    "CE-Dokumentation während des Projekts aufbauen"
+  ],
+  "1684": [
+    "Build the CE technical file during the project | WeldInspect Pro",
+    "CE-Dokumentation während des Projekts aufbauen | WeldInspect Pro"
+  ],
+  "1685": [
+    "Build the CE technical file during the project: applying it in an ongoing project",
+    "CE-Dokumentation während des Projekts aufbauen: Anwendung im laufenden Projekt"
+  ],
+  "1686": [
+    "CE technical file software with project documentation, evidence and open items",
+    "Software für die CE-Dokumentation mit Projektdokumenten, Nachweisen und offenen Punkten"
+  ],
+  "1687": [
+    "CE technical file software for structural steelwork",
+    "Software für die CE-Dokumentation im Stahlbau"
+  ],
+  "1688": [
+    "CE technical files for structural steelwork | WeldInspect Pro",
+    "CE-Dokumentation im Stahlbau | WeldInspect Pro"
+  ],
+  "1689": [
+    "Prepare the CE technical file during execution",
+    "CE-Dokumentation während der Ausführung vorbereiten"
+  ],
+  "1690": [
+    "Categories",
+    "Kategorien"
+  ],
+  "1691": [
+    "A checklist without copying the standard text",
+    "Checkliste ohne Übernahme des Normtexts"
+  ],
+  "1692": [
+    "Topic cluster pages",
+    "Themenseiten"
+  ],
+  "1693": [
+    "Complete guide to CE technical files for structural steelwork: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Vollständiger Leitfaden zur CE-Dokumentation im Stahlbau: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1694": [
+    "Complete guide to CE technical files for structural steelwork | WeldInspect Pro",
+    "Vollständiger Leitfaden zur CE-Dokumentation im Stahlbau | WeldInspect Pro"
+  ],
+  "1695": [
+    "Complete guide to EN 1090 | WeldInspect Pro",
+    "Vollständiger Leitfaden zu EN 1090 | WeldInspect Pro"
+  ],
+  "1696": [
+    "Complete guide to EN 1090: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Vollständiger Leitfaden zu EN 1090: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1697": [
+    "Complete guide to ISO 3834 | WeldInspect Pro",
+    "Vollständiger Leitfaden zu ISO 3834 | WeldInspect Pro"
+  ],
+  "1698": [
+    "Complete guide to ISO 3834: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Vollständiger Leitfaden zu ISO 3834: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1699": [
+    "Complete guide to WPS/WPQ management | WeldInspect Pro",
+    "Vollständiger Leitfaden zur WPS/WPQ-Verwaltung | WeldInspect Pro"
+  ],
+  "1700": [
+    "Complete guide to WPS/WPQ management: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Vollständiger Leitfaden zur WPS/WPQ-Verwaltung: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1701": [
+    "Complete guide to welding quality assurance | WeldInspect Pro",
+    "Vollständiger Leitfaden zur Qualitätssicherung beim Schweißen | WeldInspect Pro"
+  ],
+  "1702": [
+    "Complete guide to welding quality assurance: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Vollständiger Leitfaden zur Qualitätssicherung beim Schweißen: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1703": [
+    "Complete guide to weld inspection | WeldInspect Pro",
+    "Vollständiger Leitfaden zur Schweißnahtprüfung | WeldInspect Pro"
+  ],
+  "1704": [
+    "Complete guide to weld inspection: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Vollständiger Leitfaden zur Schweißnahtprüfung: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1705": [
+    "Complete guide to EN 1090 documentation in projects",
+    "Vollständiger Leitfaden zur EN-1090-Dokumentation in Projekten"
+  ],
+  "1706": [
+    "Complete guide to EN 1090 documentation in projects | WeldInspect Pro",
+    "Vollständiger Leitfaden zur EN-1090-Dokumentation in Projekten | WeldInspect Pro"
+  ],
+  "1707": [
+    "Complete guide to EN 1090 documentation in projects: applying it in an ongoing project",
+    "Vollständiger Leitfaden zur EN-1090-Dokumentation in Projekten: Anwendung im laufenden Projekt"
+  ],
+  "1708": [
+    "Complete guide to ISO 3834 documentation",
+    "Vollständiger Leitfaden zur ISO-3834-Dokumentation"
+  ],
+  "1709": [
+    "Complete guide to ISO 3834 documentation | WeldInspect Pro",
+    "Vollständiger Leitfaden zur ISO-3834-Dokumentation | WeldInspect Pro"
+  ],
+  "1710": [
+    "Complete guide to ISO 3834 documentation: applying it in an ongoing project",
+    "Vollständiger Leitfaden zur ISO-3834-Dokumentation: Anwendung im laufenden Projekt"
+  ],
+  "1711": [
+    "Complete guide to digital weld inspection",
+    "Vollständiger Leitfaden zur digitalen Schweißnahtprüfung"
+  ],
+  "1712": [
+    "Complete guide to digital weld inspection | WeldInspect Pro",
+    "Vollständiger Leitfaden zur digitalen Schweißnahtprüfung | WeldInspect Pro"
+  ],
+  "1713": [
+    "Complete guide to digital weld inspection: applying it in an ongoing project",
+    "Vollständiger Leitfaden zur digitalen Schweißnahtprüfung: Anwendung im laufenden Projekt"
+  ],
+  "1714": [
+    "Structural steelwork technical files | WeldInspect Pro",
+    "Konstruktionsdokumentation im Stahlbau | WeldInspect Pro"
+  ],
+  "1715": [
+    "Structural steelwork technical files: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Konstruktionsdokumentation im Stahlbau: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1716": [
+    "Contact | WeldInspect Pro Netherlands",
+    "Kontakt | WeldInspect Pro Niederlande"
+  ],
+  "1717": [
+    "Check the project structure, drawings and weld list.",
+    "Prüfen Sie Projektstruktur, Zeichnungen und Schweißnahtliste."
+  ],
+  "1718": [
+    "Regularly check that evidence and status keep pace with the project.",
+    "Prüfen Sie regelmäßig, ob Nachweise und Status mit dem Projektfortschritt Schritt halten."
+  ],
+  "1719": [
+    "Verifiable basis for execution",
+    "Nachprüfbare Ausführungsgrundlage"
+  ],
+  "1720": [
+    "Checkpoints, status and follow-up",
+    "Prüfpunkte, Status und Nachverfolgung"
+  ],
+  "1721": [
+    "The practical benefit lies in connecting the project, weld record, inspection, evidence and reporting. Recording information at the right time reduces the work a team has to reconstruct at handover. WeldInspect Pro supports this documentation workflow; official standard texts, certification and formal conformity decisions remain authoritative.",
+    "Der praktische Nutzen liegt in der Verbindung von Projekt, Schweißnahtdatensatz, Prüfung, Nachweisen und Berichterstellung. Wenn Informationen zum richtigen Zeitpunkt erfasst werden, muss das Team bei der Übergabe weniger nachträglich rekonstruieren. WeldInspect Pro unterstützt diesen Dokumentationsablauf; offizielle Normtexte, Zertifizierung und formelle Konformitätsentscheidungen bleiben maßgeblich."
+  ],
+  "1722": [
+    "The software organises project, weld, inspection and evidence records and supports report preparation. It does not replace a standard text, certification body or authorised reviewer. Formal decisions remain outside the software.",
+    "Die Software organisiert Projekt-, Schweißnaht-, Prüf- und Nachweisdatensätze und unterstützt die Berichtsvorbereitung. Sie ersetzt weder Normtexte noch eine Zertifizierungsstelle oder eine befugte prüfende Person. Formelle Entscheidungen bleiben außerhalb der Software."
+  ],
+  "1723": [
+    "The terms overlap, but weld inspection can have a broader scope. The chosen project procedure determines the exact content and responsibilities.",
+    "Die Begriffe überschneiden sich, doch die Schweißnahtprüfung kann einen größeren Umfang haben. Das gewählte Projektverfahren bestimmt die genauen Inhalte und Verantwortlichkeiten."
+  ],
+  "1724": [
+    "The workflow is intended for steelwork companies, QA/QC teams, welding coordinators, inspectors and documentation managers. Each role works within the same project context with its own responsibility. A demo shows how this fits existing procedures.",
+    "Der Arbeitsablauf richtet sich an Stahlbauunternehmen, QA/QC-Teams, Schweißaufsichtspersonen, Prüfer und Dokumentationsverantwortliche. Jede Rolle arbeitet im selben Projektkontext mit eigener Verantwortung. Eine Demo zeigt, wie dies zu bestehenden Verfahren passt."
+  ],
+  "1725": [
+    "Define the project structure, roles and document types.",
+    "Legen Sie Projektstruktur, Rollen und Dokumenttypen fest."
+  ],
+  "1726": [
+    "Examples include drawings, material certificates, WPS/WPQ context, inspection reports and declarations.",
+    "Dazu gehören beispielsweise Zeichnungen, Materialzeugnisse, WPS/WPQ-Zusammenhänge, Prüfberichte und Erklärungen."
+  ],
+  "1727": [
+    "Digital inspection records reduce searching and make follow-up clearer during execution.",
+    "Digitale Prüfdatensätze verringern den Suchaufwand und machen die Nachverfolgung während der Ausführung übersichtlicher."
+  ],
+  "1728": [
+    "Digital quality assurance is about verifiability. In structural steelwork and welding, technically sound execution is not enough; you must also be able to show which requirements applied, who performed checks, which documents were used and how deviations were followed up.",
+    "Digitale Qualitätssicherung bedeutet Nachweisbarkeit. Im Stahlbau und in der Schweißtechnik genügt eine technisch einwandfreie Ausführung nicht; Sie müssen auch nachweisen können, welche Anforderungen galten, wer geprüft hat, welche Dokumente verwendet wurden und wie Abweichungen nachverfolgt wurden."
+  ],
+  "1729": [
+    "Digital weld inspection is particularly useful when it clarifies day-to-day work sooner. Inspectors record findings while the work is visible. Coordinators can then see which welds are complete, which actions remain open and which evidence is already available for reporting or CE technical file preparation.",
+    "Digitale Schweißnahtprüfung hilft besonders dann, wenn der Arbeitsalltag schneller übersichtlich wird. Prüfer dokumentieren Befunde, solange die Arbeiten sichtbar sind. Koordinatoren sehen anschließend, welche Schweißnähte fertig sind, welche Maßnahmen offenstehen und welche Nachweise bereits für Berichte oder die CE-Dokumentation vorliegen."
+  ],
+  "1730": [
+    "Digital weld inspection with a weld register, inspection reports and technical file handover",
+    "Digitale Schweißnahtprüfung mit Schweißnahtregister, Prüfberichten und Dokumentationsübergabe"
+  ],
+  "1731": [
+    "Organise digital weld inspection",
+    "Digitale Schweißnahtprüfung organisieren"
+  ],
+  "1732": [
+    "Digital weld inspection connects the weld register with inspection reports, photos, documents, review and reporting. Its value lies in preserving project context and traceability as well as working without paper.",
+    "Digitale Schweißnahtprüfung verbindet das Schweißnahtregister mit Prüfberichten, Fotos, Dokumenten, Prüfung und Berichterstellung. Ihr Nutzen liegt sowohl im papierlosen Arbeiten als auch im Erhalt von Projektzusammenhängen und Rückverfolgbarkeit."
+  ],
+  "1733": [
+    "Digital weld inspection connects the weld register with inspection reports, photos, documents, review and reporting. Its value lies in preserving project context and traceability as well as working without paper. The software supports retrieval, follow-up and report preparation, while technical and formal decisions remain with authorised people.",
+    "Digitale Schweißnahtprüfung verbindet das Schweißnahtregister mit Prüfberichten, Fotos, Dokumenten, Prüfung und Berichterstellung. Ihr Nutzen liegt sowohl im papierlosen Arbeiten als auch im Erhalt von Projektzusammenhängen und Rückverfolgbarkeit. Die Software unterstützt das Auffinden, die Nachverfolgung und die Berichtsvorbereitung; technische und formelle Entscheidungen bleiben bei befugten Personen."
+  ],
+  "1734": [
+    "Digital weld inspection for structural steelwork projects | WeldInspect Pro",
+    "Digitale Schweißnahtprüfung für Stahlbauprojekte | WeldInspect Pro"
+  ],
+  "1735": [
+    "Digital records avoid repeatedly transcribing information. The project team can see more quickly which version is current and which actions remain open. The quality of data entry and review still depends on clear procedures and authorised users.",
+    "Digitale Erfassung vermeidet die mehrfache Übertragung von Informationen. Das Projektteam erkennt schneller, welche Version aktuell ist und welche Maßnahmen noch offenstehen. Die Qualität der Eingabe und Bewertung hängt weiterhin von klaren Verfahren und befugten Nutzern ab."
+  ],
+  "1736": [
+    "Digitise inspection, standards assurance and technical file preparation in one workflow.",
+    "Digitalisieren Sie Prüfung, die Absicherung von Normanforderungen und den Dokumentationsaufbau in einem Arbeitsablauf."
+  ],
+  "1737": [
+    "Document management for structural steelwork | WeldInspect Pro",
+    "Dokumentenverwaltung im Stahlbau | WeldInspect Pro"
+  ],
+  "1738": [
+    "Document management for structural steelwork: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Dokumentenverwaltung im Stahlbau: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1739": [
+    "Track technical file readiness",
+    "Bereitschaft der Dokumentation verfolgen"
+  ],
+  "1740": [
+    "Technical file preparation starts before handover. Missing documents, open actions and unlinked evidence become visible earlier when the team records information during execution. This supports a controlled handover without promising CE approval.",
+    "Der Dokumentationsaufbau beginnt nicht erst bei der Übergabe. Fehlende Dokumente, offene Maßnahmen und nicht zugeordnete Nachweise werden früher sichtbar, wenn das Team während der Ausführung Informationen erfasst. Das unterstützt eine geregelte Übergabe, ohne eine CE-Zulassung zu versprechen."
+  ],
+  "1741": [
+    "Technical file preparation during execution",
+    "Dokumentationsaufbau während der Ausführung"
+  ],
+  "1742": [
+    "Technical file preparation works better when evidence, reports and document status develop alongside execution.",
+    "Der Dokumentationsaufbau funktioniert besser, wenn Nachweise, Berichte und Dokumentstatus mit der Ausführung wachsen."
+  ],
+  "1743": [
+    "Technical file preparation becomes an ongoing process when evidence is linked during execution. Missing information comes to light earlier. The technical file status supports preparation but is not an automatic declaration of conformity.",
+    "Der Dokumentationsaufbau wird zu einem fortlaufenden Prozess, wenn Nachweise während der Ausführung verknüpft werden. Fehlende Informationen werden früher sichtbar. Der Dokumentationsstand unterstützt die Vorbereitung, stellt jedoch keine automatische Konformitätserklärung dar."
+  ],
+  "1744": [
+    "Clearer reporting for handover and internal discussions.",
+    "Übersichtlichere Berichte für Übergabe und interne Besprechungen."
+  ],
+  "1745": [
+    "Clarity on requirements",
+    "Klarheit über Anforderungen"
+  ],
+  "1746": [
+    "EN 1090 audit preparation | WeldInspect Pro",
+    "Auditvorbereitung nach EN 1090 | WeldInspect Pro"
+  ],
+  "1747": [
+    "EN 1090 audit preparation: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Auditvorbereitung nach EN 1090: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1748": [
+    "Supporting EN 1090 certification | WeldInspect Pro",
+    "Zertifizierung nach EN 1090 unterstützen | WeldInspect Pro"
+  ],
+  "1749": [
+    "EN 1090 certification: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Zertifizierung nach EN 1090: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1750": [
+    "EN 1090 checklist | WeldInspect Pro",
+    "Checkliste für EN 1090 | WeldInspect Pro"
+  ],
+  "1751": [
+    "EN 1090 checklist: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Checkliste für EN 1090: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1752": [
+    "EN 1090 complete guide | WeldInspect Pro",
+    "EN 1090: vollständiger Leitfaden | WeldInspect Pro"
+  ],
+  "1753": [
+    "EN 1090 complete guide: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "EN 1090, vollständiger Leitfaden: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1754": [
+    "Manage EN 1090 requirements digitally | WeldInspect Pro",
+    "Anforderungen nach EN 1090 digital verwalten | WeldInspect Pro"
+  ],
+  "1755": [
+    "EN 1090 requirements: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Anforderungen nach EN 1090: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1756": [
+    "EN 1090 is not a simple software checklist. It concerns project documentation, production control, material information, inspections and formal assessment. WeldInspect Pro supports the organisation of this information; standard texts and decisions remain authoritative.",
+    "EN 1090 ist keine einfache Checkliste in einer Software. Die Norm betrifft Projektdokumentation, Produktionskontrolle, Materialinformationen, Prüfungen und formelle Bewertung. WeldInspect Pro unterstützt die Organisation dieser Informationen; Normtexte und Entscheidungen bleiben maßgeblich."
+  ],
+  "1757": [
+    "Choosing EN 1090 software",
+    "Software für EN 1090 auswählen"
+  ],
+  "1758": [
+    "EN 1090 software overview with weld inspections and CE technical file status",
+    "Softwareübersicht für EN 1090 mit Schweißnahtprüfungen und Status der CE-Dokumentation"
+  ],
+  "1759": [
+    "EN 1090 software for weld inspections and CE technical files | WeldInspect Pro",
+    "EN-1090-Software für Schweißnahtprüfungen und CE-Dokumentation | WeldInspect Pro"
+  ],
+  "1760": [
+    "EN 1090 structural steelwork software | WeldInspect Pro",
+    "EN-1090-Software für den Stahlbau | WeldInspect Pro"
+  ],
+  "1761": [
+    "EN 1090 structural steelwork software: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "EN-1090-Software für den Stahlbau: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1762": [
+    "EN 1090 checklist at project start",
+    "EN-1090-Checkliste zum Projektstart"
+  ],
+  "1763": [
+    "EN 1090 checklist at project start | WeldInspect Pro",
+    "EN-1090-Checkliste zum Projektstart | WeldInspect Pro"
+  ],
+  "1764": [
+    "EN 1090 checklist at project start: applying it in an ongoing project",
+    "EN-1090-Checkliste zum Projektstart: Anwendung im laufenden Projekt"
+  ],
+  "1765": [
+    "EN 1090 documentation in a project context",
+    "EN-1090-Dokumentation im Projektkontext"
+  ],
+  "1766": [
+    "EN 1090 documentation develops throughout a structural steelwork project. WeldInspect Pro helps QA/QC, welding coordination and project teams keep the weld register, inspection reports, WPS/WPQR references, material information, evidence and technical file status connected.",
+    "Die EN-1090-Dokumentation entsteht im gesamten Verlauf eines Stahlbauprojekts. WeldInspect Pro unterstützt QA/QC, Schweißaufsicht und Projektteams dabei, Schweißnahtregister, Prüfberichte, WPS/WPQR-Verweise, Materialinformationen, Nachweise und Dokumentationsstand miteinander zu verbinden."
+  ],
+  "1767": [
+    "EN 1090 documentation develops throughout a structural steelwork project. WeldInspect Pro helps QA/QC, welding coordination and project teams keep the weld register, inspection reports, WPS/WPQR references, material information, evidence and technical file status connected. The software supports retrieval, follow-up and report preparation, while technical and formal decisions remain with authorised people.",
+    "Die EN-1090-Dokumentation entsteht im gesamten Verlauf eines Stahlbauprojekts. WeldInspect Pro unterstützt QA/QC, Schweißaufsicht und Projektteams dabei, Schweißnahtregister, Prüfberichte, WPS/WPQR-Verweise, Materialinformationen, Nachweise und Dokumentationsstand miteinander zu verbinden. Die Software unterstützt das Auffinden, die Nachverfolgung und die Berichtsvorbereitung; technische und formelle Entscheidungen bleiben bei befugten Personen."
+  ],
+  "1768": [
+    "Organise EN 1090 documentation | WeldInspect Pro",
+    "EN-1090-Dokumentation organisieren | WeldInspect Pro"
+  ],
+  "1769": [
+    "Organise EN 1090 documentation.",
+    "EN-1090-Dokumentation organisieren."
+  ],
+  "1770": [
+    "EN 1090 documentation requires more than separate reports. Teams must demonstrate what information is available, how production and inspection were tracked and which documents belong in the handover. A digital workflow helps maintain these connections during execution.",
+    "EN-1090-Dokumentation erfordert mehr als einzelne Berichte. Teams müssen nachweisen, welche Informationen vorliegen, wie Produktion und Prüfung verfolgt wurden und welche Dokumente zur Übergabe gehören. Ein digitaler Arbeitsablauf hilft, diese Zusammenhänge während der Ausführung zu erhalten."
+  ],
+  "1771": [
+    "EXC classes explained | WeldInspect Pro",
+    "EXC-Klassen erklärt | WeldInspect Pro"
+  ],
+  "1772": [
+    "EXC classes explained: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "EXC-Klassen erklärt: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1773": [
+    "EXC2 software for structural steelwork | WeldInspect Pro",
+    "EXC2-Software für den Stahlbau | WeldInspect Pro"
+  ],
+  "1774": [
+    "A CE technical file contains evidence that project documentation, production data, inspections and handover information are available in a structured form. The exact requirements depend on the project, standards context and formal assessment. Software helps by keeping information retrievable and connected.",
+    "Eine CE-Dokumentation enthält Nachweise, dass Projektdokumentation, Produktionsdaten, Prüfungen und Übergabeinformationen strukturiert vorliegen. Die genauen Anforderungen hängen vom Projekt, dem Normkontext und der formellen Bewertung ab. Software hilft, Informationen auffindbar und miteinander verknüpft zu halten."
+  ],
+  "1775": [
+    "A CE technical file often becomes urgent only late in the project, although the evidence is created much earlier. Linking inspections, material certificates, WPS/WPQ context and reports during the project keeps it clear what is complete and where action is still needed.",
+    "Die CE-Dokumentation wird oft erst spät dringend, obwohl die Nachweise viel früher entstehen. Wenn Prüfungen, Materialzeugnisse, WPS/WPQ-Zusammenhänge und Berichte bereits während des Projekts verknüpft werden, bleibt sichtbar, was vollständig ist und wo noch Handlungsbedarf besteht."
+  ],
+  "1776": [
+    "A WPQ is part of the project documentation. In practice, a team needs to see which qualification context is relevant, what it relates to and which inspections or reports are connected to it.",
+    "Eine WPQ gehört zur Projektdokumentation. In der Praxis muss ein Team erkennen können, welcher Qualifikationskontext relevant ist, wozu er gehört und welche Prüfungen oder Berichte damit zusammenhängen."
+  ],
+  "1777": [
+    "A WPS provides procedure context that must remain accessible alongside welding work and inspections.",
+    "Eine WPS liefert den Verfahrenskontext, der bei Schweißarbeiten und Prüfungen auffindbar bleiben muss."
+  ],
+  "1778": [
+    "A finding factually describes what was observed and where. A corrective action is assigned an owner and follow-up status so it does not get lost in separate messages. After the work is completed, an authorised reviewer can assess the new situation.",
+    "Ein Befund beschreibt sachlich, was wo beobachtet wurde. Einer Korrekturmaßnahme werden ein Verantwortlicher und ein Bearbeitungsstatus zugewiesen, damit sie nicht in einzelnen Nachrichten verloren geht. Nach der Ausführung kann eine befugte prüfende Person den neuen Zustand bewerten."
+  ],
+  "1779": [
+    "A checklist helps make inspection work less dependent on individual reminders. Its value lies in project context: the right welds, the right documents, clear status and evidence that can be retrieved later.",
+    "Eine Checkliste macht Prüfarbeiten weniger abhängig von einzelnen Erinnerungen. Ihr Nutzen liegt im Projektkontext: die richtigen Schweißnähte, die richtigen Dokumente, ein klarer Status und später wieder auffindbare Nachweise."
+  ],
+  "1780": [
+    "A dashboard is useful when it answers practical questions. Which inspections are complete? Where are documents missing? Which open actions block handover? Which parts of the project need further review?",
+    "Ein Dashboard ist nützlich, wenn es praktische Fragen beantwortet. Welche Prüfungen sind abgeschlossen? Wo fehlen Dokumente? Welche offenen Maßnahmen blockieren die Übergabe? Welche Projektteile müssen zusätzlich geprüft werden?"
+  ],
+  "1781": [
+    "A good overview shows status, risks, open actions and missing evidence.",
+    "Eine gute Übersicht zeigt Status, Risiken, offene Maßnahmen und fehlende Nachweise."
+  ],
+  "1782": [
+    "An identifiable weld number is the basis for inspection status, evidence and document references. The register makes the scope of work and progress visible. From the same structure, the team can navigate to the underlying records.",
+    "Eine eindeutige Schweißnahtnummer bildet die Grundlage für Prüfstatus, Nachweise und Dokumentverweise. Das Register macht Arbeitsumfang und Fortschritt sichtbar. Aus derselben Struktur gelangt das Team zu den zugehörigen Datensätzen."
+  ],
+  "1783": [
+    "An inspection photo is useful only when its weld and finding are clearly identified. WeldInspect Pro preserves that relationship alongside status, comments and follow-up. This helps QA/QC assess more precisely what is complete and what still needs attention.",
+    "Ein Prüffoto ist nur dann brauchbar, wenn klar ist, zu welcher Schweißnaht und welchem Befund es gehört. WeldInspect Pro bewahrt diesen Bezug zusammen mit Status, Anmerkungen und Nachverfolgung. So kann QA/QC gezielter bewerten, was vollständig ist und was noch Aufmerksamkeit erfordert."
+  ],
+  "1784": [
+    "An inspection report describes the check, finding, status and any follow-up action. Photos and documents support the record when their relationship remains clear. QA/QC and welding coordination review the content according to their roles.",
+    "Ein Prüfbericht beschreibt die Kontrolle, den Befund, den Status und etwaige Folgemaßnahmen. Fotos und Dokumente unterstützen den Datensatz, wenn ihr Bezug klar bleibt. QA/QC und Schweißaufsicht bewerten die Inhalte entsprechend ihrer Rolle."
+  ],
+  "1785": [
+    "A practical checklist for EN 1090 documentation work without replacing the official standard text.",
+    "Eine praktische Checkliste für die Dokumentationsarbeit nach EN 1090, ohne den offiziellen Normtext zu ersetzen."
+  ],
+  "1786": [
+    "A practical checklist for preparation, execution and handover.",
+    "Eine praktische Checkliste für Vorbereitung, Ausführung und Übergabe."
+  ],
+  "1787": [
+    "A practical guide for teams that want to manage weld inspections, findings, photos and technical file information in a structured way.",
+    "Ein praktischer Leitfaden für Teams, die Schweißnahtprüfungen, Befunde, Fotos und Dokumentationsinformationen strukturiert verwalten möchten."
+  ],
+  "1788": [
+    "A practical explanation of technical file components without replacing official standard texts.",
+    "Eine praktische Erläuterung der Dokumentationsbestandteile, ohne offizielle Normtexte zu ersetzen."
+  ],
+  "1789": [
+    "A practical explanation for teams that want to organise structural steelwork documentation.",
+    "Eine praktische Erläuterung für Teams, die ihre Stahlbaudokumentation organisieren möchten."
+  ],
+  "1790": [
+    "Start with the product workflow",
+    "Zuerst den Produktarbeitsablauf kennenlernen"
+  ],
+  "1791": [
+    "Evaluate with a practical reference",
+    "Anhand eines Praxisbeispiels bewerten"
+  ],
+  "1792": [
+    "EXC2 software: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "EXC2-Software: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1793": [
+    "Excel can start as a simple list, but it quickly becomes fragile on larger projects. Photos are stored elsewhere, documents have separate versions and open actions get lost in comments or email. A connected workflow preserves context more effectively.",
+    "Excel kann als einfache Liste beginnen, wird bei größeren Projekten jedoch schnell fehleranfällig. Fotos liegen an anderer Stelle, Dokumente haben getrennte Versionen und offene Maßnahmen gehen in Kommentaren oder E-Mails verloren. Ein verknüpfter Arbeitsablauf erhält die Zusammenhänge besser."
+  ],
+  "1794": [
+    "Record photos during weld inspections | WeldInspect Pro",
+    "Fotos bei der Schweißnahtprüfung erfassen | WeldInspect Pro"
+  ],
+  "1795": [
+    "Link photos and findings to the correct weld.",
+    "Verknüpfen Sie Fotos und Befunde mit der richtigen Schweißnaht."
+  ],
+  "1796": [
+    "Photos seem straightforward, but in practice they quickly become separated from their context. A folder of images says little when the weld number, inspection status, drawing, WPS/WPQ context and follow-up action are missing. Good digital weld inspection therefore focuses on evidence linked directly to the correct record, rather than simply taking more photos.",
+    "Fotos erscheinen unkompliziert, verlieren in der Praxis jedoch schnell ihren Zusammenhang. Ein Bilderordner sagt wenig aus, wenn Schweißnahtnummer, Prüfstatus, Zeichnung, WPS/WPQ-Kontext und Folgemaßnahme fehlen. Gute digitale Schweißnahtprüfung setzt deshalb auf Nachweise, die direkt mit dem richtigen Datensatz verknüpft sind, statt lediglich auf mehr Fotos."
+  ],
+  "1797": [
+    "Photos become usable evidence when it is clear which weld, finding and project stage they relate to.",
+    "Fotos werden zu nutzbaren Nachweisen, wenn klar ist, zu welcher Schweißnaht, welchem Befund und welcher Projektphase sie gehören."
+  ],
+  "1798": [
+    "Continue to WeldInspect Pro contact",
+    "Weiter zum Kontakt mit WeldInspect Pro"
+  ],
+  "1799": [
+    "Go to the main product and documentation pages.",
+    "Rufen Sie die wichtigsten Produkt- und Dokumentationsseiten auf."
+  ],
+  "1800": [
+    "Use the link as a documentation aid, not as a substitute for formal assessment.",
+    "Nutzen Sie die Verknüpfung als Dokumentationshilfe, nicht als Ersatz für die formelle Bewertung."
+  ],
+  "1801": [
+    "Use a technical file status to identify missing components early.",
+    "Nutzen Sie einen Dokumentationsstatus, um fehlende Bestandteile frühzeitig sichtbar zu machen."
+  ],
+  "1802": [
+    "Use a weld inspection app for mobile inspections, photos, findings and open actions, linked to the correct weld and project documentation.",
+    "Nutzen Sie eine App für die Schweißnahtprüfung, um mobile Prüfungen, Fotos, Befunde und offene Maßnahmen mit der richtigen Schweißnaht und Projektdokumentation zu verknüpfen."
+  ],
+  "1803": [
+    "Use a practical CE technical file checklist to structure evidence, documents, inspections and handover in structural steelwork projects.",
+    "Nutzen Sie eine praktische Checkliste für die CE-Dokumentation, um Nachweise, Dokumente, Prüfungen und Übergabe in Stahlbauprojekten zu strukturieren."
+  ],
+  "1804": [
+    "Use unambiguous references to WPS documents.",
+    "Verwenden Sie eindeutige Verweise auf WPS-Dokumente."
+  ],
+  "1805": [
+    "Use structured records for better handover.",
+    "Nutzen Sie strukturierte Datensätze für eine bessere Übergabe."
+  ],
+  "1806": [
+    "Use open items to guide QA/QC discussions and handover.",
+    "Nutzen Sie offene Punkte als Steuerungsinformation für QA/QC-Besprechungen und die Übergabe."
+  ],
+  "1807": [
+    "Use open items to prepare handover earlier.",
+    "Nutzen Sie offene Punkte, um die Übergabe früher vorzubereiten."
+  ],
+  "1808": [
+    "Use an overview for team discussions and handover planning.",
+    "Nutzen Sie eine Übersicht für Teambesprechungen und die Übergabeplanung."
+  ],
+  "1809": [
+    "Use practical categories for structure without replacing official standard texts.",
+    "Nutzen Sie praktische Kategorien zur Strukturierung, ohne offizielle Normtexte zu ersetzen."
+  ],
+  "1810": [
+    "Use project statuses that bring inspection and documentation together.",
+    "Nutzen Sie Projektstatusangaben, die Prüfung und Dokumentation zusammenführen."
+  ],
+  "1811": [
+    "Use reports as working documents, not only as final deliverables.",
+    "Nutzen Sie Berichte als Arbeitsdokumente und nicht nur als Abschlussunterlagen."
+  ],
+  "1812": [
+    "Use reports to review quality information in good time.",
+    "Nutzen Sie Berichte, um Qualitätsinformationen rechtzeitig zu prüfen."
+  ],
+  "1813": [
+    "Use reports to prepare handover with less pressure.",
+    "Nutzen Sie Berichte, um die Übergabe mit weniger Zeitdruck vorzubereiten."
+  ],
+  "1814": [
+    "Use reports to prepare review meetings.",
+    "Nutzen Sie Berichte, um Prüftermine vorzubereiten."
+  ],
+  "1815": [
+    "Use reports during execution so that handover does not become a separate project at the end.",
+    "Nutzen Sie Berichte während der Ausführung, damit die Übergabe nicht zu einem eigenen Abschlussprojekt wird."
+  ],
+  "1816": [
+    "Use status information and reports that different roles can understand.",
+    "Nutzen Sie Statusangaben und Berichte, die für verschiedene Rollen verständlich sind."
+  ],
+  "1817": [
+    "Use status, date, inspector and project context to limit differences in interpretation.",
+    "Nutzen Sie Status, Datum, Prüfer und Projektkontext, um unterschiedliche Auslegungen zu begrenzen."
+  ],
+  "1818": [
+    "Related workflows",
+    "Verwandte Arbeitsabläufe"
+  ],
+  "1819": [
+    "Structured statuses distinguish between accepted, rejected, not applicable and open action. For deviations, a status without explanation is insufficient. Comments and evidence therefore remain with the same inspection record.",
+    "Strukturierte Statusangaben unterscheiden zwischen angenommen, abgelehnt, nicht zutreffend und offener Maßnahme. Bei Abweichungen reicht ein Status ohne Erläuterung nicht aus. Deshalb bleiben Anmerkungen und Nachweise beim selben Prüfdatensatz."
+  ],
+  "1820": [
+    "Guide",
+    "Leitfaden"
+  ],
+  "1821": [
+    "Guides",
+    "Leitfäden"
+  ],
+  "1822": [
+    "Guides to EN 1090 and weld inspection | WeldInspect Pro",
+    "Leitfäden zu EN 1090 und Schweißnahtprüfung | WeldInspect Pro"
+  ],
+  "1823": [
+    "Guides: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Leitfäden: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1824": [
+    "The greatest benefit goes beyond working without paper. It lies in context: which weld was inspected, which finding relates to it, which photo supports it and which action remains open. This helps teams review more quickly and approach handover with less pressure.",
+    "Der größte Vorteil geht über papierloses Arbeiten hinaus. Er liegt im Zusammenhang: Welche Schweißnaht wurde geprüft, welcher Befund gehört dazu, welches Foto belegt ihn und welche Maßnahme ist noch offen? So können Teams schneller prüfen und die Übergabe mit weniger Zeitdruck vorbereiten."
+  ],
+  "1825": [
+    "Recognising weld defects requires expertise and formal criteria. Software mainly supports documentation: where was the finding made, which photo relates to it, what is the status and what action is needed?",
+    "Das Erkennen von Schweißfehlern erfordert Fachwissen und formelle Kriterien. Software unterstützt vor allem die Dokumentation: Wo wurde der Befund festgestellt, welches Foto gehört dazu, wie ist der Status und welche Maßnahme ist erforderlich?"
+  ],
+  "1826": [
+    "The project provides context for weld numbers, inspection dates and supporting documents. From the weld register, the team can see which inspection, finding and action belongs to a weld. This structure continues through reporting and handover.",
+    "Das Projekt bildet den Rahmen für Schweißnahtnummern, Prüftermine und unterstützende Dokumente. Im Schweißnahtregister erkennt das Team, welche Prüfung, welcher Befund und welche Maßnahme zu einer Schweißnaht gehören. Diese Struktur setzt sich bis zur Berichterstellung und Übergabe fort."
+  ],
+  "1827": [
+    "How digital inspection records help keep findings, photos and status connected.",
+    "Wie digitale Prüfdatensätze dabei helfen, Befunde, Fotos und Status miteinander zu verknüpfen."
+  ],
+  "1828": [
+    "How project teams can organise EN 1090 documentation more practically.",
+    "Wie Projektteams die Dokumentation zu EN 1090 praxisnäher organisieren können."
+  ],
+  "1829": [
+    "How teams can manage welding quality information in a structured way.",
+    "Wie Teams Qualitätsinformationen zum Schweißen strukturiert verwalten können."
+  ],
+  "1830": [
+    "How visual inspection, photos and reporting come together in project documentation.",
+    "Wie Sichtprüfung, Fotos und Berichterstellung in der Projektdokumentation zusammengeführt werden."
+  ],
+  "1831": [
+    "How can you avoid review problems in welding projects?",
+    "Wie lassen sich Prüfprobleme in Schweißprojekten vermeiden?"
+  ],
+  "1832": [
+    "How can you avoid review problems in welding projects? | WeldInspect Pro",
+    "Wie lassen sich Prüfprobleme in Schweißprojekten vermeiden? | WeldInspect Pro"
+  ],
+  "1833": [
+    "How can you avoid review problems in welding projects? Applying it in an ongoing project",
+    "Wie lassen sich Prüfprobleme in Schweißprojekten vermeiden? Anwendung im laufenden Projekt"
+  ],
+  "1834": [
+    "How does weld inspection work in a digital project process?",
+    "Wie funktioniert die Schweißnahtprüfung in einem digitalen Projektprozess?"
+  ],
+  "1835": [
+    "How does weld inspection work in a digital project process? | WeldInspect Pro",
+    "Wie funktioniert die Schweißnahtprüfung in einem digitalen Projektprozess? | WeldInspect Pro"
+  ],
+  "1836": [
+    "How does weld inspection work in a digital project process? Applying it in an ongoing project",
+    "Wie funktioniert die Schweißnahtprüfung in einem digitalen Projektprozess? Anwendung im laufenden Projekt"
+  ],
+  "1837": [
+    "Home",
+    "Startseite"
+  ],
+  "1838": [
+    "Keep WPS/WPQR references linked to projects, welds, qualifications, evidence and document review for QA/QC and welding coordination.",
+    "Verknüpfen Sie WPS/WPQR-Verweise mit Projekten, Schweißnähten, Qualifikationen, Nachweisen und Dokumentenprüfung für QA/QC und Schweißaufsicht."
+  ],
+  "1839": [
+    "Keep inspection and material evidence connected.",
+    "Halten Sie Prüf- und Materialnachweise miteinander verknüpft."
+  ],
+  "1840": [
+    "Keep inspection results, corrective actions and document status together.",
+    "Halten Sie Prüfergebnisse, Korrekturmaßnahmen und Dokumentstatus zusammen."
+  ],
+  "1841": [
+    "Keep weld numbers, status, inspections and evidence together.",
+    "Halten Sie Schweißnahtnummern, Status, Prüfungen und Nachweise zusammen."
+  ],
+  "1842": [
+    "Keep procedure context visible alongside projects and welds.",
+    "Halten Sie den Verfahrenskontext bei Projekten und Schweißnähten sichtbar."
+  ],
+  "1843": [
+    "Supporting ISO 3834 certification | WeldInspect Pro",
+    "Zertifizierung nach ISO 3834 unterstützen | WeldInspect Pro"
+  ],
+  "1844": [
+    "ISO 3834 certification: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Zertifizierung nach ISO 3834: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1845": [
+    "ISO 3834 complete guide | WeldInspect Pro",
+    "ISO 3834: vollständiger Leitfaden | WeldInspect Pro"
+  ],
+  "1846": [
+    "ISO 3834 complete guide: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "ISO 3834, vollständiger Leitfaden: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1847": [
+    "Software for ISO 3834 requirements | WeldInspect Pro",
+    "Software für Anforderungen nach ISO 3834 | WeldInspect Pro"
+  ],
+  "1848": [
+    "Software for ISO 3834 requirements: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Software für Anforderungen nach ISO 3834: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1849": [
+    "ISO 3834 software for welding quality | WeldInspect Pro",
+    "ISO-3834-Software für Schweißqualität | WeldInspect Pro"
+  ],
+  "1850": [
+    "ISO 3834 software: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "ISO-3834-Software: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1851": [
+    "ISO 3834 requires attention to the control of welding processes, authorisations, procedures and checks. Software can support documentation by keeping WPS/WPQ context, inspections and open actions together. The official standard always remains authoritative.",
+    "ISO 3834 erfordert die Beherrschung von Schweißprozessen sowie die Beachtung von Befugnissen, Verfahren und Kontrollen. Software kann die Dokumentation unterstützen, indem sie WPS/WPQ-Zusammenhänge, Prüfungen und offene Maßnahmen zusammenhält. Die offizielle Norm bleibt stets maßgeblich."
+  ],
+  "1852": [
+    "The ISO 3834 context concerns managing welding quality: procedures, qualifications, inspections, material information and follow-up. Software does not replace a formal quality system, but it can help keep evidence and actions organised.",
+    "Im Kontext von ISO 3834 geht es um die Steuerung der schweißtechnischen Qualität: Verfahren, Qualifikationen, Prüfungen, Materialinformationen und Nachverfolgung. Software ersetzt kein formelles Qualitätssystem, kann jedoch helfen, Nachweise und Maßnahmen übersichtlich zu halten."
+  ],
+  "1853": [
+    "Organise ISO 3834 requirements in practice",
+    "Anforderungen nach ISO 3834 praktisch organisieren"
+  ],
+  "1854": [
+    "Organise ISO 3834 requirements in practice | WeldInspect Pro",
+    "Anforderungen nach ISO 3834 praktisch organisieren | WeldInspect Pro"
+  ],
+  "1855": [
+    "Organise ISO 3834 requirements in practice: applying it in an ongoing project",
+    "Anforderungen nach ISO 3834 praktisch organisieren: Anwendung im laufenden Projekt"
+  ],
+  "1856": [
+    "In everyday language, weld checks and weld inspection often overlap. Weld checks tend to emphasise individual checkpoints and follow-up, while weld inspection also includes broader assessment and evidence. Within WeldInspect Pro, both activities remain in the same project context.",
+    "Im Alltag überschneiden sich Schweißnahtkontrolle und Schweißnahtprüfung häufig. Die Schweißnahtkontrolle betont oft den einzelnen Kontrollpunkt und die Nachverfolgung, während die Schweißnahtprüfung auch die umfassendere Bewertung und Nachweisführung einschließt. In WeldInspect Pro bleiben beide Tätigkeiten im selben Projektkontext."
+  ],
+  "1857": [
+    "In this article",
+    "In diesem Artikel"
+  ],
+  "1858": [
+    "In welding projects, open items often arise at busy moments: during inspections, document checks or shortly before handover. When actions are spread across email, spreadsheets and separate photos, follow-up becomes vulnerable. A central list with project context clarifies who needs to review what and which evidence is still missing.",
+    "In Schweißprojekten entstehen offene Punkte oft in hektischen Phasen: bei Prüfungen, Dokumentenkontrollen oder kurz vor der Übergabe. Wenn Maßnahmen in E-Mails, Tabellen und einzelnen Fotos verteilt sind, wird ihre Nachverfolgung anfällig. Eine zentrale Liste mit Projektkontext zeigt, wer was prüfen muss und welche Nachweise noch fehlen."
+  ],
+  "1859": [
+    "Inspect with status, findings and photos.",
+    "Prüfen und dabei Status, Befunde und Fotos erfassen."
+  ],
+  "1860": [
+    "Inspection",
+    "Prüfung"
+  ],
+  "1861": [
+    "Inspection photos as evidence in weld inspection | WeldInspect Pro",
+    "Prüffotos als Nachweise bei der Schweißnahtprüfung | WeldInspect Pro"
+  ],
+  "1862": [
+    "Inspection photos as evidence in weld inspection",
+    "Prüffotos als Nachweise bei der Schweißnahtprüfung"
+  ],
+  "1863": [
+    "Inspection photos as evidence in weld inspection: applying it in an ongoing project",
+    "Prüffotos als Nachweise bei der Schweißnahtprüfung: Anwendung im laufenden Projekt"
+  ],
+  "1864": [
+    "Inspection photos as useful evidence",
+    "Prüffotos als nutzbare Nachweise"
+  ],
+  "1865": [
+    "Inspection overview by project",
+    "Prüfübersicht je Projekt"
+  ],
+  "1866": [
+    "Follow up inspection items in structural steelwork projects.",
+    "Prüfpunkte in Stahlbauprojekten nachverfolgen."
+  ],
+  "1867": [
+    "Follow up inspection items | WeldInspect Pro",
+    "Prüfpunkte nachverfolgen | WeldInspect Pro"
+  ],
+  "1868": [
+    "Inspection reports, evidence and review",
+    "Prüfberichte, Nachweise und Bewertung"
+  ],
+  "1869": [
+    "Is WeldInspect Pro suitable for EN 1090?",
+    "Ist WeldInspect Pro für EN 1090 geeignet?"
+  ],
+  "1870": [
+    "Is digital weld inspection only about working without paper?",
+    "Geht es bei digitaler Schweißnahtprüfung nur um papierloses Arbeiten?"
+  ],
+  "1871": [
+    "Is this aimed at the Netherlands?",
+    "Richtet sich dies an die Niederlande?"
+  ],
+  "1872": [
+    "Are weld checks the same as weld inspection?",
+    "Sind Schweißnahtkontrolle und Schweißnahtprüfung dasselbe?"
+  ],
+  "1873": [
+    "Yes. The content is written for Dutch structural steelwork companies, welding companies and quality managers.",
+    "Ja. Die Inhalte richten sich an niederländische Stahlbauunternehmen, Schweißbetriebe und Qualitätsmanager."
+  ],
+  "1874": [
+    "Yes. The workflow focuses on project documentation, inspections, WPS/WPQ and CE technical file preparation.",
+    "Ja. Der Arbeitsablauf konzentriert sich auf Projektdokumentation, Prüfungen, WPS/WPQ und den Aufbau der CE-Dokumentation."
+  ],
+  "1875": [
+    "Yes. Clear relationships between records make documents and evidence easier to retrieve.",
+    "Ja. Klare Beziehungen zwischen Datensätzen erleichtern das Wiederfinden von Dokumenten und Nachweisen."
+  ],
+  "1876": [
+    "Yes. A finding can be recorded with an open action, responsibility context and follow-up status.",
+    "Ja. Ein Befund kann mit einer offenen Maßnahme, dem Verantwortungskontext und einem Bearbeitungsstatus erfasst werden."
+  ],
+  "1877": [
+    "Yes. The weld register provides context for inspection status, findings, photos, documents and open actions.",
+    "Ja. Das Schweißnahtregister liefert den Zusammenhang für Prüfstatus, Befunde, Fotos, Dokumente und offene Maßnahmen."
+  ],
+  "1878": [
+    "Yes. The workflow makes missing information and open items visible while the project is in progress.",
+    "Ja. Der Arbeitsablauf macht fehlende Informationen und offene Punkte im laufenden Projekt sichtbar."
+  ],
+  "1879": [
+    "Yes. Open actions and missing information can be made visible by project for follow-up.",
+    "Ja. Offene Maßnahmen und fehlende Informationen können je Projekt zur Nachverfolgung sichtbar gemacht werden."
+  ],
+  "1880": [
+    "Can digital records help with traceability?",
+    "Kann die digitale Erfassung die Rückverfolgbarkeit unterstützen?"
+  ],
+  "1881": [
+    "Can a rejected checkpoint be assigned a corrective action?",
+    "Kann einem nicht bestandenen Prüfpunkt eine Korrekturmaßnahme zugeordnet werden?"
+  ],
+  "1882": [
+    "Can the CE technical file be prepared during execution?",
+    "Kann die CE-Dokumentation während der Ausführung vorbereitet werden?"
+  ],
+  "1883": [
+    "Can the project overview show open items?",
+    "Kann die Projektübersicht offene Punkte anzeigen?"
+  ],
+  "1884": [
+    "Knowledge base for weld inspection and technical file preparation | WeldInspect Pro",
+    "Wissensdatenbank für Schweißnahtprüfung und Dokumentationsaufbau | WeldInspect Pro"
+  ],
+  "1885": [
+    "Knowledge base for weld inspection, EN 1090 documentation, CE technical files, WPS/WPQ, material traceability and quality control.",
+    "Wissensdatenbank für Schweißnahtprüfung, EN-1090-Dokumentation, CE-Dokumentation, WPS/WPQ, Materialrückverfolgbarkeit und Qualitätskontrolle."
+  ],
+  "1886": [
+    "Core links",
+    "Zentrale Links"
+  ],
+  "1887": [
+    "Ready to replace Excel, scattered photos and manual technical files?",
+    "Bereit, Excel, verstreute Fotos und manuelle Dokumentationen zu ersetzen?"
+  ],
+  "1888": [
+    "Link findings to WPS/WPQ context, photos and follow-up actions.",
+    "Verknüpfen Sie Befunde mit WPS/WPQ-Zusammenhängen, Fotos und Folgemaßnahmen."
+  ],
+  "1889": [
+    "Link evidence to records rather than file names.",
+    "Verknüpfen Sie Nachweise mit Datensätzen statt mit Dateinamen."
+  ],
+  "1890": [
+    "Link evidence directly to inspections and project components.",
+    "Verknüpfen Sie Nachweise direkt mit Prüfungen und Projektbestandteilen."
+  ],
+  "1891": [
+    "Link documents to the relevant welds, batches and inspections.",
+    "Verknüpfen Sie Dokumente mit den zugehörigen Schweißnähten, Chargen und Prüfungen."
+  ],
+  "1892": [
+    "Link photos and comments to the same inspection record.",
+    "Verknüpfen Sie Fotos und Anmerkungen mit demselben Prüfdatensatz."
+  ],
+  "1893": [
+    "Link inspections, material data and reports to the same project context.",
+    "Verknüpfen Sie Prüfungen, Materialdaten und Berichte mit demselben Projektzusammenhang."
+  ],
+  "1894": [
+    "Link qualification context to welds and inspections where relevant.",
+    "Verknüpfen Sie den Qualifikationskontext mit Schweißnähten und Prüfungen, sofern relevant."
+  ],
+  "1895": [
+    "Connect the weld, welder, WPS, material, inspection and document.",
+    "Verknüpfen Sie Schweißnaht, Schweißer, WPS, Material, Prüfung und Dokument miteinander."
+  ],
+  "1896": [
+    "Can inspections and evidence be linked to individual welds?",
+    "Können Prüfungen und Nachweise einzelnen Schweißnähten zugeordnet werden?"
+  ],
+  "1897": [
+    "Quality assurance and traceability",
+    "Qualitätssicherung und Rückverfolgbarkeit"
+  ],
+  "1898": [
+    "Welding quality assurance | WeldInspect Pro",
+    "Qualitätssicherung beim Schweißen | WeldInspect Pro"
+  ],
+  "1899": [
+    "Welding quality assurance: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Qualitätssicherung beim Schweißen: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1900": [
+    "Organise quality control in structural steelwork projects",
+    "Qualitätskontrolle in Stahlbauprojekten organisieren"
+  ],
+  "1901": [
+    "Organise quality control in structural steelwork projects | WeldInspect Pro",
+    "Qualitätskontrolle in Stahlbauprojekten organisieren | WeldInspect Pro"
+  ],
+  "1902": [
+    "Organise quality control in structural steelwork projects: applying it in an ongoing project",
+    "Qualitätskontrolle in Stahlbauprojekten organisieren: Anwendung im laufenden Projekt"
+  ],
+  "1903": [
+    "Quality control improves when actions, inspections and documents are connected. QA/QC teams mainly need an overview: what is complete, what has been rejected, what is still missing and which evidence supports the status?",
+    "Die Qualitätskontrolle wird besser, wenn Maßnahmen, Prüfungen und Dokumente miteinander verbunden sind. QA/QC-Teams brauchen vor allem Übersicht: Was ist fertig, was wurde abgelehnt, was fehlt noch und welche Nachweise stützen den Status?"
+  ],
+  "1904": [
+    "Build technical files during the project rather than afterwards.",
+    "Bauen Sie die Dokumentation während des Projekts auf statt im Nachhinein."
+  ],
+  "1905": [
+    "Leave formal assessment to authorised reviewers using the standard documents.",
+    "Überlassen Sie die formelle Bewertung befugten Prüfern anhand der Normdokumente."
+  ],
+  "1906": [
+    "Always leave formal assessment and interpretation of standards to authorised people.",
+    "Überlassen Sie die formelle Bewertung und Normauslegung stets befugten Personen."
+  ],
+  "1907": [
+    "Leave formal validity and assessment to authorised people.",
+    "Überlassen Sie die Beurteilung der formellen Gültigkeit und die Bewertung befugten Personen."
+  ],
+  "1908": [
+    "Keep open items visible until completion.",
+    "Halten Sie offene Punkte bis zum Abschluss sichtbar."
+  ],
+  "1909": [
+    "Keep open items visible until repair, reinspection or acceptance has been recorded.",
+    "Halten Sie offene Punkte sichtbar, bis Nacharbeit, Nachprüfung oder Freigabe dokumentiert ist."
+  ],
+  "1910": [
+    "Weld inspection app with mobile inspection, photos and open actions",
+    "App für Schweißnahtkontrolle mit mobiler Prüfung, Fotos und offenen Maßnahmen"
+  ],
+  "1911": [
+    "Weld inspection app for the shop floor",
+    "App für Schweißnahtkontrolle in der Werkstatt"
+  ],
+  "1912": [
+    "Weld checks start with a clear work package and identifiable welds. The inspector records what was checked, the applicable status and the evidence available. The project procedure determines who checks and who accepts.",
+    "Die Schweißnahtkontrolle beginnt mit einem klaren Arbeitspaket und eindeutig erkennbaren Schweißnähten. Der Prüfer dokumentiert, was kontrolliert wurde, welcher Status gilt und welche Nachweise vorliegen. Das Projektverfahren legt fest, wer prüft und wer freigibt."
+  ],
+  "1913": [
+    "Weld checks involve more than ticking a box beside a weld. The work requires clear checkpoints, an identifiable weld record, factual findings, follow-up of corrective actions and assessment by the appropriate role.",
+    "Schweißnahtkontrolle umfasst mehr als ein Häkchen neben einer Schweißnaht. Sie erfordert klare Prüfpunkte, einen eindeutig zuordenbaren Schweißnahtdatensatz, sachliche Befunde, die Nachverfolgung von Korrekturmaßnahmen und eine Bewertung durch die zuständige Rolle."
+  ],
+  "1914": [
+    "Weld checks involve more than ticking a box beside a weld. The work requires clear checkpoints, an identifiable weld record, factual findings, follow-up of corrective actions and assessment by the appropriate role. The software supports retrieval, follow-up and report preparation, while technical and formal decisions remain with authorised people.",
+    "Schweißnahtkontrolle umfasst mehr als ein Häkchen neben einer Schweißnaht. Sie erfordert klare Prüfpunkte, einen eindeutig zuordenbaren Schweißnahtdatensatz, sachliche Befunde, die Nachverfolgung von Korrekturmaßnahmen und eine Bewertung durch die zuständige Rolle. Die Software unterstützt das Auffinden, die Nachverfolgung und die Berichtsvorbereitung; technische und formelle Entscheidungen bleiben bei befugten Personen."
+  ],
+  "1915": [
+    "Weld inspection software in practice",
+    "Software für Schweißnahtkontrolle in der Praxis"
+  ],
+  "1916": [
+    "Weld inspection software with a weld register, findings and open actions",
+    "Software für Schweißnahtkontrolle mit Schweißnahtregister, Befunden und offenen Maßnahmen"
+  ],
+  "1917": [
+    "Weld inspection software for controlled inspection work | WeldInspect Pro",
+    "Software für geregelte Schweißnahtkontrollen | WeldInspect Pro"
+  ],
+  "1918": [
+    "Weld checks versus weld inspection",
+    "Schweißnahtkontrolle und Schweißnahtprüfung im Vergleich"
+  ],
+  "1919": [
+    "Manage welding documentation | WeldInspect Pro",
+    "Schweißdokumentation verwalten | WeldInspect Pro"
+  ],
+  "1920": [
+    "Manage welding documentation: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Schweißdokumentation verwalten: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1921": [
+    "Welding file",
+    "Schweißdokumentation"
+  ],
+  "1922": [
+    "Welding file software | WeldInspect Pro",
+    "Software für Schweißdokumentation | WeldInspect Pro"
+  ],
+  "1923": [
+    "Welding file software.",
+    "Software für Schweißdokumentation."
+  ],
+  "1924": [
+    "Recognise and follow up weld defects in a project context",
+    "Schweißfehler im Projektkontext erkennen und nachverfolgen"
+  ],
+  "1925": [
+    "Recognise and follow up weld defects in a project context | WeldInspect Pro",
+    "Schweißfehler im Projektkontext erkennen und nachverfolgen | WeldInspect Pro"
+  ],
+  "1926": [
+    "Recognise and follow up weld defects in a project context: applying it in an ongoing project",
+    "Schweißfehler im Projektkontext erkennen und nachverfolgen: Anwendung im laufenden Projekt"
+  ],
+  "1927": [
+    "Weld inspection for QA/QC: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Schweißnahtprüfung für QA/QC: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1928": [
+    "Weld inspection starts with clear project context: which welds, procedure context and acceptance criteria are relevant. Observations and findings are then recorded. Digital working helps keep that information connected to the project.",
+    "Die Schweißnahtprüfung beginnt mit einem klaren Projektkontext: Welche Schweißnähte, Verfahrenszusammenhänge und Annahmekriterien sind relevant? Anschließend werden Beobachtungen und Befunde erfasst. Digitales Arbeiten hilft, diese Informationen mit dem Projekt verbunden zu halten."
+  ],
+  "1929": [
+    "Weld inspection checklist with statuses, photos and open actions",
+    "Checkliste für die Schweißnahtprüfung mit Statusangaben, Fotos und offenen Maßnahmen"
+  ],
+  "1930": [
+    "Weld inspection complete guide | WeldInspect Pro",
+    "Schweißnahtprüfung: vollständiger Leitfaden | WeldInspect Pro"
+  ],
+  "1931": [
+    "Weld inspection complete guide: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Schweißnahtprüfung, vollständiger Leitfaden: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1932": [
+    "Weld inspection photos: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Fotos bei der Schweißnahtprüfung: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1933": [
+    "Weld inspection standards | WeldInspect Pro",
+    "Normen für die Schweißnahtprüfung | WeldInspect Pro"
+  ],
+  "1934": [
+    "Weld inspection standards: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Normen für die Schweißnahtprüfung: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1935": [
+    "Weld inspection on the shop floor | WeldInspect Pro",
+    "Schweißnahtprüfung in der Werkstatt | WeldInspect Pro"
+  ],
+  "1936": [
+    "Create a weld inspection report | WeldInspect Pro",
+    "Einen Bericht zur Schweißnahtprüfung erstellen | WeldInspect Pro"
+  ],
+  "1937": [
+    "Create a weld inspection report: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Einen Bericht zur Schweißnahtprüfung erstellen: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1938": [
+    "Weld inspection software Netherlands | WeldInspect Pro",
+    "Software für Schweißnahtprüfung in den Niederlanden | WeldInspect Pro"
+  ],
+  "1939": [
+    "Weld inspection software in the Netherlands: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Software für Schweißnahtprüfung in den Niederlanden: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1940": [
+    "Weld inspection software overview with weld status and evidence",
+    "Softwareübersicht für Schweißnahtprüfung mit Schweißnahtstatus und Nachweisen"
+  ],
+  "1941": [
+    "Weld inspection software for digital checks, traceability and standards documentation.",
+    "Software für Schweißnahtprüfung zur digitalen Kontrolle, Rückverfolgbarkeit und Normdokumentation."
+  ],
+  "1942": [
+    "Weld inspection software for structural steelwork",
+    "Software für Schweißnahtprüfung im Stahlbau"
+  ],
+  "1943": [
+    "Weld inspection of steel structures | WeldInspect Pro",
+    "Schweißnahtprüfung an Stahlkonstruktionen | WeldInspect Pro"
+  ],
+  "1944": [
+    "Weld inspection of steel structures: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Schweißnahtprüfung an Stahlkonstruktionen: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1945": [
+    "Weld inspection for QA/QC | WeldInspect Pro",
+    "Schweißnahtprüfung für QA/QC | WeldInspect Pro"
+  ],
+  "1946": [
+    "Weld inspection on the shop floor: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Schweißnahtprüfung in der Werkstatt: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1947": [
+    "Weld inspection checklist for project teams",
+    "Checkliste für die Schweißnahtprüfung für Projektteams"
+  ],
+  "1948": [
+    "Weld inspection checklist for project teams | WeldInspect Pro",
+    "Checkliste für die Schweißnahtprüfung für Projektteams | WeldInspect Pro"
+  ],
+  "1949": [
+    "Weld inspection checklist for project teams: applying it in an ongoing project",
+    "Checkliste für die Schweißnahtprüfung für Projektteams: Anwendung im laufenden Projekt"
+  ],
+  "1950": [
+    "Link weld inspections and evidence",
+    "Schweißnahtprüfungen und Nachweise verknüpfen"
+  ],
+  "1951": [
+    "Support welding quality with one digital inspection process",
+    "Schweißqualität mit einem digitalen Prüfprozess absichern"
+  ],
+  "1952": [
+    "Welding quality assurance software | WeldInspect Pro",
+    "Software zur Sicherung der Schweißqualität | WeldInspect Pro"
+  ],
+  "1953": [
+    "Welding quality assurance: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Sicherung der Schweißqualität: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1954": [
+    "Welding quality software | WeldInspect Pro",
+    "Software für Schweißqualität | WeldInspect Pro"
+  ],
+  "1955": [
+    "Welding quality software: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Software für Schweißqualität: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1956": [
+    "Keep weld records centralised",
+    "Schweißnahtdatensätze zentral halten"
+  ],
+  "1957": [
+    "The weld register as a foundation",
+    "Das Schweißnahtregister als Grundlage"
+  ],
+  "1958": [
+    "Manage welder qualifications | WeldInspect Pro",
+    "Schweißerqualifikationen verwalten | WeldInspect Pro"
+  ],
+  "1959": [
+    "Manage welder qualifications: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Schweißerqualifikationen verwalten: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1960": [
+    "Record findings with status, photos and project context.",
+    "Erfassen Sie Befunde mit Status, Foto und Projektkontext."
+  ],
+  "1961": [
+    "Record findings, photos and open actions immediately.",
+    "Erfassen Sie Befunde, Fotos und offene Maßnahmen unmittelbar."
+  ],
+  "1962": [
+    "Record photos with the correct weld and finding, rather than storing them in a separate folder afterwards.",
+    "Erfassen Sie Fotos direkt bei der richtigen Schweißnaht und dem zugehörigen Befund statt nachträglich in einem separaten Ordner."
+  ],
+  "1963": [
+    "Record inspections and follow-up for each project component.",
+    "Dokumentieren Sie Prüfungen und Nachverfolgung je Projektbestandteil."
+  ],
+  "1964": [
+    "Record inspections, photos, findings and follow-up.",
+    "Erfassen Sie Prüfungen, Fotos, Befunde und Nachverfolgung."
+  ],
+  "1965": [
+    "Record weld inspections, photos, findings, open actions and evidence in one connected workflow for structural steelwork, QA/QC and welding coordination.",
+    "Erfassen Sie Schweißnahtprüfungen, Fotos, Befunde, offene Maßnahmen und Nachweise in einem verknüpften Arbeitsablauf für Stahlbau, QA/QC und Schweißaufsicht."
+  ],
+  "1966": [
+    "Clearly record the location, weld number and finding.",
+    "Dokumentieren Sie Ort, Schweißnahtnummer und Befund eindeutig."
+  ],
+  "1967": [
+    "Record relevant WPS/WPQ references alongside the weld list.",
+    "Erfassen Sie relevante WPS/WPQ-Verweise bei der Schweißnahtliste."
+  ],
+  "1968": [
+    "Record which WPS/WPQ context relates to which work.",
+    "Halten Sie fest, welcher WPS/WPQ-Kontext zu welchen Arbeiten gehört."
+  ],
+  "1969": [
+    "Make document flows visible at each project stage.",
+    "Machen Sie Dokumentenflüsse je Projektphase sichtbar."
+  ],
+  "1970": [
+    "Clarify who needs to review or follow up an open item.",
+    "Legen Sie klar fest, wer einen offenen Punkt prüfen oder nachverfolgen muss."
+  ],
+  "1971": [
+    "Make reinspection or corrective action visible in the follow-up.",
+    "Machen Sie Nachprüfungen oder Korrekturmaßnahmen in der Nachverfolgung sichtbar."
+  ],
+  "1972": [
+    "Make inspections, evidence and technical file preparation easier to find.",
+    "Machen Sie Prüfungen, Nachweise und Dokumentationsaufbau leichter auffindbar."
+  ],
+  "1973": [
+    "Distinguish between corrective actions, document queries and review items.",
+    "Unterscheiden Sie zwischen Korrekturmaßnahmen, Dokumentenfragen und Prüfpunkten."
+  ],
+  "1974": [
+    "Make missing evidence and open actions visible.",
+    "Machen Sie fehlende Nachweise und offene Maßnahmen sichtbar."
+  ],
+  "1975": [
+    "Clarify the project structure, responsibilities and document types in advance.",
+    "Klären Sie Projektstruktur, Verantwortlichkeiten und Dokumenttypen im Voraus."
+  ],
+  "1976": [
+    "Make the connection with inspections, findings and reports visible.",
+    "Machen Sie den Zusammenhang mit Prüfungen, Befunden und Berichten sichtbar."
+  ],
+  "1977": [
+    "Show which welds and inspections are related.",
+    "Zeigen Sie, welche Schweißnähte und Prüfungen damit zusammenhängen."
+  ],
+  "1978": [
+    "Show which procedure and qualification context is relevant.",
+    "Zeigen Sie, welcher Verfahrens- und Qualifikationskontext relevant ist."
+  ],
+  "1979": [
+    "Material traceability in structural steelwork projects",
+    "Materialrückverfolgbarkeit in Stahlbauprojekten"
+  ],
+  "1980": [
+    "Lower failure costs",
+    "Weniger Fehlerkosten"
+  ],
+  "1981": [
+    "Fewer scattered photos and notes.",
+    "Weniger verstreute Fotos und Notizen."
+  ],
+  "1982": [
+    "Usable on mobile devices",
+    "Mobil nutzbar"
+  ],
+  "1983": [
+    "Record non-destructive weld testing | WeldInspect Pro",
+    "Zerstörungsfreie Schweißnahtprüfung dokumentieren | WeldInspect Pro"
+  ],
+  "1984": [
+    "Non-destructive weld testing: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Zerstörungsfreie Schweißnahtprüfung: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "1985": [
+    "Navigate by workflow.",
+    "Nach Arbeitsablauf navigieren."
+  ],
+  "1986": [
+    "Netherlands • EN 1090 • ISO 3834 • CE technical file",
+    "Niederlande • EN 1090 • ISO 3834 • CE-Dokumentation"
+  ],
+  "1987": [
+    "No. The main benefit is that weld, inspection, evidence and document context remain connected.",
+    "Nein. Der wichtigste Vorteil besteht darin, dass Schweißnaht-, Prüf-, Nachweis- und Dokumentenkontext miteinander verbunden bleiben."
+  ],
+  "1988": [
+    "No. The software organises documentation and status. Authorised people and formal bodies remain responsible for assessment, certification and conformity decisions.",
+    "Nein. Die Software organisiert Dokumentation und Status. Befugte Personen und zuständige Stellen bleiben für Bewertung, Zertifizierung und Konformitätsentscheidungen verantwortlich."
+  ],
+  "1989": [
+    "No. Technical file readiness is a practical status; formal assessment and decisions are still required separately.",
+    "Nein. Die Bereitschaft der Dokumentation ist ein praktischer Status; formelle Bewertung und Entscheidungen bleiben gesondert erforderlich."
+  ],
+  "1990": [
+    "Contact WeldInspect Pro about weld inspection, project documentation, a demo, trial or implementation.",
+    "Kontaktieren Sie WeldInspect Pro zu Schweißnahtprüfung, Projektdokumentation, einer Demo, einer Testphase oder der Einführung."
+  ],
+  "1991": [
+    "Does WeldInspect Pro make an EN 1090 conformity decision?",
+    "Trifft WeldInspect Pro eine Konformitätsentscheidung nach EN 1090?"
+  ],
+  "1992": [
+    "Official standard texts and formal conformity decisions remain authoritative.",
+    "Offizielle Normtexte und formelle Konformitätsentscheidungen bleiben maßgeblich."
+  ],
+  "1993": [
+    "Official standard texts, certification, assessment by authorised people and formal conformity decisions remain authoritative.",
+    "Offizielle Normtexte, Zertifizierung, Bewertung durch befugte Personen und formelle Konformitätsentscheidungen bleiben maßgeblich."
+  ],
+  "1994": [
+    "The answers below cover digitisation, traceability and technical file status. They distinguish administrative support from formal assessment. The organisation's own quality management remains decisive.",
+    "Die folgenden Antworten behandeln Digitalisierung, Rückverfolgbarkeit und Dokumentationsstand. Sie unterscheiden zwischen administrativer Unterstützung und formeller Bewertung. Die eigene Qualitätsorganisation bleibt maßgeblich."
+  ],
+  "1995": [
+    "The questions below cover responsibility, technical file preparation and linking records. The answers describe support for the workflow. Project requirements and official sources always remain authoritative.",
+    "Die folgenden Fragen betreffen Verantwortung, Dokumentationsaufbau und die Verknüpfung von Datensätzen. Die Antworten beschreiben die Unterstützung des Arbeitsablaufs. Projektanforderungen und offizielle Quellen bleiben stets maßgeblich."
+  ],
+  "1996": [
+    "The questions below clarify statuses, corrective actions and reporting. The software supports a controlled process but does not prescribe technical acceptance. The organisation's own procedures and authorised assessment remain authoritative.",
+    "Die folgenden Fragen erläutern Statusangaben, Korrekturmaßnahmen und Berichterstellung. Die Software unterstützt einen geregelten Prozess, schreibt jedoch keine technische Annahme vor. Eigene Verfahren und die Bewertung durch befugte Personen bleiben maßgeblich."
+  ],
+  "1997": [
+    "Client, project number, scope, standards context and EXC class",
+    "Auftraggeber, Projektnummer, Umfang, Normkontext und EXC-Klasse"
+  ],
+  "1998": [
+    "Open actions should remain visible until repair, assessment and handover are complete.",
+    "Offene Maßnahmen müssen sichtbar bleiben, bis Nacharbeit, Bewertung und Übergabe abgeschlossen sind."
+  ],
+  "1999": [
+    "Open items",
+    "Offene Punkte"
+  ],
+  "2000": [
+    "Manage open items in welding projects without losing the overview",
+    "Offene Punkte in Schweißprojekten verwalten und den Überblick behalten"
+  ],
+  "2001": [
+    "Manage open items in welding projects without losing the overview | WeldInspect Pro",
+    "Offene Punkte in Schweißprojekten verwalten und den Überblick behalten | WeldInspect Pro"
+  ],
+  "2002": [
+    "Manage open items in welding projects without losing the overview: applying it in an ongoing project",
+    "Offene Punkte in Schweißprojekten verwalten und den Überblick behalten: Anwendung im laufenden Projekt"
+  ],
+  "2003": [
+    "Handover",
+    "Übergabe"
+  ],
+  "2004": [
+    "Organise EN 1090 documentation with inspections, material evidence, WPS/WPQ context and CE technical file preparation in a clear workflow.",
+    "Organisieren Sie EN-1090-Dokumentation mit Prüfungen, Materialnachweisen, WPS/WPQ-Zusammenhängen und dem Aufbau der CE-Dokumentation in einem klaren Arbeitsablauf."
+  ],
+  "2005": [
+    "Organise digital weld inspection from the weld register and inspection report through evidence, review, reporting and technical file handover.",
+    "Organisieren Sie die digitale Schweißnahtprüfung vom Schweißnahtregister und Prüfbericht über Nachweise, Bewertung und Berichterstellung bis zur Dokumentationsübergabe."
+  ],
+  "2006": [
+    "Organise projects, welds, inspections, WPS/WPQR, evidence and CE technical file information in a structured way with WeldInspect Pro. For structural steelwork, QA/QC and welding coordination.",
+    "Organisieren Sie Projekte, Schweißnähte, Prüfungen, WPS/WPQR, Nachweise und Informationen zur CE-Dokumentation strukturiert mit WeldInspect Pro. Für Stahlbau, QA/QC und Schweißaufsicht."
+  ],
+  "2007": [
+    "Book a demo",
+    "Demo vereinbaren"
+  ],
+  "2008": [
+    "Practical workflow",
+    "Praktischer Arbeitsablauf"
+  ],
+  "2009": [
+    "Practical points to consider for quality assurance in welding processes.",
+    "Praktische Hinweise zur Qualitätssicherung bei Schweißprozessen."
+  ],
+  "2010": [
+    "Practical knowledge for weld inspection and structural steelwork documentation",
+    "Praxiswissen für Schweißnahtprüfung und Stahlbaudokumentation"
+  ],
+  "2011": [
+    "Practical knowledge for weld inspection, EN 1090 and technical file preparation.",
+    "Praxiswissen für Schweißnahtprüfung, EN 1090 und Dokumentationsaufbau."
+  ],
+  "2012": [
+    "Practical workflow",
+    "Praktischer Arbeitsablauf"
+  ],
+  "2013": [
+    "Try for 14 days",
+    "14 Tage testen"
+  ],
+  "2014": [
+    "Procedure context and inspection evidence remain visible around the same weld.",
+    "Verfahrenskontext und Prüfnachweise bleiben bei derselben Schweißnaht sichtbar."
+  ],
+  "2015": [
+    "Procedure references and material certificates belong with the work to which they relate. Keeping this context with project and weld records makes documents easier to retrieve. The welding coordinator and other authorised people remain responsible for technical suitability.",
+    "Verfahrensverweise und Materialzeugnisse gehören zu den Arbeiten, auf die sie sich beziehen. Wenn dieser Kontext bei Projekt- und Schweißnahtdatensätzen bleibt, lassen sich Dokumente schneller wiederfinden. Die Schweißaufsichtsperson und andere befugte Personen bleiben für die fachliche Eignung verantwortlich."
+  ],
+  "2016": [
+    "Professional reporting",
+    "Professionelle Berichterstellung"
+  ],
+  "2017": [
+    "Projects, welds and CE technical files connected",
+    "Projekte, Schweißnähte und CE-Dokumentation verknüpft"
+  ],
+  "2018": [
+    "Projects, welds, inspections and documents remain visible in the same context.",
+    "Projekte, Schweißnähte, Prüfungen und Dokumente bleiben im selben Zusammenhang sichtbar."
+  ],
+  "2019": [
+    "Project start",
+    "Projektstart"
+  ],
+  "2020": [
+    "Project data quickly becomes scattered across Excel, shared folders, paper forms and email. A change to a weld, drawing or inspection can therefore leave several versions behind. A connected project record makes the current status clearer without automating formal assessment.",
+    "Projektdaten verteilen sich schnell auf Excel, gemeinsame Ordner, Papierformulare und E-Mails. Eine Änderung an einer Schweißnaht, Zeichnung oder Prüfung kann dadurch mehrere Versionen hinterlassen. Ein verknüpfter Projektdatensatz macht den aktuellen Status besser sichtbar, ohne die formelle Bewertung zu automatisieren."
+  ],
+  "2021": [
+    "Project start is the time to make documentation workable. Agreeing in advance which drawings, certificates, WPS/WPQ data, inspections and reports are required reduces separate actions shortly before handover.",
+    "Der Projektstart ist der richtige Zeitpunkt, um die Dokumentation praktikabel zu organisieren. Wenn im Voraus vereinbart wird, welche Zeichnungen, Zertifikate, WPS/WPQ-Daten, Prüfungen und Berichte erforderlich sind, entstehen kurz vor der Übergabe weniger Einzelaufgaben."
+  ],
+  "2022": [
+    "Project teams need an overview by weld, component and current status. The dashboard helps identify priorities without relying only on an overall percentage. Underlying records remain available for substantive checks.",
+    "Projektteams benötigen eine Übersicht je Schweißnaht, Bauteil und aktuellem Status. Das Dashboard hilft, Prioritäten zu erkennen, ohne sich allein an einem Gesamtprozentsatz zu orientieren. Die zugrunde liegenden Datensätze bleiben für die fachliche Prüfung verfügbar."
+  ],
+  "2023": [
+    "QA/QC dashboard for structural steelwork: what should be visible?",
+    "QA/QC-Dashboard für den Stahlbau: Was sollte sichtbar sein?"
+  ],
+  "2024": [
+    "QA/QC dashboard for structural steelwork: what should be visible? | WeldInspect Pro",
+    "QA/QC-Dashboard für den Stahlbau: Was sollte sichtbar sein? | WeldInspect Pro"
+  ],
+  "2025": [
+    "QA/QC dashboard for structural steelwork: what should be visible? Applying it in an ongoing project",
+    "QA/QC-Dashboard für den Stahlbau: Was sollte sichtbar sein? Anwendung im laufenden Projekt"
+  ],
+  "2026": [
+    "Reporting and technical file readiness",
+    "Berichterstellung und Dokumentationsbereitschaft"
+  ],
+  "2027": [
+    "Prepare reporting and handover",
+    "Berichterstellung und Übergabe vorbereiten"
+  ],
+  "2028": [
+    "Prepare reports without replacing formal assessment.",
+    "Berichte vorbereiten, ohne die formelle Bewertung zu ersetzen."
+  ],
+  "2029": [
+    "Reporting becomes more reliable when it is based on maintained inspection records. Open items and missing evidence are visible before handover. Technical file readiness remains a practical progress indicator, not a formal conformity decision.",
+    "Berichte werden zuverlässiger, wenn sie auf gepflegten Prüfdatensätzen beruhen. Offene Punkte und fehlende Nachweise sind vor der Übergabe sichtbar. Die Bereitschaft der Dokumentation bleibt eine praktische Fortschrittsanzeige und keine formelle Konformitätsentscheidung."
+  ],
+  "2030": [
+    "Reporting, checks and CE technical file",
+    "Berichte, Kontrollen und CE-Dokumentation"
+  ],
+  "2031": [
+    "Record each open item with its weld, location, finding, responsible person and status.",
+    "Erfassen Sie jeden offenen Punkt mit Schweißnaht, Ort, Befund, verantwortlicher Person und Status."
+  ],
+  "2032": [
+    "Record inspections on the shop floor, on a tablet or on a laptop.",
+    "Erfassen Sie Prüfungen in der Werkstatt, auf dem Tablet oder am Laptop."
+  ],
+  "2033": [
+    "Record mobile inspections directly against the correct weld.",
+    "Erfassen Sie mobile Prüfungen direkt bei der richtigen Schweißnaht."
+  ],
+  "2034": [
+    "Result",
+    "Ergebnis"
+  ],
+  "2035": [
+    "Review reports and technical file status before handover pressure builds.",
+    "Prüfen Sie Berichte und Dokumentationsstand, bevor bei der Übergabe Zeitdruck entsteht."
+  ],
+  "2036": [
+    "Review before handover",
+    "Prüfung vor der Übergabe"
+  ],
+  "2037": [
+    "Work together on technical file readiness",
+    "Gemeinsam die Dokumentation vorbereiten"
+  ],
+  "2038": [
+    "Identify missing documents and open inspections earlier.",
+    "Erkennen Sie fehlende Dokumente und offene Prüfungen früher."
+  ],
+  "2039": [
+    "Faster audits and handover",
+    "Schnellere Audits und Übergabe"
+  ],
+  "2040": [
+    "Spreadsheets are useful, but they become vulnerable as evidence, photos and status information grow.",
+    "Tabellen sind nützlich, werden jedoch anfällig, wenn Nachweise, Fotos und Statusinformationen zunehmen."
+  ],
+  "2041": [
+    "Step",
+    "Schritt"
+  ],
+  "2042": [
+    "Start a free trial",
+    "Kostenlose Testphase starten"
+  ],
+  "2043": [
+    "Start a free trial",
+    "Kostenlose Testphase starten"
+  ],
+  "2044": [
+    "Get started with WeldInspect Pro",
+    "Mit WeldInspect Pro starten"
+  ],
+  "2045": [
+    "Start with project setup and the weld register, record inspections on the shop floor and follow up open actions. Then check document context and evidence before preparing reports. This sequence keeps execution and handover connected.",
+    "Beginnen Sie mit der Projekteinrichtung und dem Schweißnahtregister, erfassen Sie Prüfungen in der Werkstatt und verfolgen Sie offene Maßnahmen nach. Prüfen Sie anschließend Dokumentenkontext und Nachweise, bevor Berichte vorbereitet werden. Diese Reihenfolge hält Ausführung und Übergabe miteinander verbunden."
+  ],
+  "2046": [
+    "Start with the project structure, drawings and weld numbers before inspections begin.",
+    "Beginnen Sie mit Projektstruktur, Zeichnungen und Schweißnahtnummern, bevor die Prüfungen starten."
+  ],
+  "2047": [
+    "Start with one digital workflow for weld inspections, documentation and verifiable technical file preparation.",
+    "Starten Sie mit einem digitalen Arbeitsablauf für Schweißnahtprüfungen, Dokumentation und einen nachprüfbaren Dokumentationsaufbau."
+  ],
+  "2048": [
+    "Status, comments, deviations and photos",
+    "Status, Anmerkungen, Abweichungen und Fotos"
+  ],
+  "2049": [
+    "Tasche Staalbouw finds the reports professional and well presented.",
+    "Tasche Staalbouw empfindet die Berichte als professionell und ansprechend aufbereitet."
+  ],
+  "2050": [
+    "Tasche Staalbouw uses WeldInspect Pro to organise weld inspections, project documentation and technical file preparation.",
+    "Tasche Staalbouw nutzt WeldInspect Pro zur Organisation von Schweißnahtprüfungen, Projektdokumentation und Dokumentationsaufbau."
+  ],
+  "2051": [
+    "Drawings, certificates, WPS/WPQR and reports can be organised around the project. Users can see where a document is used and which context it belongs to. Formal validity still requires a substantive check.",
+    "Zeichnungen, Zertifikate, WPS/WPQR und Berichte lassen sich dem Projekt zuordnen. Nutzer sehen, wo ein Dokument verwendet wird und in welchen Zusammenhang es gehört. Die formelle Gültigkeit muss weiterhin fachlich geprüft werden."
+  ],
+  "2052": [
+    "Show status by project, weld and inspection type.",
+    "Zeigen Sie den Status je Projekt, Schweißnaht und Prüfart."
+  ],
+  "2053": [
+    "Document traceability",
+    "Rückverfolgbarkeit von Dokumenten"
+  ],
+  "2054": [
+    "Transparent product evaluation with a real structural steelwork reference.",
+    "Transparente Produktbewertung anhand eines echten Praxisbeispiels aus dem Stahlbau."
+  ],
+  "2055": [
+    "From inspection items to evidence, status and handover.",
+    "Von Prüfpunkten zu Nachweisen, Status und Übergabe."
+  ],
+  "2056": [
+    "From project to weld register, inspection and technical file",
+    "Vom Projekt zum Schweißnahtregister, zur Prüfung und zur Dokumentation"
+  ],
+  "2057": [
+    "From preparation to findings, photos, follow-up and reporting.",
+    "Von der Vorbereitung zu Befunden, Fotos, Nachverfolgung und Berichterstellung."
+  ],
+  "2058": [
+    "From shop floor to technical file",
+    "Von der Werkstatt zur Dokumentation"
+  ],
+  "2059": [
+    "From shop floor to handover",
+    "Von der Werkstatt zur Übergabe"
+  ],
+  "2060": [
+    "From shop floor to documentation report",
+    "Von der Werkstatt zum Dokumentationsbericht"
+  ],
+  "2061": [
+    "Record who reviewed what and when.",
+    "Dokumentieren, wer was wann geprüft hat."
+  ],
+  "2062": [
+    "Recording",
+    "Erfassung"
+  ],
+  "2063": [
+    "Many problems at review or handover arise from disconnected information rather than a lack of work. Photos, reports, certificates and decisions are scattered. A digital technical file process helps teams identify missing items earlier.",
+    "Viele Probleme bei Prüfung oder Übergabe entstehen durch fehlende Zusammenhänge und nicht durch fehlende Arbeit. Fotos, Berichte, Zertifikate und Entscheidungen sind verstreut. Ein digitaler Dokumentationsprozess hilft Teams, früher zu erkennen, was fehlt."
+  ],
+  "2064": [
+    "Clear disclaimer",
+    "Klarer Hinweis zur Abgrenzung"
+  ],
+  "2065": [
+    "Make responsibilities visible",
+    "Verantwortlichkeiten sichtbar machen"
+  ],
+  "2066": [
+    "Connect certificates, heat numbers and project evidence.",
+    "Verknüpfen Sie Zertifikate, Schmelzennummern und Projektnachweise."
+  ],
+  "2067": [
+    "Connect the weld register, inspection report, review and handover.",
+    "Verknüpfen Sie Schweißnahtregister, Prüfbericht, Bewertung und Übergabe."
+  ],
+  "2068": [
+    "Explore workflows for inspections, weld checks, procedure context, traceability, reporting and technical file preparation.",
+    "Informieren Sie sich über Arbeitsabläufe für Prüfungen, Schweißnahtkontrolle, Verfahrenskontext, Rückverfolgbarkeit, Berichterstellung und Dokumentationsaufbau."
+  ],
+  "2069": [
+    "An outdated WeldInspect Pro contact route that redirects visitors to the current Dutch contact page.",
+    "Ein veralteter Kontaktlink von WeldInspect Pro, der Besucher auf die aktuelle niederländische Kontaktseite weiterleitet."
+  ],
+  "2070": [
+    "The difference between EN 1090 and ISO 3834: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Der Unterschied zwischen EN 1090 und ISO 3834: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "2071": [
+    "The difference between EN 1090 and ISO 3834 | WeldInspect Pro",
+    "Der Unterschied zwischen EN 1090 und ISO 3834 | WeldInspect Pro"
+  ],
+  "2072": [
+    "Visual inspection produces observations that must remain understandable later. Findings therefore need both technically correct assessment and clear documentation with project context and evidence.",
+    "Die Sichtprüfung liefert Beobachtungen, die auch später verständlich bleiben müssen. Befunde müssen deshalb sowohl fachlich korrekt bewertet als auch mit Projektkontext und Nachweisen klar dokumentiert werden."
+  ],
+  "2073": [
+    "Visual weld inspection software | WeldInspect Pro",
+    "Software für die Sichtprüfung von Schweißnähten | WeldInspect Pro"
+  ],
+  "2074": [
+    "Visual weld inspection explained for documentation teams",
+    "Sichtprüfung von Schweißnähten für Dokumentationsteams erklärt"
+  ],
+  "2075": [
+    "Visual weld inspection explained for documentation teams | WeldInspect Pro",
+    "Sichtprüfung von Schweißnähten für Dokumentationsteams erklärt | WeldInspect Pro"
+  ],
+  "2076": [
+    "Visual weld inspection explained for documentation teams: applying it in an ongoing project",
+    "Sichtprüfung von Schweißnähten für Dokumentationsteams erklärt: Anwendung im laufenden Projekt"
+  ],
+  "2077": [
+    "Visual weld inspection: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Sichtprüfung von Schweißnähten: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "2078": [
+    "Follow up inspection items, open actions, findings and responsibilities in structural steelwork and weld inspection projects.",
+    "Verfolgen Sie Prüfpunkte, offene Maßnahmen, Befunde und Verantwortlichkeiten in Stahlbau- und Schweißnahtprüfprojekten nach."
+  ],
+  "2079": [
+    "This approach is practical for Dutch structural steelwork and welding companies: the shop floor can record information quickly, QA/QC retains an overview of open items and the client receives a logically structured technical file.",
+    "Dieser Ansatz ist für niederländische Stahlbau- und Schweißunternehmen praktikabel: In der Werkstatt können Informationen schnell erfasst werden, QA/QC behält den Überblick über offene Punkte und der Auftraggeber erhält eine logisch aufgebaute Dokumentation."
+  ],
+  "2080": [
+    "For documentation teams, keeping WPS context connected to the weld list, inspections and reports is particularly important. Digital links help them understand more quickly later which document related to which work.",
+    "Für Dokumentationsteams ist besonders wichtig, dass der WPS-Kontext mit Schweißnahtliste, Prüfungen und Berichten verbunden bleibt. Digitale Verknüpfungen helfen, später schneller zu erkennen, welches Dokument zu welchen Arbeiten gehörte."
+  ],
+  "2081": [
+    "Who is this for?",
+    "Für wen ist das gedacht?"
+  ],
+  "2082": [
+    "Prepare with the project structure, drawings and weld list.",
+    "Mit Projektstruktur, Zeichnungen und Schweißnahtliste vorbereiten."
+  ],
+  "2083": [
+    "Benefits of digital weld inspection in structural steelwork projects",
+    "Vorteile der digitalen Schweißnahtprüfung in Stahlbauprojekten"
+  ],
+  "2084": [
+    "Benefits of digital weld inspection in structural steelwork projects | WeldInspect Pro",
+    "Vorteile der digitalen Schweißnahtprüfung in Stahlbauprojekten | WeldInspect Pro"
+  ],
+  "2085": [
+    "Benefits of digital weld inspection in structural steelwork projects: applying it in an ongoing project",
+    "Vorteile der digitalen Schweißnahtprüfung in Stahlbauprojekten: Anwendung im laufenden Projekt"
+  ],
+  "2086": [
+    "Avoid keeping procedure context only in separate folders.",
+    "Vermeiden Sie, dass Verfahrensinformationen ausschließlich in separaten Ordnern liegen."
+  ],
+  "2087": [
+    "Avoid last-minute searching by managing evidence and actions during execution.",
+    "Vermeiden Sie Suchaufwand in letzter Minute, indem Sie Nachweise und Maßnahmen während der Ausführung verwalten."
+  ],
+  "2088": [
+    "Avoid separate versions of weld lists and action lists.",
+    "Vermeiden Sie getrennte Versionen von Schweißnaht- und Maßnahmenlisten."
+  ],
+  "2089": [
+    "Ask for advice",
+    "Beratung anfragen"
+  ],
+  "2090": [
+    "Request a trial and evaluate projects, welds, inspections, evidence, reporting and technical file preparation in WeldInspect Pro.",
+    "Fordern Sie eine Testphase an und bewerten Sie Projekte, Schweißnähte, Prüfungen, Nachweise, Berichterstellung und Dokumentationsaufbau in WeldInspect Pro."
+  ],
+  "2091": [
+    "WPQ management software | WeldInspect Pro",
+    "Software zur WPQ-Verwaltung | WeldInspect Pro"
+  ],
+  "2092": [
+    "WPQ management software: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Software zur WPQ-Verwaltung: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "2093": [
+    "WPQ information helps teams understand which qualification context belongs to welding work.",
+    "WPQ-Informationen helfen Teams zu verstehen, welcher Qualifikationskontext zu den Schweißarbeiten gehört."
+  ],
+  "2094": [
+    "WPS/WPQ management software | WeldInspect Pro",
+    "Software zur WPS/WPQ-Verwaltung | WeldInspect Pro"
+  ],
+  "2095": [
+    "WPS/WPQ management: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "WPS/WPQ-Verwaltung: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "2096": [
+    "Linking WPS/WPQ to projects | WeldInspect Pro",
+    "WPS/WPQ mit Projekten verknüpfen | WeldInspect Pro"
+  ],
+  "2097": [
+    "Linking WPS/WPQ to projects: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "WPS/WPQ mit Projekten verknüpfen: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "2098": [
+    "WPS/WPQR software with welding procedures, projects and a weld register",
+    "WPS/WPQR-Software mit Schweißverfahren, Projekten und Schweißnahtregister"
+  ],
+  "2099": [
+    "WPS management software | WeldInspect Pro",
+    "Software zur WPS-Verwaltung | WeldInspect Pro"
+  ],
+  "2100": [
+    "WPS management software: practical guidance on weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Software zur WPS-Verwaltung: praktische Erläuterungen zu Schweißnahtprüfung, Nachweisen, Projektdokumentation und Übergabe mit WeldInspect Pro."
+  ],
+  "2101": [
+    "WPS and WPQ are valuable when project teams can retrieve them while reviewing inspections, reports or technical files. Linking them avoids having to search for their context again at handover.",
+    "WPS und WPQ sind wertvoll, wenn Projektteams sie bei der Prüfung von Inspektionen, Berichten oder Dokumentationen wiederfinden. Ihre Verknüpfung verhindert, dass die Zusammenhänge erst bei der Übergabe erneut gesucht werden müssen."
+  ],
+  "2102": [
+    "WPS, WPQ, welders, materials and documents",
+    "WPS, WPQ, Schweißer, Materialien und Dokumente"
+  ],
+  "2103": [
+    "Link WPS/WPQ and inspections",
+    "WPS/WPQ und Prüfungen verknüpfen"
+  ],
+  "2104": [
+    "Link WPS/WPQ to welds and inspections",
+    "WPS/WPQ mit Schweißnähten und Prüfungen verknüpfen"
+  ],
+  "2105": [
+    "Link WPS/WPQ to welds and inspections | WeldInspect Pro",
+    "WPS/WPQ mit Schweißnähten und Prüfungen verknüpfen | WeldInspect Pro"
+  ],
+  "2106": [
+    "Link WPS/WPQ to welds and inspections: applying it in an ongoing project",
+    "WPS/WPQ mit Schweißnähten und Prüfungen verknüpfen: Anwendung im laufenden Projekt"
+  ],
+  "2107": [
+    "Keep WPS/WPQR and material traceability visible",
+    "WPS/WPQR und Materialrückverfolgbarkeit sichtbar halten"
+  ],
+  "2108": [
+    "Link WPS/WPQR documentation",
+    "WPS/WPQR-Dokumentation verknüpfen"
+  ],
+  "2109": [
+    "What teams should look out for",
+    "Worauf Teams achten sollten"
+  ],
+  "2110": [
+    "Why EN 1090 documentation often becomes fragmented",
+    "Warum EN-1090-Dokumentation häufig verstreut ist"
+  ],
+  "2111": [
+    "Why Excel is not enough for welding documentation",
+    "Warum Excel für die Schweißdokumentation nicht ausreicht"
+  ],
+  "2112": [
+    "Why Excel is not enough for welding documentation | WeldInspect Pro",
+    "Warum Excel für die Schweißdokumentation nicht ausreicht | WeldInspect Pro"
+  ],
+  "2113": [
+    "Why Excel is not enough for welding documentation: applying it in an ongoing project",
+    "Warum Excel für die Schweißdokumentation nicht ausreicht: Anwendung im laufenden Projekt"
+  ],
+  "2114": [
+    "Why record information digitally?",
+    "Warum Informationen digital erfassen?"
+  ],
+  "2115": [
+    "Why this topic matters",
+    "Warum dieses Thema wichtig ist"
+  ],
+  "2116": [
+    "Why inspection photos are more valuable when they stay with the correct weld and finding.",
+    "Warum Prüffotos wertvoller sind, wenn sie bei der richtigen Schweißnaht und dem zugehörigen Befund bleiben."
+  ],
+  "2117": [
+    "Why welding quality assurance matters",
+    "Warum die Sicherung der Schweißqualität wichtig ist"
+  ],
+  "2118": [
+    "Why procedure and qualification context is stronger when it is stored with records.",
+    "Warum Verfahrens- und Qualifikationsinformationen aussagekräftiger werden, wenn sie bei den Datensätzen stehen."
+  ],
+  "2119": [
+    "What WeldInspect Pro does and does not do",
+    "Was WeldInspect Pro leistet und was nicht"
+  ],
+  "2120": [
+    "What belongs in a CE technical file for structural steelwork?",
+    "Was gehört in eine CE-Dokumentation für den Stahlbau?"
+  ],
+  "2121": [
+    "What belongs in a CE technical file for structural steelwork? | WeldInspect Pro",
+    "Was gehört in eine CE-Dokumentation für den Stahlbau? | WeldInspect Pro"
+  ],
+  "2122": [
+    "What belongs in a CE technical file for structural steelwork? Applying it in an ongoing project",
+    "Was gehört in eine CE-Dokumentation für den Stahlbau? Anwendung im laufenden Projekt"
+  ],
+  "2123": [
+    "What does EN 1090 mean for documentation workflows?",
+    "Was bedeutet EN 1090 für Dokumentationsabläufe?"
+  ],
+  "2124": [
+    "What does EN 1090 mean for documentation workflows? | WeldInspect Pro",
+    "Was bedeutet EN 1090 für Dokumentationsabläufe? | WeldInspect Pro"
+  ],
+  "2125": [
+    "What does EN 1090 mean for documentation workflows? Applying it in an ongoing project",
+    "Was bedeutet EN 1090 für Dokumentationsabläufe? Anwendung im laufenden Projekt"
+  ],
+  "2126": [
+    "What is a WPQ and why does context matter?",
+    "Was ist eine WPQ und warum ist der Zusammenhang wichtig?"
+  ],
+  "2127": [
+    "What is a WPQ and why does context matter? | WeldInspect Pro",
+    "Was ist eine WPQ und warum ist der Zusammenhang wichtig? | WeldInspect Pro"
+  ],
+  "2128": [
+    "What is a WPQ and why does context matter? Applying it in an ongoing project",
+    "Was ist eine WPQ und warum ist der Zusammenhang wichtig? Anwendung im laufenden Projekt"
+  ],
+  "2129": [
+    "What is a WPS in welding documentation?",
+    "Was ist eine WPS in der Schweißdokumentation?"
+  ],
+  "2130": [
+    "What is a WPS in welding documentation? | WeldInspect Pro",
+    "Was ist eine WPS in der Schweißdokumentation? | WeldInspect Pro"
+  ],
+  "2131": [
+    "What is a WPS in welding documentation? Applying it in an ongoing project",
+    "Was ist eine WPS in der Schweißdokumentation? Anwendung im laufenden Projekt"
+  ],
+  "2132": [
+    "What are weld checks in practice?",
+    "Was bedeutet Schweißnahtkontrolle in der Praxis?"
+  ],
+  "2133": [
+    "WeldInspect Pro Netherlands: software for weld inspection, EN 1090 documentation, material traceability and CE technical file preparation.",
+    "WeldInspect Pro Niederlande: Software für Schweißnahtprüfung, EN-1090-Dokumentation, Materialrückverfolgbarkeit und den Aufbau der CE-Dokumentation."
+  ],
+  "2134": [
+    "WeldInspect Pro helps welding companies, structural steelwork companies and QA/QC teams manage projects, welds, WPS/WPQ, inspections, photos and documents in one controlled workflow.",
+    "WeldInspect Pro unterstützt Schweißbetriebe, Stahlbauunternehmen und QA/QC-Teams dabei, Projekte, Schweißnähte, WPS/WPQ, Prüfungen, Fotos und Dokumente in einem geregelten Arbeitsablauf zu verwalten."
+  ],
+  "2135": [
+    "WeldInspect Pro links project data, welds, inspections, WPS/WPQ, materials, welders, photos, documents and reports. This creates one digital source of information for each project. Teams do not have to search afterwards for Excel files, separate photos or missing certificates.",
+    "WeldInspect Pro verknüpft Projektdaten, Schweißnähte, Prüfungen, WPS/WPQ, Materialien, Schweißer, Fotos, Dokumente und Berichte. So entsteht je Projekt eine zentrale digitale Informationsquelle. Teams müssen nicht nachträglich nach Excel-Dateien, einzelnen Fotos oder fehlenden Zertifikaten suchen."
+  ],
+  "2136": [
+    "Which documentation questions teams can prepare early in the project.",
+    "Welche Dokumentationsfragen Teams früh im Projekt vorbereiten können."
+  ],
+  "2137": [
+    "Work with current status information rather than separate lists.",
+    "Arbeiten Sie mit aktuellen Statusinformationen statt mit getrennten Listen."
+  ],
+  "2138": [
+    "Use maintained records as the basis for a controlled handover.",
+    "Nutzen Sie gepflegte Datensätze als Grundlage für eine geregelte Übergabe."
+  ],
+  "2139": [
+    "Work preparation",
+    "Arbeitsvorbereitung"
+  ],
+  "2140": [
+    "See which project information, inspections, documents and evidence need attention.",
+    "Erkennen Sie, welche Projektinformationen, Prüfungen, Dokumente und Nachweise Aufmerksamkeit erfordern."
+  ],
+  "2141": [
+    "Careful treatment of standards context",
+    "Sorgfältiger Umgang mit dem Normkontext"
+  ],
+  "2142": [
+    "and",
+    "und"
+  ],
+  "2143": [
+    "quality control in structural steelwork",
+    "Qualitätskontrolle im Stahlbau"
+  ],
+  "2144": [
+    "welding quality assurance for Dutch structural steelwork companies, welding companies and QA/QC teams.",
+    "Sicherung der Schweißqualität für niederländische Stahlbauunternehmen, Schweißbetriebe und QA/QC-Teams."
+  ],
+  "2145": [
+    "material traceability",
+    "Materialrückverfolgbarkeit"
+  ],
+  "2146": [
+    "for the broader product context.",
+    "für den weiteren Produktkontext."
+  ],
+  "2147": [
+    "WPS/WPQ documentation",
+    "WPS/WPQ-Dokumentation"
+  ],
+  "2148": [
+    "✓ Set up quickly",
+    "✓ In kurzer Zeit eingerichtet"
+  ],
+  "2149": [
+    "✓ Verifiable reporting",
+    "✓ Nachprüfbare Berichte"
+  ],
+  "2150": [
+    "✓ No credit card required",
+    "✓ Keine Kreditkarte erforderlich"
+  ],
+  "2151": [
+    "✓ For EN 1090 workflows",
+    "✓ Für Arbeitsabläufe nach EN 1090"
+  ],
+  "2152": [
+    "✓ For QA/QC and the shop floor",
+    "✓ Für QA/QC und die Werkstatt"
+  ]
+}

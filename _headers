@@ -136,3 +136,43 @@ https://:project.pages.dev/*
 
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex, follow
+
+/de/checkout
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/de/checkout/
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/de/checkout.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/de/checkout/index.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/en/checkout
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/en/checkout/
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/en/checkout.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0
+
+/en/checkout/index.html
+  X-Robots-Tag: noindex, follow
+  ! Cache-Control
+  Cache-Control: no-store, max-age=0

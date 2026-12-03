@@ -1,0 +1,510 @@
+{
+  "1506": [
+    "!",
+    "!"
+  ],
+  "1507": [
+    "(optional)",
+    "(optional)"
+  ],
+  "1508": [
+    "+",
+    "+"
+  ],
+  "1509": [
+    "1 user",
+    "1 Benutzer"
+  ],
+  "1510": [
+    "10 to 200 characters, including an uppercase letter, lowercase letter, number and special character.",
+    "10 bis 200 Zeichen, einschließlich Großbuchstaben, Kleinbuchstaben, Zahl und Sonderzeichen."
+  ],
+  "1511": [
+    "21% VAT",
+    "21 % MwSt."
+  ],
+  "1512": [
+    "404",
+    "404"
+  ],
+  "1513": [
+    "Number of users",
+    "Benutzeranzahl"
+  ],
+  "1514": [
+    "Additional billing details",
+    "Weitere Rechnungsangaben"
+  ],
+  "1515": [
+    "Subscription",
+    "Abonnement"
+  ],
+  "1516": [
+    "Subscription & details",
+    "Abonnement und Angaben"
+  ],
+  "1517": [
+    "Subscription and billing details",
+    "Abonnement und Rechnungsangaben"
+  ],
+  "1518": [
+    "Account for each user",
+    "Konto pro Benutzer"
+  ],
+  "1519": [
+    "Last name",
+    "Nachname"
+  ],
+  "1520": [
+    "Already have an account? Log in",
+    "Bereits ein Konto? Anmelden"
+  ],
+  "1521": [
+    "VAT number optional",
+    "USt-IdNr. optional"
+  ],
+  "1522": [
+    "Company and billing details",
+    "Firmen- und Rechnungsangaben"
+  ],
+  "1523": [
+    "Belgium",
+    "Belgien"
+  ],
+  "1524": [
+    "Available payment methods",
+    "Verfügbare Zahlungsmethoden"
+  ],
+  "1525": [
+    "Billing period",
+    "Abrechnungszeitraum"
+  ],
+  "1526": [
+    "Pay",
+    "Bezahlen"
+  ],
+  "1527": [
+    "Pay with Mollie",
+    "Über Mollie bezahlen"
+  ],
+  "1528": [
+    "Payment cancelled",
+    "Zahlung abgebrochen"
+  ],
+  "1529": [
+    "Payment cancelled | WeldInspect Pro",
+    "Zahlung abgebrochen | WeldInspect Pro"
+  ],
+  "1530": [
+    "Payment cancelled: information about your WeldInspect Pro payment and how to continue.",
+    "Zahlung abgebrochen: Informationen zu Ihrer WeldInspect Pro-Zahlung und zur Fortsetzung."
+  ],
+  "1531": [
+    "Payment status: information about your WeldInspect Pro payment and account.",
+    "Zahlungsstatus: Informationen zu Ihrer WeldInspect Pro-Zahlung und Ihrem Konto."
+  ],
+  "1532": [
+    "Payment successful",
+    "Zahlung erfolgreich"
+  ],
+  "1533": [
+    "Payment successful | WeldInspect Pro",
+    "Zahlung erfolgreich | WeldInspect Pro"
+  ],
+  "1534": [
+    "With a first payment using iDEAL | Wero, you authorise subsequent instalments to be collected automatically from the same account.",
+    "Mit einer ersten Zahlung über iDEAL | Wero ermächtigen Sie den automatischen Einzug der folgenden Raten vom selben Konto."
+  ],
+  "1535": [
+    "VAT number",
+    "USt-IdNr."
+  ],
+  "1536": [
+    "CE dossier software",
+    "CE-Dossier-Software"
+  ],
+  "1537": [
+    "Checkout | WeldInspect Pro for digital weld inspection, traceability and verifiable project documentation.",
+    "Zahlungsseite | WeldInspect Pro für digitale Schweißnahtprüfung, Rückverfolgbarkeit und nachvollziehbare Projektdokumentation."
+  ],
+  "1538": [
+    "Please use the current contact form.",
+    "Bitte verwenden Sie das aktuelle Kontaktformular."
+  ],
+  "1539": [
+    "Contact sales: discuss weld inspection, evidence, project documentation and handover with WeldInspect Pro.",
+    "Vertrieb kontaktieren: Schweißnahtprüfung, Nachweise, Projektdokumentation und Übergabe mit WeldInspect Pro besprechen."
+  ],
+  "1540": [
+    "Review and pay",
+    "Prüfen und bezahlen"
+  ],
+  "1541": [
+    "Then",
+    "Anschließend"
+  ],
+  "1542": [
+    "The payment did not complete. You can try again or return to the pricing page first.",
+    "Die Zahlung wurde nicht abgeschlossen. Sie können es erneut versuchen oder zunächst zur Preisübersicht zurückkehren."
+  ],
+  "1543": [
+    "The link may be outdated or the address incomplete. Return to the website or contact us if you cannot find what you need.",
+    "Der Link ist möglicherweise veraltet oder die Adresse unvollständig. Kehren Sie zur Website zurück oder kontaktieren Sie uns, wenn Sie etwas nicht finden."
+  ],
+  "1544": [
+    "These details appear on your invoice.",
+    "Diese Angaben erscheinen auf Ihrer Rechnung."
+  ],
+  "1545": [
+    "This page does not exist.",
+    "Diese Seite existiert nicht."
+  ],
+  "1546": [
+    "This page could not be found. Visit WeldInspect Pro, explore the software or contact us for help.",
+    "Diese Seite wurde nicht gefunden. Besuchen Sie WeldInspect Pro, entdecken Sie die Software oder kontaktieren Sie uns."
+  ],
+  "1547": [
+    "Germany",
+    "Deutschland"
+  ],
+  "1548": [
+    "Email address",
+    "E-Mail-Adresse"
+  ],
+  "1549": [
+    "An individual account for each team member.",
+    "Ein eigenes Konto für jedes Teammitglied."
+  ],
+  "1550": [
+    "A question about your subscription?",
+    "Eine Frage zu Ihrem Abonnement?"
+  ],
+  "1551": [
+    "English homepage",
+    "Englische Startseite"
+  ],
+  "1552": [
+    "Add one user",
+    "Einen Benutzer hinzufügen"
+  ],
+  "1553": [
+    "Remove one user",
+    "Einen Benutzer entfernen"
+  ],
+  "1554": [
+    "Billing email optional",
+    "Rechnungs-E-Mail optional"
+  ],
+  "1555": [
+    "Billing email",
+    "Rechnungs-E-Mail"
+  ],
+  "1556": [
+    "Go to contact",
+    "Zum Kontakt"
+  ],
+  "1557": [
+    "Users",
+    "Benutzer"
+  ],
+  "1558": [
+    "The amount and billing period are shown below. Choose your payment method at Mollie.",
+    "Betrag und Abrechnungszeitraum sehen Sie unten. Die Zahlungsmethode wählen Sie bei Mollie."
+  ],
+  "1559": [
+    "House number",
+    "Hausnummer"
+  ],
+  "1560": [
+    "I agree to the",
+    "Ich stimme den"
+  ],
+  "1561": [
+    "I authorise the recurring payment of",
+    "Ich ermächtige die wiederkehrende Zahlung von"
+  ],
+  "1562": [
+    "Including VAT",
+    "Einschließlich MwSt."
+  ],
+  "1563": [
+    "Including VAT ·",
+    "Einschließlich MwSt. ·"
+  ],
+  "1564": [
+    "Inspections and dossier preparation",
+    "Prüfungen und Dossiervorbereitung"
+  ],
+  "1565": [
+    "Your payment has been received. You can now sign in with the account created during checkout.",
+    "Ihre Zahlung ist eingegangen. Sie können sich jetzt mit dem beim Bezahlvorgang erstellten Konto anmelden."
+  ],
+  "1566": [
+    "Legal information",
+    "Rechtliche Informationen"
+  ],
+  "1567": [
+    "Choose 3 users",
+    "3 Benutzer wählen"
+  ],
+  "1568": [
+    "Choose 5 users",
+    "5 Benutzer wählen"
+  ],
+  "1569": [
+    "Choose a different subscription",
+    "Anderes Abonnement wählen"
+  ],
+  "1570": [
+    "Choose the billing period that suits your team.",
+    "Wählen Sie den Abrechnungszeitraum, der zu Ihrem Team passt."
+  ],
+  "1571": [
+    "Choose your subscription",
+    "Abonnement auswählen"
+  ],
+  "1572": [
+    "Chamber of Commerce number optional",
+    "Handelsregisternummer optional"
+  ],
+  "1573": [
+    "Chamber of Commerce number",
+    "Handelsregisternummer"
+  ],
+  "1574": [
+    "Country",
+    "Land"
+  ],
+  "1575": [
+    "Leave blank to use your account email address.",
+    "Leer lassen, um die E-Mail-Adresse Ihres Kontos zu verwenden."
+  ],
+  "1576": [
+    "Monthly or yearly subscription",
+    "Monats- oder Jahresabonnement"
+  ],
+  "1577": [
+    "Cancel monthly",
+    "Monatlich kündbar"
+  ],
+  "1578": [
+    "You will use this email address to sign in.",
+    "Mit dieser E-Mail-Adresse melden Sie sich später an."
+  ],
+  "1579": [
+    "Mollie processes your payment. After payment confirmation, your subscription is set up and you can sign in.",
+    "Mollie verarbeitet Ihre Zahlung. Nach der Zahlungsbestätigung wird Ihr Abonnement eingerichtet und Sie können sich anmelden."
+  ],
+  "1580": [
+    "Go to the website",
+    "Zur Website"
+  ],
+  "1581": [
+    "Netherlands",
+    "Niederlande"
+  ],
+  "1582": [
+    "Contact us | WeldInspect Pro",
+    "Kontakt aufnehmen | WeldInspect Pro"
+  ],
+  "1583": [
+    "Try again",
+    "Erneut versuchen"
+  ],
+  "1584": [
+    "Page not found | WeldInspect Pro",
+    "Seite nicht gefunden | WeldInspect Pro"
+  ],
+  "1585": [
+    "Per user, excluding VAT",
+    "Pro Benutzer, zzgl. MwSt."
+  ],
+  "1586": [
+    "City",
+    "Ort"
+  ],
+  "1587": [
+    "Postal code",
+    "Postleitzahl"
+  ],
+  "1588": [
+    "Projects, inspections and evidence in one place.",
+    "Projekte, Prüfungen und Nachweise an einem Ort."
+  ],
+  "1589": [
+    "Reference",
+    "Referenz"
+  ],
+  "1590": [
+    "Reference optional",
+    "Referenz optional"
+  ],
+  "1591": [
+    "SEPA direct debit",
+    "SEPA-Lastschrift"
+  ],
+  "1592": [
+    "Enable JavaScript to retrieve the current amount securely. This form cannot start a payment without JavaScript. You can also email",
+    "Aktivieren Sie JavaScript, um den aktuellen Betrag sicher abzurufen. Ohne JavaScript kann dieses Formular keine Zahlung starten. Sie können auch schreiben an"
+  ],
+  "1593": [
+    "Checkout steps",
+    "Schritte im Bezahlvorgang"
+  ],
+  "1594": [
+    "Start WeldInspect Pro securely with Mollie | WeldInspect Pro",
+    "WeldInspect Pro sicher über Mollie starten | WeldInspect Pro"
+  ],
+  "1595": [
+    "Street",
+    "Straße"
+  ],
+  "1596": [
+    "Subtotal, excluding VAT",
+    "Zwischensumme, zzgl. MwSt."
+  ],
+  "1597": [
+    "Phone",
+    "Telefon"
+  ],
+  "1598": [
+    "Phone optional",
+    "Telefon optional"
+  ],
+  "1599": [
+    "Back to website",
+    "Zurück zur Website"
+  ],
+  "1600": [
+    "This page could not be found. Visit our homepage or contact us for help.",
+    "Diese Seite wurde nicht gefunden. Besuchen Sie unsere Startseite oder kontaktieren Sie uns."
+  ],
+  "1601": [
+    "Complete your subscription.",
+    "Ihr Abonnement abschließen."
+  ],
+  "1602": [
+    "Your account",
+    "Ihr Konto"
+  ],
+  "1603": [
+    "Your order",
+    "Ihre Bestellung"
+  ],
+  "1604": [
+    "From shop floor to dossier. Choose your subscription, review the details and pay securely with Mollie.",
+    "Von der Werkstatt zum Dossier. Wählen Sie Ihr Abonnement, prüfen Sie Ihre Angaben und bezahlen Sie sicher über Mollie."
+  ],
+  "1605": [
+    "Due today",
+    "Heute zu zahlen"
+  ],
+  "1606": [
+    "Secure checkout",
+    "Sicher bezahlen"
+  ],
+  "1607": [
+    "Continue securely to Mollie",
+    "Sicher weiter zu Mollie"
+  ],
+  "1608": [
+    "Subsequent instalments by SEPA direct debit",
+    "Weitere Raten per SEPA-Lastschrift"
+  ],
+  "1609": [
+    "For welding and steel construction practice · illustrative industry photo",
+    "Für die Praxis im Schweißen und Stahlbau · Branchenfoto"
+  ],
+  "1610": [
+    "Better value yearly subscription",
+    "Günstiges Jahresabonnement"
+  ],
+  "1611": [
+    "First name",
+    "Vorname"
+  ],
+  "1612": [
+    "Password",
+    "Passwort"
+  ],
+  "1613": [
+    "WeldInspect Pro",
+    "WeldInspect Pro"
+  ],
+  "1614": [
+    "WeldInspect Pro · for your team",
+    "WeldInspect Pro · für Ihr Team"
+  ],
+  "1615": [
+    "subscription terms",
+    "Abonnementbedingungen"
+  ],
+  "1616": [
+    "and have read the",
+    "zu und habe die"
+  ],
+  "1617": [
+    "billed under the",
+    "abgerechnet gemäß den"
+  ],
+  "1618": [
+    ".",
+    "gelesen."
+  ],
+  "1619": [
+    "incl. VAT per user / year",
+    "inkl. MwSt. pro Benutzer / Jahr"
+  ],
+  "1620": [
+    "incl. VAT per user / month",
+    "inkl. MwSt. pro Benutzer / Monat"
+  ],
+  "1621": [
+    "per",
+    "pro"
+  ],
+  "1622": [
+    "privacy information",
+    "Datenschutzinformationen"
+  ],
+  "1623": [
+    "for the selected number of users, under the displayed subscription terms.",
+    "für die gewählte Benutzeranzahl gemäß den angezeigten Abonnementbedingungen."
+  ],
+  "1624": [
+    "for the selected number of users.",
+    "für die gewählte Benutzeranzahl."
+  ],
+  "1625": [
+    "terms",
+    "Bedingungen"
+  ],
+  "1626": [
+    "—",
+    "—"
+  ],
+  "1627": [
+    "€59",
+    "59 €"
+  ],
+  "1628": [
+    "€592.90",
+    "592,90 €"
+  ],
+  "1629": [
+    "← Back to subscriptions",
+    "← Zurück zu den Abonnements"
+  ],
+  "1630": [
+    "→",
+    "→"
+  ],
+  "1631": [
+    "−",
+    "−"
+  ],
+  "1632": [
+    "✓",
+    "✓"
+  ]
+}

@@ -1,0 +1,892 @@
+[
+  {
+    "file": "dpa.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/dpa"
+  },
+  {
+    "file": "demo.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/demo"
+  },
+  {
+    "file": "trial.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/trial"
+  },
+  {
+    "file": "index.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/"
+  },
+  {
+    "file": "legal.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/legal"
+  },
+  {
+    "file": "terms.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/terms"
+  },
+  {
+    "file": "privacy.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/privacy"
+  },
+  {
+    "file": "contact.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/contact"
+  },
+  {
+    "file": "pricing.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/pricing"
+  },
+  {
+    "file": "en-1090.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/en-1090"
+  },
+  {
+    "file": "reports.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/reports"
+  },
+  {
+    "file": "nl/blog.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/"
+  },
+  {
+    "file": "nl/demo.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/demo"
+  },
+  {
+    "file": "iso-3834.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-3834"
+  },
+  {
+    "file": "checkout.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/checkout"
+  },
+  {
+    "file": "iso-9712.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-9712"
+  },
+  {
+    "file": "security.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/security"
+  },
+  {
+    "file": "platform.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/platform"
+  },
+  {
+    "file": "iso-5817.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-5817"
+  },
+  {
+    "file": "en-10204.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/en-10204"
+  },
+  {
+    "file": "nl/trial.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/trial"
+  },
+  {
+    "file": "nl/index.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/"
+  },
+  {
+    "file": "resources.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources"
+  },
+  {
+    "file": "en-1090-3.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/en-1090-3"
+  },
+  {
+    "file": "iso-17637.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-17637"
+  },
+  {
+    "file": "iso-17635.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-17635"
+  },
+  {
+    "file": "standards.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/standards"
+  },
+  {
+    "file": "en-1090-1.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/en-1090-1"
+  },
+  {
+    "file": "en-1090-2.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/en-1090-2"
+  },
+  {
+    "file": "use-cases.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/use-cases"
+  },
+  {
+    "file": "iso-14731.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-14731"
+  },
+  {
+    "file": "iso-15609.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-15609"
+  },
+  {
+    "file": "iso-3834-4.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-3834-4"
+  },
+  {
+    "file": "iso-3834-2.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-3834-2"
+  },
+  {
+    "file": "contact-v2.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/contact-v2"
+  },
+  {
+    "file": "iso-3834-3.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-3834-3"
+  },
+  {
+    "file": "iso-9606-1.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-9606-1"
+  },
+  {
+    "file": "nl/privacy.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/privacy"
+  },
+  {
+    "file": "nl/contact.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/contact"
+  },
+  {
+    "file": "nl/prijzen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/prijzen"
+  },
+  {
+    "file": "inspections.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/inspections"
+  },
+  {
+    "file": "iso-15614-1.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/iso-15614-1"
+  },
+  {
+    "file": "nl/checkout.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/checkout"
+  },
+  {
+    "file": "case-studies.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/case-studies"
+  },
+  {
+    "file": "nl/contact-v2.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/contact-v2"
+  },
+  {
+    "file": "acceptable-use.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/acceptable-use"
+  },
+  {
+    "file": "nl/gidsen/index.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/"
+  },
+  {
+    "file": "en-1090-software.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/en-1090-software"
+  },
+  {
+    "file": "nl/exc2-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/exc2-software"
+  },
+  {
+    "file": "nl/contact-sales.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/contact-sales"
+  },
+  {
+    "file": "nl/en-1090-eisen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/en-1090-eisen"
+  },
+  {
+    "file": "welding-standards.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/welding-standards"
+  },
+  {
+    "file": "wps-wpqr-software.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/wps-wpqr-software"
+  },
+  {
+    "file": "nl/wps-wpq-beheer.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/wps-wpq-beheer"
+  },
+  {
+    "file": "welding-compliance.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/welding-compliance"
+  },
+  {
+    "file": "nl/betaling-gelukt.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/betaling-gelukt"
+  },
+  {
+    "file": "weld-inspection-app.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/weld-inspection-app"
+  },
+  {
+    "file": "ce-dossier-software.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/ce-dossier-software"
+  },
+  {
+    "file": "nl/las-controle-app.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/las-controle-app"
+  },
+  {
+    "file": "nl/ndo-lasinspectie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/ndo-lasinspectie"
+  },
+  {
+    "file": "nl/en-1090-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/en-1090-software"
+  },
+  {
+    "file": "nl/ce-dossier-eisen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/ce-dossier-eisen"
+  },
+  {
+    "file": "service-availability.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/service-availability"
+  },
+  {
+    "file": "inspection-reporting.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/inspection-reporting"
+  },
+  {
+    "file": "nl/en-1090-checklist.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/en-1090-checklist"
+  },
+  {
+    "file": "nl/iso-3834-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/iso-3834-software"
+  },
+  {
+    "file": "nl/wps-wpqr-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/wps-wpqr-software"
+  },
+  {
+    "file": "billing-refund-policy.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/billing-refund-policy"
+  },
+  {
+    "file": "weld-inspection-tools.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/weld-inspection-tools"
+  },
+  {
+    "file": "nl/lasinspectie-qa-qc.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-qa-qc"
+  },
+  {
+    "file": "nl/lasinspectie-fotos.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-fotos"
+  },
+  {
+    "file": "nl/exc-klassen-uitleg.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/exc-klassen-uitleg"
+  },
+  {
+    "file": "qa-qc-software-welding.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/qa-qc-software-welding"
+  },
+  {
+    "file": "nl/lasdossier-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasdossier-software"
+  },
+  {
+    "file": "nl/wps-beheer-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/wps-beheer-software"
+  },
+  {
+    "file": "nl/wpq-beheer-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/wpq-beheer-software"
+  },
+  {
+    "file": "nl/ce-dossier-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/ce-dossier-software"
+  },
+  {
+    "file": "nl/blog/iso-3834-eisen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/iso-3834-eisen"
+  },
+  {
+    "file": "nl/blog/wat-is-en-1090.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/wat-is-en-1090"
+  },
+  {
+    "file": "nl/blog/wps-wat-is-dat.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/wps-wat-is-dat"
+  },
+  {
+    "file": "nl/blog/wpq-wat-is-dat.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/wpq-wat-is-dat"
+  },
+  {
+    "file": "nl/laskwaliteit-borging.html",
+    "lang": "nl-NL",
+    "canonical": "https://weldinspectpro.com/nl/laskwaliteit-borging"
+  },
+  {
+    "file": "nl/ce-dossier-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/ce-dossier-staalbouw"
+  },
+  {
+    "file": "nl/algemene-voorwaarden.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/algemene-voorwaarden"
+  },
+  {
+    "file": "nl/betaling-geannuleerd.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/betaling-geannuleerd"
+  },
+  {
+    "file": "nl/en-1090-documentatie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/en-1090-documentatie"
+  },
+  {
+    "file": "nl/visuele-lasinspectie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/visuele-lasinspectie"
+  },
+  {
+    "file": "nl/wps-wpq-documentatie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/wps-wpq-documentatie"
+  },
+  {
+    "file": "nl/ce-dossier-checklist.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/ce-dossier-checklist"
+  },
+  {
+    "file": "nl/lascontrole-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lascontrole-software"
+  },
+  {
+    "file": "weld-inspection-software.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/weld-inspection-software"
+  },
+  {
+    "file": "nl/laskwaliteit-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/laskwaliteit-software"
+  },
+  {
+    "file": "nl/lasinspectie-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-software"
+  },
+  {
+    "file": "nl/digitale-lasinspectie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/digitale-lasinspectie"
+  },
+  {
+    "file": "nl/en-1090-certificering.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/en-1090-certificering"
+  },
+  {
+    "file": "nl/ce-markering-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/ce-markering-staalbouw"
+  },
+  {
+    "file": "nl/lasinspectie-werkvloer.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-werkvloer"
+  },
+  {
+    "file": "nl/lasinspectie-checklist.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-checklist"
+  },
+  {
+    "file": "nl/iso-3834-certificering.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/iso-3834-certificering"
+  },
+  {
+    "file": "nl/lasinspectie-normering.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-normering"
+  },
+  {
+    "file": "nl/lasinspectie-rapportage.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-rapportage"
+  },
+  {
+    "file": "nl/lasdocumentatie-beheren.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasdocumentatie-beheren"
+  },
+  {
+    "file": "nl/iso-3834-eisen-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/iso-3834-eisen-software"
+  },
+  {
+    "file": "nl/materiaaltraceerbaarheid.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/materiaaltraceerbaarheid"
+  },
+  {
+    "file": "nl/kwaliteitsborging-lassen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/kwaliteitsborging-lassen"
+  },
+  {
+    "file": "nl/inspectiepunten-opvolgen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/inspectiepunten-opvolgen"
+  },
+  {
+    "file": "nl/documentbeheer-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/documentbeheer-staalbouw"
+  },
+  {
+    "file": "nl/afwijkingen-lasinspectie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/afwijkingen-lasinspectie"
+  },
+  {
+    "file": "nl/blog/lasfouten-herkennen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/lasfouten-herkennen"
+  },
+  {
+    "file": "welding-inspection-checklist.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/welding-inspection-checklist"
+  },
+  {
+    "file": "nl/verschil-en-1090-iso-3834.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/verschil-en-1090-iso-3834"
+  },
+  {
+    "file": "nl/wps-wpq-project-koppeling.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/wps-wpq-project-koppeling"
+  },
+  {
+    "file": "nl/lasinspectie-rapport-maken.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-rapport-maken"
+  },
+  {
+    "file": "nl/en-1090-staalbouw-software.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/en-1090-staalbouw-software"
+  },
+  {
+    "file": "case-studies/tasche-staalbouw.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/case-studies/tasche-staalbouw"
+  },
+  {
+    "file": "nl/blog/wat-is-een-ce-dossier.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/wat-is-een-ce-dossier"
+  },
+  {
+    "file": "nl/blog/complete-gids-en-1090.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/complete-gids-en-1090"
+  },
+  {
+    "file": "wps-wpq-documentation-software.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/wps-wpq-documentation-software"
+  },
+  {
+    "file": "material-traceability-software.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/material-traceability-software"
+  },
+  {
+    "file": "nl/en-1090-audit-voorbereiding.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/en-1090-audit-voorbereiding"
+  },
+  {
+    "file": "nl/lasserkwalificaties-beheren.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasserkwalificaties-beheren"
+  },
+  {
+    "file": "resources/what-is-a-ce-dossier.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/what-is-a-ce-dossier"
+  },
+  {
+    "file": "resources/wps-vs-wpq-explained.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/wps-vs-wpq-explained"
+  },
+  {
+    "file": "nl/blog/hoe-werkt-lasinspectie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/hoe-werkt-lasinspectie"
+  },
+  {
+    "file": "nl/blog/lasinspectie-checklist.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/lasinspectie-checklist"
+  },
+  {
+    "file": "nl/blog/complete-gids-iso-3834.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/complete-gids-iso-3834"
+  },
+  {
+    "file": "weld-inspection-report-software.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/weld-inspection-report-software"
+  },
+  {
+    "file": "nl/kwaliteitscontrole-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/kwaliteitscontrole-staalbouw"
+  },
+  {
+    "file": "nl/constructiedossier-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/constructiedossier-staalbouw"
+  },
+  {
+    "file": "resources/open-actions-in-qa-qc.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/open-actions-in-qa-qc"
+  },
+  {
+    "file": "nl/gidsen/en-1090-complete-gids.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/en-1090-complete-gids"
+  },
+  {
+    "file": "nl/gidsen/complete-gids-en-1090.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/complete-gids-en-1090"
+  },
+  {
+    "file": "nl/projectdocumentatie-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/projectdocumentatie-staalbouw"
+  },
+  {
+    "file": "nl/lasinspectie-staalconstructie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-staalconstructie"
+  },
+  {
+    "file": "nl/blog/wps-wpq-koppelen-aan-las.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/wps-wpq-koppelen-aan-las"
+  },
+  {
+    "file": "nl/gidsen/complete-gids-iso-3834.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/complete-gids-iso-3834"
+  },
+  {
+    "file": "nl/gidsen/iso-3834-complete-gids.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/iso-3834-complete-gids"
+  },
+  {
+    "file": "nl/blog/qa-qc-dashboard-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/qa-qc-dashboard-staalbouw"
+  },
+  {
+    "file": "nl/lasinspectie-software-nederland.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/lasinspectie-software-nederland"
+  },
+  {
+    "file": "nl/blog/complete-gids-lasinspectie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/complete-gids-lasinspectie"
+  },
+  {
+    "file": "nl/blog/verschil-tussen-wps-en-wpq.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/verschil-tussen-wps-en-wpq"
+  },
+  {
+    "file": "resources/weld-inspection-documents.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/weld-inspection-documents"
+  },
+  {
+    "file": "nl/blog/documenten-bij-lasinspectie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/documenten-bij-lasinspectie"
+  },
+  {
+    "file": "nl/blog/ce-dossier-uitleg-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/ce-dossier-uitleg-staalbouw"
+  },
+  {
+    "file": "nl/blog/kwaliteitscontrole-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/kwaliteitscontrole-staalbouw"
+  },
+  {
+    "file": "nl/gidsen/complete-gids-lasinspectie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/complete-gids-lasinspectie"
+  },
+  {
+    "file": "nl/gidsen/lasinspectie-complete-gids.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/lasinspectie-complete-gids"
+  },
+  {
+    "file": "nl/blog/lasinspectie-fotos-bewijslast.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/lasinspectie-fotos-bewijslast"
+  },
+  {
+    "file": "nl/blog/rapportage-tijdens-uitvoering.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/rapportage-tijdens-uitvoering"
+  },
+  {
+    "file": "nl/blog/en-1090-documentatie-checklist.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/en-1090-documentatie-checklist"
+  },
+  {
+    "file": "nl/blog/visuele-lasinspectie-uitgelegd.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/visuele-lasinspectie-uitgelegd"
+  },
+  {
+    "file": "nl/blog/en-1090-checklist-projectstart.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/en-1090-checklist-projectstart"
+  },
+  {
+    "file": "nl/gidsen/complete-gids-wps-wpq-beheer.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/complete-gids-wps-wpq-beheer"
+  },
+  {
+    "file": "nl/blog/digitale-lasinspectie-voordelen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/digitale-lasinspectie-voordelen"
+  },
+  {
+    "file": "nl/blog/open-punten-lasprojecten-beheren.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/open-punten-lasprojecten-beheren"
+  },
+  {
+    "file": "steel-construction-documentation-software.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/steel-construction-documentation-software"
+  },
+  {
+    "file": "resources/digital-weld-inspection-records.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/digital-weld-inspection-records"
+  },
+  {
+    "file": "resources/en-1090-documentation-checklist.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/en-1090-documentation-checklist"
+  },
+  {
+    "file": "resources/material-traceability-explained.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/material-traceability-explained"
+  },
+  {
+    "file": "nl/blog/open-punten-in-kwaliteitscontrole.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/open-punten-in-kwaliteitscontrole"
+  },
+  {
+    "file": "nl/blog/lasinspecties-digitaal-vastleggen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/lasinspecties-digitaal-vastleggen"
+  },
+  {
+    "file": "nl/blog/materiaaltraceerbaarheid-uitgelegd.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/materiaaltraceerbaarheid-uitgelegd"
+  },
+  {
+    "file": "nl/blog/ce-dossier-opbouwen-tijdens-project.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/ce-dossier-opbouwen-tijdens-project"
+  },
+  {
+    "file": "resources/reporting-during-project-execution.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/reporting-during-project-execution"
+  },
+  {
+    "file": "nl/gidsen/complete-gids-ce-dossier-staalbouw.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/complete-gids-ce-dossier-staalbouw"
+  },
+  {
+    "file": "nl/blog/inspectiefotos-koppelen-aan-lasrecords.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/inspectiefotos-koppelen-aan-lasrecords"
+  },
+  {
+    "file": "nl/blog/dossierstress-voorkomen-bij-oplevering.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/dossierstress-voorkomen-bij-oplevering"
+  },
+  {
+    "file": "nl/blog/wps-inspecties-en-ce-dossier-combineren.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/wps-inspecties-en-ce-dossier-combineren"
+  },
+  {
+    "file": "nl/gidsen/complete-gids-kwaliteitsborging-lassen.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/gidsen/complete-gids-kwaliteitsborging-lassen"
+  },
+  {
+    "file": "resources/combining-wps-inspections-and-ce-dossier.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/combining-wps-inspections-and-ce-dossier"
+  },
+  {
+    "file": "resources/linking-inspection-photos-to-weld-records.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/linking-inspection-photos-to-weld-records"
+  },
+  {
+    "file": "resources/preventing-dossier-stress-before-handover.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/preventing-dossier-stress-before-handover"
+  },
+  {
+    "file": "nl/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/hoe-voorkom-je-auditproblemen-bij-lasprojecten"
+  },
+  {
+    "file": "nl/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/waarom-excel-niet-genoeg-is-voor-lasdocumentatie"
+  },
+  {
+    "file": "resources/why-spreadsheets-fall-short-for-weld-documentation.html",
+    "lang": "en",
+    "canonical": "https://weldinspectpro.com/resources/why-spreadsheets-fall-short-for-weld-documentation"
+  },
+  {
+    "file": "nl/blog/waarom-spreadsheets-tekortschieten-bij-lasdocumentatie.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/nl/blog/waarom-spreadsheets-tekortschieten-bij-lasdocumentatie"
+  },
+  {
+    "file": "cookies.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/cookies"
+  },
+  {
+    "file": "subprocessors.html",
+    "lang": "nl",
+    "canonical": "https://weldinspectpro.com/subprocessors"
+  }
+]

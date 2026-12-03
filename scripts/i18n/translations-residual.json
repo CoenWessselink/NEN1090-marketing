@@ -1,0 +1,987 @@
+{
+  "2203": {
+    "en": "Terms and conditions for weld inspection, EN 1090 documentation, WPS/WPQ context, material traceability, QA/QC workflows and CE technical file preparation with WeldInspect Pro.",
+    "de": "Allgemeine Geschäftsbedingungen für Schweißnahtprüfung, EN-1090-Dokumentation, WPS/WPQ-Kontext, Materialrückverfolgbarkeit, QA/QC-Arbeitsabläufe und den Aufbau der CE-Dokumentation mit WeldInspect Pro.",
+    "nl": "Algemene voorwaarden voor lasinspectie, EN 1090 documentatie, WPS/WPQ context, materiaaltraceerbaarheid, QA/QC werkprocessen en CE-dossieropbouw met WeldInspect Pro."
+  },
+  "2204": {
+    "en": "Terms and conditions | WeldInspect Pro",
+    "de": "Allgemeine Geschäftsbedingungen | WeldInspect Pro",
+    "nl": "Algemene voorwaarden | WeldInspect Pro"
+  },
+  "2205": {
+    "en": "Manage structural steelwork project documentation with weld inspections, material certificates, documents and handover in a clear workflow.",
+    "de": "Verwalten Sie die Projektdokumentation im Stahlbau mit Schweißnahtprüfungen, Materialzeugnissen, Dokumenten und Übergabe in einem klaren Arbeitsablauf.",
+    "nl": "Beheer projectdocumentatie voor staalbouw met lasinspecties, materiaalcertificaten, documenten en overdracht in een helder werkproces."
+  },
+  "2206": {
+    "en": "Key NEN 1090 pages",
+    "de": "Wichtige NEN-1090-Seiten",
+    "nl": "Belangrijke NEN 1090 pagina's"
+  },
+  "2207": {
+    "en": "Record findings without separate notes",
+    "de": "Befunde ohne separate Notizen erfassen",
+    "nl": "Bevindingen vastleggen zonder losse notities"
+  },
+  "2208": {
+    "en": "Keep heat numbers and batch context alongside relevant documents and evidence.",
+    "de": "Halten Sie Schmelzennummern und Chargeninformationen bei den relevanten Dokumenten und Nachweisen.",
+    "nl": "Bewaar heat numbers en batchcontext naast relevante documenten en bewijs."
+  },
+  "2209": {
+    "en": "Connect evidence and reporting",
+    "de": "Nachweise und Berichterstellung verbinden",
+    "nl": "Bewijs en rapportage verbinden"
+  },
+  "2210": {
+    "en": "Prepare evidence and reporting",
+    "de": "Nachweise und Berichte vorbereiten",
+    "nl": "Bewijsstukken en rapportage voorbereiden"
+  },
+  "2211": {
+    "en": "Evidence may include inspection photos, reports, certificates and supporting documents. Maintained records provide a better basis for reporting than a new final list. The source context remains available when questions arise.",
+    "de": "Nachweise können Prüffotos, Berichte, Zertifikate und ergänzende Dokumente umfassen. Gepflegte Datensätze bilden eine bessere Grundlage für Berichte als eine neue Abschlussliste. Der Ausgangskontext bleibt bei Rückfragen verfügbar.",
+    "nl": "Bewijsstukken kunnen bestaan uit inspectiefoto’s, verslagen, certificaten en ondersteunende documenten. Onderhouden records vormen een betere basis voor rapportage dan een nieuwe eindlijst. De broncontext blijft beschikbaar wanneer vragen ontstaan."
+  },
+  "2212": {
+    "en": "Checkpoints with evidence and follow-up connect execution, evidence and responsibility rather than focusing on a separate screen. The team can retrieve source information, discuss open questions and record who carries out a follow-up action or reviews a record under its own procedure.",
+    "de": "Prüfpunkte mit Nachweisen und Nachverfolgung verbinden Ausführung, Nachweise und Verantwortung, statt sich auf einen einzelnen Bildschirm zu beschränken. Das Team kann die Ausgangsinformationen wiederfinden, offene Fragen besprechen und festhalten, wer gemäß dem eigenen Verfahren eine Folgemaßnahme ausführt oder einen Datensatz prüft.",
+    "nl": "Bij controlepunten met bewijs en opvolging gaat het niet om een los scherm, maar om de relatie tussen uitvoering, bewijs en verantwoordelijkheid. Het team kan de broninformatie terugvinden, open vragen bespreken en vastleggen wie volgens de eigen procedure een vervolgactie uitvoert of een record beoordeelt."
+  },
+  "2213": {
+    "en": "Technical file preparation during execution connects execution, evidence and responsibility rather than focusing on a separate screen. The team can retrieve source information, discuss open questions and record who carries out a follow-up action or reviews a record under its own procedure.",
+    "de": "Der Dokumentationsaufbau während der Ausführung verbindet Ausführung, Nachweise und Verantwortung, statt sich auf einen einzelnen Bildschirm zu beschränken. Das Team kann die Ausgangsinformationen wiederfinden, offene Fragen besprechen und festhalten, wer gemäß dem eigenen Verfahren eine Folgemaßnahme ausführt oder einen Datensatz prüft.",
+    "nl": "Bij dossieropbouw tijdens uitvoering gaat het niet om een los scherm, maar om de relatie tussen uitvoering, bewijs en verantwoordelijkheid. Het team kan de broninformatie terugvinden, open vragen bespreken en vastleggen wie volgens de eigen procedure een vervolgactie uitvoert of een record beoordeelt."
+  },
+  "2214": {
+    "en": "Weld inspection in a project context connects execution, evidence and responsibility rather than focusing on a separate screen. The team can retrieve source information, discuss open questions and record who carries out a follow-up action or reviews a record under its own procedure.",
+    "de": "Schweißnahtprüfung im Projektkontext verbindet Ausführung, Nachweise und Verantwortung, statt sich auf einen einzelnen Bildschirm zu beschränken. Das Team kann die Ausgangsinformationen wiederfinden, offene Fragen besprechen und festhalten, wer gemäß dem eigenen Verfahren eine Folgemaßnahme ausführt oder einen Datensatz prüft.",
+    "nl": "Bij lasinspectie in projectcontext gaat het niet om een los scherm, maar om de relatie tussen uitvoering, bewijs en verantwoordelijkheid. Het team kan de broninformatie terugvinden, open vragen bespreken en vastleggen wie volgens de eigen procedure een vervolgactie uitvoert of een record beoordeelt."
+  },
+  "2215": {
+    "en": "Connected welding procedure context links execution, evidence and responsibility rather than focusing on a separate screen. The team can retrieve source information, discuss open questions and record who carries out a follow-up action or reviews a record under its own procedure.",
+    "de": "Verknüpfter Schweißverfahrenskontext verbindet Ausführung, Nachweise und Verantwortung, statt sich auf einen einzelnen Bildschirm zu beschränken. Das Team kann die Ausgangsinformationen wiederfinden, offene Fragen besprechen und festhalten, wer gemäß dem eigenen Verfahren eine Folgemaßnahme ausführt oder einen Datensatz prüft.",
+    "nl": "Bij lasprocedurecontext verbonden gaat het niet om een los scherm, maar om de relatie tussen uitvoering, bewijs en verantwoordelijkheid. Het team kan de broninformatie terugvinden, open vragen bespreken en vastleggen wie volgens de eigen procedure een vervolgactie uitvoert of een record beoordeelt."
+  },
+  "2216": {
+    "en": "Mobile inspection on the shop floor connects execution, evidence and responsibility rather than focusing on a separate screen. The team can retrieve source information, discuss open questions and record who carries out a follow-up action or reviews a record under its own procedure.",
+    "de": "Mobile Prüfung in der Werkstatt verbindet Ausführung, Nachweise und Verantwortung, statt sich auf einen einzelnen Bildschirm zu beschränken. Das Team kann die Ausgangsinformationen wiederfinden, offene Fragen besprechen und festhalten, wer gemäß dem eigenen Verfahren eine Folgemaßnahme ausführt oder einen Datensatz prüft.",
+    "nl": "Bij mobiele inspectie op de werkvloer gaat het niet om een los scherm, maar om de relatie tussen uitvoering, bewijs en verantwoordelijkheid. Het team kan de broninformatie terugvinden, open vragen bespreken en vastleggen wie volgens de eigen procedure een vervolgactie uitvoert of een record beoordeelt."
+  },
+  "2217": {
+    "en": "Bring inspections, evidence and technical file preparation together.",
+    "de": "Führen Sie Prüfungen, Nachweise und Dokumentationsaufbau zusammen.",
+    "nl": "Breng inspecties, bewijs en dossieropbouw samen."
+  },
+  "2218": {
+    "en": "Checklist for each project or inspection",
+    "de": "Checkliste je Projekt oder Prüfung",
+    "nl": "Checklist per project of inspectiemoment"
+  },
+  "2219": {
+    "en": "Checkpoints should match the project, inspection stage and applicable procedure. A digital checklist keeps the inspection identifiable within the project. The responsible organisation determines which points are required.",
+    "de": "Prüfpunkte sollten zum Projekt, zur Prüfphase und zum geltenden Verfahren passen. Eine digitale Checkliste hält die Prüfung innerhalb des Projekts eindeutig zuordenbar. Die verantwortliche Organisation legt fest, welche Punkte erforderlich sind.",
+    "nl": "Controlepunten horen aan te sluiten op het project, de inspectiefase en de geldende procedure. Een digitale checklist houdt het inspectiemoment herkenbaar binnen het project. De verantwoordelijke organisatie bepaalt welke punten nodig zijn."
+  },
+  "2220": {
+    "en": "The responsive workflow can be used on phones, tablets and desktops. The shop floor and office therefore view the same project record. Duplicate data entry after an inspection round is avoided as far as possible.",
+    "de": "Der responsive Arbeitsablauf lässt sich auf Smartphone, Tablet und Desktop nutzen. Werkstatt und Büro sehen dadurch denselben Projektdatensatz. Doppelte Eingaben nach einer Prüfrunde werden so weit wie möglich vermieden.",
+    "nl": "De responsieve werkstroom is bruikbaar op telefoon, tablet en desktop. Werkvloer en kantoor kijken daardoor naar hetzelfde projectrecord. Dubbele invoer na een inspectieronde wordt zoveel mogelijk voorkomen."
+  },
+  "2221": {
+    "en": "The shop floor benefits from accessible procedure and document context. Relevant references can remain available alongside the project and weld. The welding coordinator assesses which documents are applicable and valid.",
+    "de": "Die Werkstatt profitiert von auffindbarem Verfahrens- und Dokumentenkontext. Relevante Verweise können beim Projekt und der Schweißnaht verfügbar bleiben. Die Schweißaufsichtsperson beurteilt, welche Dokumente zutreffen und gültig sind.",
+    "nl": "De werkvloer heeft baat bij vindbare procedure- en documentcontext. Relevante verwijzingen kunnen bij project en las beschikbaar blijven. De lascoördinator beoordeelt welke documenten van toepassing en geldig zijn."
+  },
+  "2222": {
+    "en": "Examples include project context, weld records, inspection results, photos, material evidence, WPS/WPQ context, open items and handover notes. Not every project uses the same structure, but the connections matter.",
+    "de": "Dazu gehören etwa Projektkontext, Schweißnahtdatensätze, Prüfergebnisse, Fotos, Materialnachweise, WPS/WPQ-Kontext, offene Punkte und Übergabenotizen. Nicht jedes Projekt nutzt dieselbe Struktur, doch die Zusammenhänge sind wichtig.",
+    "nl": "Denk aan projectcontext, lasrecords, inspectieresultaten, foto’s, materiaalbewijs, WPS/WPQ-context, open punten en overdrachtsnotities. Niet elk project gebruikt dezelfde structuur, maar de samenhang is belangrijk."
+  },
+  "2223": {
+    "en": "Find documents quickly",
+    "de": "Dokumente schnell wiederfinden",
+    "nl": "Documenten snel terugvinden"
+  },
+  "2224": {
+    "en": "Strengthen technical file context",
+    "de": "Dokumentationskontext stärken",
+    "nl": "Dossiercontext versterken"
+  },
+  "2225": {
+    "en": "A generic download can never cover every project requirement and responsibility. WeldInspect Pro therefore focuses on practical digital recording with project context. During a demo or trial, the team can assess the approach against its own working practices.",
+    "de": "Ein allgemeiner Download kann niemals alle Projektanforderungen und Verantwortlichkeiten abdecken. WeldInspect Pro konzentriert sich deshalb auf eine praktisch nutzbare digitale Erfassung mit Projektkontext. In einer Demo oder Testphase kann das Team den Ansatz anhand der eigenen Praxis beurteilen.",
+    "nl": "Een algemene download kan nooit alle projectvereisten en verantwoordelijkheden afdekken. WeldInspect Pro richt zich daarom op een werkende digitale registratie met projectcontext. Tijdens een demo of proefperiode kan het team de aanpak toetsen aan de eigen praktijk."
+  },
+  "2226": {
+    "en": "A checklist cannot fully account for unexpected circumstances or specialist assessment. The list must not give unauthorised users a false sense of certainty. Standard texts, procedures and qualified review remain authoritative.",
+    "de": "Eine Checkliste kann unerwartete Umstände oder fachliche Spezialbewertungen nicht vollständig abbilden. Sie darf unbefugten Nutzern keine Scheinsicherheit vermitteln. Normtexte, Verfahren und qualifizierte Prüfung bleiben maßgeblich.",
+    "nl": "Een checklist kan onverwachte omstandigheden of specialistische beoordeling niet volledig vangen. De lijst mag geen schijnzekerheid geven aan onbevoegde gebruikers. Normteksten, procedures en gekwalificeerde review blijven leidend."
+  },
+  "2227": {
+    "en": "Consistent naming and linking avoid searches across multiple folders and email threads. Reviewers see which document context belongs to a project or weld. Revision control and formal release remain part of the organisation's own procedures.",
+    "de": "Einheitliche Benennung und Verknüpfung vermeiden die Suche in mehreren Ordnern und E-Mail-Verläufen. Prüfer erkennen, welcher Dokumentenkontext zu einem Projekt oder einer Schweißnaht gehört. Revisionsverwaltung und formelle Freigabe bleiben Bestandteil der eigenen Verfahren.",
+    "nl": "Een consistente naam en koppeling voorkomt zoeken in meerdere mappen en e-mailthreads. Reviewers zien welke documentcontext bij een project of las hoort. Revisiebeheer en formele vrijgave blijven onderdeel van de eigen procedures."
+  },
+  "2228": {
+    "en": "A photo supports the record when it is clear what it shows and which weld it belongs to. Comments describe the factual observation and any follow-up action. Everything remains available for later review.",
+    "de": "Ein Foto unterstützt den Datensatz, wenn klar ist, was es zeigt und zu welcher Schweißnaht es gehört. Anmerkungen beschreiben die sachliche Beobachtung und eine etwaige Folgemaßnahme. Alles bleibt für eine spätere Prüfung verfügbar.",
+    "nl": "Een foto ondersteunt het record wanneer duidelijk is wat erop staat en bij welke las deze hoort. Opmerkingen beschrijven de feitelijke waarneming en eventuele vervolgactie. Alles blijft beschikbaar voor latere review."
+  },
+  "2229": {
+    "en": "A photo without a weld number or explanation quickly loses its meaning. Direct linking avoids having to rename and distribute images manually afterwards. The photo remains available together with the inspection and finding.",
+    "de": "Ein Foto ohne Schweißnahtnummer oder Erläuterung verliert schnell seine Aussagekraft. Die direkte Verknüpfung verhindert, dass Bilder nachträglich manuell umbenannt und verteilt werden müssen. Das Foto bleibt zusammen mit der Prüfung und dem Befund verfügbar.",
+    "nl": "Een foto zonder lasnummer of toelichting verliest snel zijn betekenis. Direct koppelen voorkomt dat beelden achteraf handmatig moeten worden hernoemd en verdeeld. De foto blijft samen met het inspectiemoment en de bevinding beschikbaar."
+  },
+  "2230": {
+    "en": "Clear statuses make progress understandable for the inspector and reviewer. Rejection or an open action requires sufficient explanation. Not applicable also requires a deliberate choice within the procedure.",
+    "de": "Eindeutige Statusangaben machen den Fortschritt für Prüfer und Bewertende verständlich. Bei Ablehnung oder einer offenen Maßnahme ist eine ausreichende Erläuterung erforderlich. Auch nicht zutreffend erfordert eine bewusste Entscheidung innerhalb des Verfahrens.",
+    "nl": "Eenduidige statussen maken voortgang leesbaar voor inspecteur en reviewer. Bij afkeur of een open actie hoort voldoende toelichting. Niet van toepassing vraagt eveneens een bewuste keuze binnen de procedure."
+  },
+  "2231": {
+    "en": "Save photos directly with the correct weld",
+    "de": "Fotos direkt bei der richtigen Schweißnaht speichern",
+    "nl": "Foto’s direct bij de juiste las bewaren"
+  },
+  "2232": {
+    "en": "Link photos and comments",
+    "de": "Fotos und Anmerkungen verknüpfen",
+    "nl": "Foto’s en opmerkingen koppelen"
+  },
+  "2233": {
+    "en": "Photos, findings and documents remain linked to the correct project context.",
+    "de": "Fotos, Befunde und Dokumente bleiben mit dem richtigen Projektkontext verknüpft.",
+    "nl": "Foto’s, bevindingen en documenten blijven gekoppeld aan de juiste projectcontext."
+  },
+  "2234": {
+    "en": "Use inspection records as the basis for reporting instead of separate notes.",
+    "de": "Nutzen Sie Prüfdatensätze als Grundlage für Berichte statt einzelner Notizen.",
+    "nl": "Gebruik inspectierecords als basis voor rapportage in plaats van losse notities."
+  },
+  "2235": {
+    "en": "Suitable for project teams",
+    "de": "Für Projektteams geeignet",
+    "nl": "Geschikt voor projectteams"
+  },
+  "2236": {
+    "en": "The limits of a checklist",
+    "de": "Grenzen einer Checkliste",
+    "nl": "Grenzen van een checklist"
+  },
+  "2237": {
+    "en": "Heat numbers and batch information",
+    "de": "Schmelzennummern und Chargeninformationen",
+    "nl": "Heat numbers en batchinformatie"
+  },
+  "2238": {
+    "en": "The weld register provides the practical link between execution and procedure context. From a weld record, users can retrieve relevant references. Missing or unclear links become visible earlier.",
+    "de": "Das Schweißnahtregister bildet die praktische Verbindung zwischen Ausführung und Verfahrenskontext. Nutzer können aus einem Schweißnahtdatensatz relevante Verweise wiederfinden. Fehlende oder unklare Verknüpfungen werden früher sichtbar.",
+    "nl": "Het lasregister vormt de praktische verbinding tussen uitvoering en procedurecontext. Gebruikers kunnen vanuit een lasrecord relevante verwijzingen terugvinden. Ontbrekende of onduidelijke koppelingen worden eerder zichtbaar."
+  },
+  "2239": {
+    "en": "Keep WPS/WPQ references close to welds, inspections and project documents.",
+    "de": "Halten Sie WPS/WPQ-Verweise bei Schweißnähten, Prüfungen und Projektdokumenten.",
+    "nl": "Houd WPS/WPQ-verwijzingen dicht bij lassen, inspecties en projectdocumenten."
+  },
+  "2240": {
+    "en": "Structure inspection results",
+    "de": "Prüfergebnisse strukturieren",
+    "nl": "Inspectieresultaten structureren"
+  },
+  "2241": {
+    "en": "Clearly link WPS/WPQ context, weld records and project documentation in a workflow for structural steelwork teams.",
+    "de": "Verknüpfen Sie WPS/WPQ-Kontext, Schweißnahtdatensätze und Projektdokumentation übersichtlich in einem Arbeitsablauf für Stahlbauteams.",
+    "nl": "Koppel WPS/WPQ-context, lasrecords en projectdocumentatie overzichtelijk binnen een werkproces voor staalbouwteams."
+  },
+  "2242": {
+    "en": "Link certificates and material evidence to project records.",
+    "de": "Verknüpfen Sie Zertifikate und Materialnachweise mit Projektdatensätzen.",
+    "nl": "Koppel certificaten en materiaalbewijs aan projectrecords."
+  },
+  "2243": {
+    "en": "Link documents, inspections and material evidence to the correct project context.",
+    "de": "Verknüpfen Sie Dokumente, Prüfungen und Materialnachweise mit dem richtigen Projektkontext.",
+    "nl": "Koppel documenten, inspecties en materiaalbewijs aan de juiste projectcontext."
+  },
+  "2244": {
+    "en": "Linking WPS/WPQR and documents",
+    "de": "Verknüpfung mit WPS/WPQR und Dokumenten",
+    "nl": "Koppeling met WPS/WPQR en documenten"
+  },
+  "2245": {
+    "en": "Quality control",
+    "de": "Qualitätskontrolle",
+    "nl": "Kwaliteitscontrole"
+  },
+  "2246": {
+    "en": "Quality control connects to handover and technical file preparation.",
+    "de": "Qualitätskontrolle schließt an Übergabe und Dokumentationsaufbau an.",
+    "nl": "Kwaliteitscontrole sluit aan op overdracht en dossieropbouw."
+  },
+  "2247": {
+    "en": "Quality control software for structural steelwork.",
+    "de": "Software für Qualitätskontrolle im Stahlbau.",
+    "nl": "Kwaliteitscontrole software voor staalbouw."
+  },
+  "2248": {
+    "en": "Quality control software for structural steelwork | WeldInspect Pro",
+    "de": "Software für Qualitätskontrolle im Stahlbau | WeldInspect Pro",
+    "nl": "Kwaliteitscontrole staalbouw software | WeldInspect Pro"
+  },
+  "2249": {
+    "en": "Weld checks on a mobile phone or tablet",
+    "de": "Schweißnahtkontrolle auf Smartphone oder Tablet",
+    "nl": "Lascontrole op mobiel of tablet"
+  },
+  "2250": {
+    "en": "Welding procedures and qualification references belong in a verifiable project context. Supporting documents and evidence can be organised alongside them. The software does not draw a technical conclusion about suitability.",
+    "de": "Schweißverfahren und Qualifikationsverweise gehören in einen nachprüfbaren Projektkontext. Ergänzende Dokumente und Nachweise können daneben organisiert werden. Die Software trifft keine technische Aussage zur Eignung.",
+    "nl": "Lasmethode en kwalificatieverwijzingen horen in een controleerbare projectcontext. Ondersteunende documenten en bewijsstukken kunnen daarnaast worden georganiseerd. De software trekt geen technische conclusie over geschiktheid."
+  },
+  "2251": {
+    "en": "Welding procedure, qualifications and evidence",
+    "de": "Schweißverfahren, Qualifikationen und Nachweise",
+    "nl": "Lasmethode, kwalificaties en bewijsstukken"
+  },
+  "2252": {
+    "en": "Connected welding procedure context",
+    "de": "Verknüpfter Schweißverfahrenskontext",
+    "nl": "Lasprocedurecontext verbonden"
+  },
+  "2253": {
+    "en": "Manage welds, findings and open actions",
+    "de": "Schweißnähte, Befunde und offene Maßnahmen verwalten",
+    "nl": "Lassen, bevindingen en open acties beheren"
+  },
+  "2254": {
+    "en": "Welder qualifications in context",
+    "de": "Schweißerqualifikationen im Zusammenhang",
+    "nl": "Lasserskwalificaties in context"
+  },
+  "2255": {
+    "en": "Make findings, responsible people and status visible in the project context.",
+    "de": "Machen Sie Befunde, Verantwortliche und Status im Projektkontext sichtbar.",
+    "nl": "Maak bevindingen, verantwoordelijken en status zichtbaar in de projectcontext."
+  },
+  "2256": {
+    "en": "Make inspection results, evidence, open actions and handover clearer with weld inspection reporting software.",
+    "de": "Machen Sie Prüfergebnisse, Nachweise, offene Maßnahmen und Übergabe mit Software für Schweißnahtprüfberichte übersichtlicher.",
+    "nl": "Maak inspectieresultaten, bewijs, open acties en overdracht overzichtelijker met software voor lasinspectierapportage."
+  },
+  "2257": {
+    "en": "Material traceability in structural steelwork projects.",
+    "de": "Materialrückverfolgbarkeit in Stahlbauprojekten.",
+    "nl": "Materiaaltraceerbaarheid in staalbouwprojecten."
+  },
+  "2258": {
+    "en": "Material traceability in structural steelwork | WeldInspect Pro",
+    "de": "Materialrückverfolgbarkeit im Stahlbau | WeldInspect Pro",
+    "nl": "Materiaaltraceerbaarheid staalbouw | WeldInspect Pro"
+  },
+  "2259": {
+    "en": "With a weld inspection app, the inspector records information where the work takes place. WeldInspect Pro keeps photos, findings, open actions and document context with the correct weld, so QA/QC can later review the same record.",
+    "de": "Mit einer App für Schweißnahtkontrolle erfasst der Prüfer Informationen dort, wo die Arbeiten stattfinden. WeldInspect Pro hält Fotos, Befunde, offene Maßnahmen und Dokumentenkontext bei der richtigen Schweißnaht, damit QA/QC später denselben Datensatz bewerten kann.",
+    "nl": "Met een las controle app legt de inspecteur informatie vast waar het werk plaatsvindt. WeldInspect Pro houdt foto’s, bevindingen, open acties en documentcontext bij de juiste las, zodat QA/QC later vanuit hetzelfde record kan beoordelen."
+  },
+  "2260": {
+    "en": "With a weld inspection app, the inspector records information where the work takes place. WeldInspect Pro keeps photos, findings, open actions and document context with the correct weld, so QA/QC can later review the same record. The software supports retrieval, follow-up and report preparation, while technical and formal decisions remain with authorised people.",
+    "de": "Mit einer App für Schweißnahtkontrolle erfasst der Prüfer Informationen dort, wo die Arbeiten stattfinden. WeldInspect Pro hält Fotos, Befunde, offene Maßnahmen und Dokumentenkontext bei der richtigen Schweißnaht, damit QA/QC später denselben Datensatz bewerten kann. Die Software unterstützt das Auffinden, die Nachverfolgung und die Berichtsvorbereitung; technische und formelle Entscheidungen bleiben bei befugten Personen.",
+    "nl": "Met een las controle app legt de inspecteur informatie vast waar het werk plaatsvindt. WeldInspect Pro houdt foto’s, bevindingen, open acties en documentcontext bij de juiste las, zodat QA/QC later vanuit hetzelfde record kan beoordelen. De software ondersteunt vindbaarheid, opvolging en rapportagevoorbereiding, terwijl technische en formele beslissingen bij bevoegde personen blijven."
+  },
+  "2261": {
+    "en": "Less searching at handover",
+    "de": "Weniger Suchaufwand bei der Übergabe",
+    "nl": "Minder zoekwerk bij overdracht"
+  },
+  "2262": {
+    "en": "Mobile inspection in practice",
+    "de": "Mobile Prüfung in der Praxis",
+    "nl": "Mobiele inspectie in de praktijk"
+  },
+  "2263": {
+    "en": "Not every finding is resolved during the same round. An open action shows what still needs to happen and who is responsible. The status remains part of the project overview until an authorised reviewer closes the item.",
+    "de": "Nicht jeder Befund wird in derselben Runde geklärt. Eine offene Maßnahme zeigt, was noch zu tun ist und wer verantwortlich ist. Der Status bleibt Teil der Projektübersicht, bis eine befugte prüfende Person den Punkt abschließt.",
+    "nl": "Niet iedere bevinding wordt tijdens dezelfde ronde opgelost. Een open actie maakt zichtbaar wat nog moet gebeuren en waar de verantwoordelijkheid ligt. De status blijft onderdeel van het projectoverzicht tot een bevoegde reviewer deze afhandelt."
+  },
+  "2264": {
+    "en": "The answers below cover statuses, evidence and the role of technical file preparation. The checklist supports recording and follow-up. Formal acceptance remains a separate responsibility.",
+    "de": "Die folgenden Antworten behandeln Statusangaben, Nachweise und die Rolle beim Dokumentationsaufbau. Die Checkliste unterstützt Erfassung und Nachverfolgung. Die formelle Annahme bleibt eine gesonderte Verantwortung.",
+    "nl": "Onderstaande antwoorden gaan over statussen, bewijs en de rol in dossieropbouw. De checklist ondersteunt registratie en opvolging. Formele acceptatie blijft een afzonderlijke verantwoordelijkheid."
+  },
+  "2265": {
+    "en": "Support QA/QC, open items, inspections and project documentation in structural steelwork projects with clear status and evidence.",
+    "de": "Unterstützen Sie QA/QC, offene Punkte, Prüfungen und Projektdokumentation in Stahlbauprojekten mit klaren Statusangaben und Nachweisen.",
+    "nl": "Ondersteun QA/QC, open punten, inspecties en projectdocumentatie binnen staalbouwprojecten met duidelijke status en bewijs."
+  },
+  "2266": {
+    "en": "Open actions, missing documents and records under review each require attention. An overview helps QA/QC and project management set priorities. Only authorised people can determine when an item has been substantively resolved.",
+    "de": "Offene Maßnahmen, fehlende Dokumente und Datensätze in Prüfung erfordern jeweils Aufmerksamkeit. Eine Übersicht hilft QA/QC und Projektleitung, Prioritäten zu setzen. Nur befugte Personen können entscheiden, wann ein Punkt fachlich abgeschlossen ist.",
+    "nl": "Open acties, ontbrekende documenten en records in beoordeling verdienen afzonderlijke aandacht. Een overzicht helpt QA/QC en projectleiding om prioriteiten te stellen. Alleen bevoegde personen kunnen bepalen wanneer een punt inhoudelijk is afgehandeld."
+  },
+  "2267": {
+    "en": "Track open items",
+    "de": "Offene Punkte verfolgen",
+    "nl": "Open punten volgen"
+  },
+  "2268": {
+    "en": "Make open items visible before handover",
+    "de": "Offene Punkte vor der Übergabe sichtbar machen",
+    "nl": "Open punten vóór oplevering zichtbaar maken"
+  },
+  "2269": {
+    "en": "Prepare handover",
+    "de": "Übergabe vorbereiten",
+    "nl": "Overdracht voorbereiden"
+  },
+  "2270": {
+    "en": "Paper notes and phone notes require duplicate entry later. Mobile recording captures the factual observation immediately. Further assessment can then be carried out by the authorised role.",
+    "de": "Papiernotizen und Telefonnotizen erfordern später doppelte Eingaben. Eine mobile Erfassung hält die sachliche Beobachtung unmittelbar fest. Anschließend kann die befugte Rolle eine ergänzende Bewertung durchführen.",
+    "nl": "Papieren aantekeningen en telefoonnotities vragen later om dubbele invoer. Een mobiele registratie legt de feitelijke waarneming meteen vast. Aanvullende beoordeling kan daarna door de bevoegde rol plaatsvinden."
+  },
+  "2271": {
+    "en": "Practical evaluation instead of a standalone download",
+    "de": "Praktisch bewerten statt eines einzelnen Downloads",
+    "nl": "Praktisch beoordelen in plaats van een losse download"
+  },
+  "2272": {
+    "en": "Privacy statement for weld inspection, EN 1090 documentation, WPS/WPQ context, material traceability, QA/QC workflows and CE technical file preparation with WeldInspect Pro.",
+    "de": "Datenschutzerklärung für Schweißnahtprüfung, EN-1090-Dokumentation, WPS/WPQ-Kontext, Materialrückverfolgbarkeit, QA/QC-Arbeitsabläufe und den Aufbau der CE-Dokumentation mit WeldInspect Pro.",
+    "nl": "Privacyverklaring voor lasinspectie, EN 1090 documentatie, WPS/WPQ context, materiaaltraceerbaarheid, QA/QC werkprocessen en CE-dossieropbouw met WeldInspect Pro."
+  },
+  "2273": {
+    "en": "Privacy statement | WeldInspect Pro",
+    "de": "Datenschutzerklärung | WeldInspect Pro",
+    "nl": "Privacyverklaring | WeldInspect Pro"
+  },
+  "2274": {
+    "en": "Structure projects and documents",
+    "de": "Projekte und Dokumente strukturieren",
+    "nl": "Projecten en documenten structureren"
+  },
+  "2275": {
+    "en": "Connect projects, welds, inspections and documents",
+    "de": "Projekte, Schweißnähte, Prüfungen und Dokumente verbinden",
+    "nl": "Projecten, lassen, inspecties en documenten verbinden"
+  },
+  "2276": {
+    "en": "Project scope gives meaning to weld records and inspection reports. Documents and photos remain useful because their relationship to execution is visible. This reduces manual searching during review.",
+    "de": "Der Projektumfang gibt Schweißnahtdatensätzen und Prüfberichten ihren Zusammenhang. Dokumente und Fotos bleiben nutzbar, weil ihr Bezug zur Ausführung sichtbar ist. Das verringert manuelle Sucharbeit bei der Prüfung.",
+    "nl": "Projectscope geeft betekenis aan lasrecords en inspectieverslagen. Documenten en foto’s blijven bruikbaar doordat hun relatie met uitvoering zichtbaar is. Dat vermindert handmatig zoekwerk tijdens review."
+  },
+  "2277": {
+    "en": "QA/QC teams see evidence, documents and inspection status together.",
+    "de": "QA/QC-Teams sehen Nachweise, Dokumente und Prüfstatus zusammen.",
+    "nl": "QA/QC-teams zien bewijs, documenten en inspectiestatus bij elkaar."
+  },
+  "2278": {
+    "en": "Relevant further information and next step.",
+    "de": "Relevante weiterführende Informationen und nächster Schritt.",
+    "nl": "Relevante verdieping en vervolgstap."
+  },
+  "2279": {
+    "en": "Review by QA/QC and the welding coordinator",
+    "de": "Prüfung durch QA/QC und die Schweißaufsichtsperson",
+    "nl": "Review door QA/QC en lascoördinator"
+  },
+  "2280": {
+    "en": "Make review less stressful",
+    "de": "Prüfung mit weniger Zeitdruck",
+    "nl": "Review rustiger maken"
+  },
+  "2281": {
+    "en": "The welding coordinator's role",
+    "de": "Rolle der Schweißaufsichtsperson",
+    "nl": "Rol van lascoördinator"
+  },
+  "2282": {
+    "en": "Status: accepted, rejected, not applicable and open action",
+    "de": "Status: angenommen, abgelehnt, nicht zutreffend und offene Maßnahme",
+    "nl": "Status: akkoord, afkeur, n.v.t. en open actie"
+  },
+  "2283": {
+    "en": "From document library to execution",
+    "de": "Von der Dokumentenbibliothek zur Ausführung",
+    "nl": "Van documentbibliotheek naar uitvoering"
+  },
+  "2284": {
+    "en": "From recording to review and handover",
+    "de": "Von der Erfassung zur Prüfung und Übergabe",
+    "nl": "Van registratie naar beoordeling en overdracht"
+  },
+  "2285": {
+    "en": "The difference from Excel, separate photos and email",
+    "de": "Der Unterschied zu Excel, einzelnen Fotos und E-Mails",
+    "nl": "Verschil met Excel, losse foto’s en e-mail"
+  },
+  "2286": {
+    "en": "WPS/WPQR in a project context",
+    "de": "WPS/WPQR im Projektkontext",
+    "nl": "WPS/WPQR in projectcontext"
+  },
+  "2287": {
+    "en": "WPS/WPQR terminology and working methods differ between organisations. The answers below focus on linking documents and responsibility. Official documents and authorised assessment remain authoritative.",
+    "de": "WPS/WPQR-Begriffe und Arbeitsweisen unterscheiden sich zwischen Unternehmen. Die folgenden Antworten konzentrieren sich auf Dokumentenverknüpfung und Verantwortung. Offizielle Dokumente und die Bewertung durch befugte Personen bleiben maßgeblich.",
+    "nl": "WPS/WPQR-termen en werkwijzen verschillen tussen organisaties. Onderstaande antwoorden richten zich op documentkoppeling en verantwoordelijkheid. Officiële documenten en bevoegde beoordeling blijven leidend."
+  },
+  "2288": {
+    "en": "Observations are clearest when the weld and surrounding work are still available. The inspector can add status, notes and evidence directly to the project record. This creates a more traceable timeline for assessment.",
+    "de": "Beobachtungen sind am klarsten, solange die Schweißnaht und die umgebenden Arbeiten noch verfügbar sind. Der Prüfer kann Status, Notizen und Nachweise direkt im Projektdatensatz erfassen. Dadurch entsteht eine besser nachvollziehbare zeitliche Abfolge für die Bewertung.",
+    "nl": "Waarnemingen zijn het duidelijkst wanneer de las en omliggende uitvoering nog beschikbaar zijn. De inspecteur kan status, notities en bewijs direct in het projectrecord opnemen. Daarmee ontstaat een beter navolgbare tijdlijn voor beoordeling."
+  },
+  "2289": {
+    "en": "Does the weld inspection app work on a phone?",
+    "de": "Funktioniert die App für Schweißnahtkontrolle auf einem Smartphone?",
+    "nl": "Werkt de las controle app op een telefoon?"
+  },
+  "399": {
+    "en": "Acceptable Use Policy | WeldInspect Pro",
+    "de": "Richtlinie zur zulässigen Nutzung | WeldInspect Pro",
+    "nl": "Beleid voor aanvaardbaar gebruik | WeldInspect Pro"
+  },
+  "411": {
+    "en": "Billing & Refund Policy | WeldInspect Pro",
+    "de": "Abrechnungs- und Erstattungsrichtlinie | WeldInspect Pro",
+    "nl": "Facturerings- en restitutiebeleid | WeldInspect Pro"
+  },
+  "492": {
+    "en": "Company information status and contact details for WeldInspect Pro.",
+    "de": "Status der Unternehmensinformationen und Kontaktdaten von WeldInspect Pro.",
+    "nl": "Status van bedrijfsinformatie en contactgegevens voor WeldInspect Pro."
+  },
+  "493": {
+    "en": "Company information | WeldInspect Pro",
+    "de": "Unternehmensinformationen | WeldInspect Pro",
+    "nl": "Bedrijfsinformatie | WeldInspect Pro"
+  },
+  "546": {
+    "en": "Data processing information | WeldInspect Pro",
+    "de": "Informationen zur Datenverarbeitung | WeldInspect Pro",
+    "nl": "Informatie over gegevensverwerking | WeldInspect Pro"
+  },
+  "977": {
+    "en": "Privacy information status and contact details for WeldInspect Pro.",
+    "de": "Status der Datenschutzinformationen und Kontaktdaten von WeldInspect Pro.",
+    "nl": "Status van privacyinformatie en contactgegevens voor WeldInspect Pro."
+  },
+  "978": {
+    "en": "Privacy information | WeldInspect Pro",
+    "de": "Datenschutzinformationen | WeldInspect Pro",
+    "nl": "Privacyinformatie | WeldInspect Pro"
+  },
+  "1014": {
+    "en": "Publication status of WeldInspect Pro data processing information and contact details.",
+    "de": "Veröffentlichungsstatus der Informationen zur Datenverarbeitung von WeldInspect Pro und Kontaktdaten.",
+    "nl": "Publicatiestatus van WeldInspect Pro-informatie over gegevensverwerking en contactgegevens."
+  },
+  "1015": {
+    "en": "Publication status of WeldInspect Pro terms and contact details for questions.",
+    "de": "Veröffentlichungsstatus der Bedingungen von WeldInspect Pro und Kontaktdaten für Fragen.",
+    "nl": "Publicatiestatus van de voorwaarden van WeldInspect Pro en contactgegevens voor vragen."
+  },
+  "1124": {
+    "en": "Service Availability & Inspection Disclaimer | WeldInspect Pro",
+    "de": "Dienstverfügbarkeit und Hinweise zur Prüfung | WeldInspect Pro",
+    "nl": "Dienstbeschikbaarheid en inspectiedisclaimer | WeldInspect Pro"
+  },
+  "1176": {
+    "en": "Terms | WeldInspect Pro",
+    "de": "Bedingungen | WeldInspect Pro",
+    "nl": "Voorwaarden | WeldInspect Pro"
+  },
+  "1341": {
+    "en": "WeldInspect Pro Acceptable Use Policy for lawful, secure and responsible use of the welding compliance platform.",
+    "de": "Richtlinie zur zulässigen Nutzung von WeldInspect Pro für die rechtmäßige, sichere und verantwortungsvolle Nutzung der Plattform für schweißtechnische Konformitätsabläufe.",
+    "nl": "Beleid voor aanvaardbaar gebruik van WeldInspect Pro voor rechtmatig, veilig en verantwoord gebruik van het platform voor lasconformiteitswerkprocessen."
+  },
+  "1342": {
+    "en": "WeldInspect Pro Billing and Refund Policy covering trials, subscriptions, invoices, Mollie payments, renewal, cancellation and refunds.",
+    "de": "Abrechnungs- und Erstattungsrichtlinie von WeldInspect Pro zu Testphasen, Abonnements, Rechnungen, Mollie-Zahlungen, Verlängerung, Kündigung und Erstattungen.",
+    "nl": "Facturerings- en restitutiebeleid van WeldInspect Pro voor proefperiodes, abonnementen, facturen, Mollie-betalingen, verlenging, opzegging en terugbetalingen."
+  },
+  "1374": {
+    "en": "WeldInspect Pro service availability terms and inspection, standards, CE dossier and report disclaimers.",
+    "de": "Bedingungen zur Dienstverfügbarkeit von WeldInspect Pro und Hinweise zu Prüfungen, Normen, CE-Dokumentation und Berichten.",
+    "nl": "Voorwaarden voor dienstbeschikbaarheid van WeldInspect Pro en disclaimers over inspectie, normen, CE-dossiers en rapporten."
+  },
+  "2290": {
+    "en": "EN 1090-1",
+    "nl": "EN 1090-1",
+    "de": "EN 1090-1"
+  },
+  "2291": {
+    "en": "EN 1090-2",
+    "nl": "EN 1090-2",
+    "de": "EN 1090-2"
+  },
+  "2292": {
+    "en": "EN 1090-3",
+    "nl": "EN 1090-3",
+    "de": "EN 1090-3"
+  },
+  "2293": {
+    "en": "ISO 14731",
+    "nl": "ISO 14731",
+    "de": "ISO 14731"
+  },
+  "2294": {
+    "en": "ISO 15614-1",
+    "nl": "ISO 15614-1",
+    "de": "ISO 15614-1"
+  },
+  "2295": {
+    "en": "ISO 17635",
+    "nl": "ISO 17635",
+    "de": "ISO 17635"
+  },
+  "2296": {
+    "en": "ISO 17637",
+    "nl": "ISO 17637",
+    "de": "ISO 17637"
+  },
+  "2297": {
+    "en": "ISO 3834-2",
+    "nl": "ISO 3834-2",
+    "de": "ISO 3834-2"
+  },
+  "2298": {
+    "en": "ISO 3834-3",
+    "nl": "ISO 3834-3",
+    "de": "ISO 3834-3"
+  },
+  "2299": {
+    "en": "ISO 3834-4",
+    "nl": "ISO 3834-4",
+    "de": "ISO 3834-4"
+  },
+  "2300": {
+    "en": "ISO 9712",
+    "nl": "ISO 9712",
+    "de": "ISO 9712"
+  },
+  "2301": {
+    "en": "Start with a representative project and determine which information needs to remain connected from preparation to handover. Assign ownership of the weld register, inspection records, evidence and report checks. This prevents documentation from becoming a separate final task and helps the team see missing information earlier.",
+    "de": "Beginnen Sie mit einem repräsentativen Projekt und legen Sie fest, welche Informationen von der Vorbereitung bis zur Übergabe miteinander verbunden bleiben müssen. Weisen Sie die Verantwortung für Schweißnahtregister, Prüfdatensätze, Nachweise und Berichtskontrolle zu. So wird die Dokumentation nicht zu einer separaten Abschlussaufgabe und das Team erkennt früher, welche Informationen noch fehlen.",
+    "nl": "Begin met een representatief project en bepaal welke gegevens vanaf voorbereiding tot oplevering met elkaar verbonden moeten blijven. Wijs eigenaarschap toe voor het lasregister, inspectierecords, bewijsstukken en rapportcontrole. Zo wordt documentatie geen losse eindactiviteit en ziet het team eerder welke informatie nog ontbreekt."
+  },
+  "2302": {
+    "en": "See how the workflow fits your projects",
+    "de": "Sehen Sie, wie der Arbeitsablauf zu Ihren Projekten passt",
+    "nl": "Bekijk hoe de werkstroom bij uw projecten past"
+  },
+  "2303": {
+    "en": "Assess not only how quickly a record can be entered, but also how easily a colleague can understand its context later. Check that photos, documents, open actions and responsibilities remain clearly associated with the correct weld. Include inspection, QA/QC, welding coordination and documentation in the evaluation so that the entire handover chain is considered.",
+    "de": "Bewerten Sie nicht nur, wie schnell ein Datensatz eingegeben werden kann, sondern auch, wie leicht ein Kollege seinen Zusammenhang später versteht. Prüfen Sie, ob Fotos, Dokumente, offene Maßnahmen und Verantwortlichkeiten bei der richtigen Schweißnaht erkennbar bleiben. Beziehen Sie Prüfung, QA/QC, Schweißaufsicht und Dokumentation in die Bewertung ein, damit die gesamte Übergabekette betrachtet wird.",
+    "nl": "Beoordeel niet alleen hoe snel een record kan worden ingevoerd, maar ook hoe gemakkelijk een collega de context later kan begrijpen. Controleer of foto’s, documenten, open acties en verantwoordelijkheden herkenbaar blijven bij de juiste las. Betrek inspectie, QA/QC, lascoördinatie en documentatie bij de evaluatie zodat de hele overdrachtsketen wordt bekeken."
+  },
+  "2304": {
+    "en": "The checklist as part of technical file preparation",
+    "de": "Die Checkliste als Teil des Dokumentationsaufbaus",
+    "nl": "Checklist als onderdeel van dossieropbouw"
+  },
+  "2305": {
+    "en": "Checkpoints with evidence and follow-up",
+    "de": "Prüfpunkte mit Nachweisen und Nachverfolgung",
+    "nl": "Controlepunten met bewijs en opvolging"
+  },
+  "2306": {
+    "en": "The checklist is one source within a broader collection of project documentation. Inspection reports, WPS/WPQR, material evidence and reporting each have their own role. A connected structure makes their relationships visible.",
+    "de": "Die Checkliste ist eine Quelle innerhalb einer umfassenderen Projektdokumentation. Prüfberichte, WPS/WPQR, Materialnachweise und Berichterstellung haben jeweils eine eigene Rolle. Eine verknüpfte Struktur macht ihre Zusammenhänge sichtbar.",
+    "nl": "De checklist is één bron binnen een bredere verzameling projectdocumentatie. Inspectieverslagen, WPS/WPQR, materiaalbewijs en rapportage hebben hun eigen rol. Een gekoppelde structuur maakt de onderlinge samenhang zichtbaar."
+  },
+  "2307": {
+    "en": "The welding coordinator supervises technical welding activities within the assigned area of responsibility. Software supports overview and collaboration but does not take over that role. QA/QC can assess document status and inspection context from the same records.",
+    "de": "Die Schweißaufsichtsperson überwacht technische Schweißarbeiten innerhalb des zugewiesenen Verantwortungsbereichs. Software unterstützt Übersicht und Zusammenarbeit, übernimmt diese Rolle jedoch nicht. QA/QC kann Dokumentstatus und Prüfungskontext anhand derselben Datensätze bewerten.",
+    "nl": "De lascoördinator houdt toezicht op technische lasactiviteiten binnen de toegewezen verantwoordelijkheid. Software ondersteunt overzicht en samenwerking maar neemt die rol niet over. QA/QC kan vanuit dezelfde records documentstatus en inspectiecontext beoordelen."
+  },
+  "2308": {
+    "en": "Excel can maintain a list, but relationships with photos, revisions and comments quickly become fragile. Email makes follow-up dependent on individual inboxes. A connected platform keeps the context available to the entire authorised team.",
+    "de": "Excel kann eine Liste führen, doch Verbindungen zu Fotos, Revisionen und Anmerkungen werden schnell fehleranfällig. E-Mail macht die Nachverfolgung von einzelnen Postfächern abhängig. Eine verknüpfte Plattform hält den Kontext für das gesamte befugte Team verfügbar.",
+    "nl": "Excel kan een lijst bijhouden, maar relaties met foto’s, revisies en opmerkingen worden snel kwetsbaar. E-mail maakt opvolging afhankelijk van individuele inboxen. Een verbonden platform houdt de context beschikbaar voor het hele bevoegde team."
+  },
+  "2309": {
+    "en": "Link photos and documents to the correct weld",
+    "de": "Fotos und Dokumente mit der richtigen Schweißnaht verknüpfen",
+    "nl": "Foto’s en documenten koppelen aan de juiste las"
+  },
+  "2310": {
+    "en": "Separate photo folders rarely explain the location, time and reason sufficiently. A linked photo remains part of the inspection report. Supporting documents can also be retrieved from the same context.",
+    "de": "Separate Fotoordner erläutern Ort, Zeitpunkt und Anlass selten ausreichend. Ein verknüpftes Foto bleibt Bestandteil des Prüfberichts. Auch ergänzende Dokumente lassen sich aus demselben Zusammenhang wiederfinden.",
+    "nl": "Losse fotomappen geven zelden voldoende uitleg over locatie, moment en reden. Een gekoppelde foto blijft onderdeel van het inspectieverslag. Ook aanvullende documenten kunnen vanuit dezelfde context worden teruggevonden."
+  },
+  "2311": {
+    "en": "Open actions and reporting items become visible earlier for review.",
+    "de": "Offene Maßnahmen und Berichtspunkte werden früher für die Prüfung sichtbar.",
+    "nl": "Open acties en rapportagepunten zijn eerder zichtbaar voor review."
+  },
+  "2312": {
+    "en": "Schedule a short documentation check at logical project milestones: after project setup, before inspections start, after significant findings and before handover. Ask the same questions each time. Are identifiers consistent? Are responsibilities clear? Is evidence linked to the correct record? Are open actions visible to their owner? This regular rhythm reduces reliance on memory and gives the project team, QA/QC and documentation team a shared view of progress.",
+    "de": "Planen Sie eine kurze Dokumentationskontrolle an sinnvollen Projektzeitpunkten: nach der Projekteinrichtung, vor Beginn der Prüfungen, nach wichtigen Befunden und vor der Übergabe. Stellen Sie jedes Mal dieselben Fragen. Sind Kennzeichnungen einheitlich? Sind Verantwortlichkeiten klar? Sind Nachweise dem richtigen Datensatz zugeordnet? Sind offene Maßnahmen für die Verantwortlichen sichtbar? Dieser feste Rhythmus verringert die Abhängigkeit vom Gedächtnis und gibt Projektteam, QA/QC und Dokumentation ein gemeinsames Bild des Fortschritts.",
+    "nl": "Plan een korte documentatiecontrole op logische projectmomenten: na projectinrichting, voor de start van inspecties, na belangrijke bevindingen en voor overdracht. Stel telkens dezelfde vragen. Zijn identificaties consequent? Zijn verantwoordelijkheden duidelijk? Is bewijs aan het juiste record gekoppeld? Zijn open acties zichtbaar voor de eigenaar? Dit vaste ritme vermindert afhankelijkheid van geheugen en geeft projectteam, QA/QC en documentatie een gedeeld beeld van de voortgang."
+  },
+  "2313": {
+    "en": "Manage structural steelwork project documentation | WeldInspect Pro",
+    "de": "Projektdokumentation im Stahlbau verwalten | WeldInspect Pro",
+    "nl": "Projectdocumentatie staalbouw beheren | WeldInspect Pro"
+  },
+  "2314": {
+    "en": "Connect project documentation",
+    "de": "Projektdokumentation verbinden",
+    "nl": "Projectdocumentatie verbinden"
+  },
+  "2315": {
+    "en": "Keep structural steelwork project documentation organised.",
+    "de": "Projektdokumentation im Stahlbau übersichtlich verwalten.",
+    "nl": "Projectdocumentatie voor staalbouw overzichtelijk beheren."
+  },
+  "2316": {
+    "en": "QA/QC assesses not only quantities but also missing evidence, open actions and records requiring further review. The welding coordinator retains visibility of procedure and execution context. Acceptance remains a deliberate action by authorised people.",
+    "de": "QA/QC bewertet nicht nur Mengen, sondern auch fehlende Nachweise, offene Maßnahmen und Datensätze mit weiterem Prüfbedarf. Die Schweißaufsichtsperson behält den Überblick über Verfahrens- und Ausführungskontext. Die Annahme bleibt eine bewusste Handlung befugter Personen.",
+    "nl": "QA/QC beoordeelt niet alleen aantallen, maar ook ontbrekend bewijs, open acties en records die nadere beoordeling vragen. De lascoördinator behoudt zicht op procedure- en uitvoeringscontext. Acceptatie blijft een bewuste handeling van bevoegde personen."
+  },
+  "2317": {
+    "en": "Reporting during execution",
+    "de": "Berichterstellung während der Ausführung",
+    "nl": "Rapportage tijdens uitvoering"
+  },
+  "2318": {
+    "en": "Reporting during execution | WeldInspect Pro",
+    "de": "Berichterstellung während der Ausführung | WeldInspect Pro",
+    "nl": "Rapportage tijdens uitvoering | WeldInspect Pro"
+  },
+  "2319": {
+    "en": "Start a trial",
+    "de": "Testphase starten",
+    "nl": "Start proefperiode"
+  },
+  "2320": {
+    "en": "Careful claims about standards",
+    "de": "Sorgfältige Aussagen zu Normen",
+    "nl": "Veilige normclaim"
+  },
+  "2321": {
+    "en": "WeldInspect Pro supports workflows and documentation around relevant standards. Official standard texts, certification, assessment by authorised people and formal conformity decisions remain authoritative. The software does not guarantee CE approval.",
+    "de": "WeldInspect Pro unterstützt Arbeitsabläufe und Dokumentation zu relevanten Normen. Offizielle Normtexte, Zertifizierung, Bewertung durch befugte Personen und formelle Konformitätsentscheidungen bleiben maßgeblich. Die Software garantiert keine CE-Zulassung.",
+    "nl": "WeldInspect Pro ondersteunt werkprocessen en documentatie rondom relevante normen. Officiële normteksten, certificering, beoordeling door bevoegde personen en formele conformiteitsbesluiten blijven leidend. De software garandeert geen CE-goedkeuring."
+  },
+  "2322": {
+    "en": "The inspector starts from the project and selects the relevant weld. Each record therefore immediately has an identifiable context. The interface remains usable on common mobile screens without horizontal scrolling.",
+    "de": "Der Prüfer beginnt im Projekt und wählt die relevante Schweißnaht aus. Dadurch erhält jeder Eintrag sofort einen eindeutigen Zusammenhang. Die Bedienung bleibt auf üblichen mobilen Bildschirmen ohne horizontales Scrollen nutzbar.",
+    "nl": "De inspecteur start vanuit het project en selecteert de relevante las. Daardoor krijgt elke registratie direct een herkenbare context. De bediening blijft bruikbaar op gangbare mobiele schermen zonder horizontaal te schuiven."
+  },
+  "2323": {
+    "en": "The practical value emerges when the shop floor and office use the same current project data. Inspectors, QA/QC and welding coordinators do not have to reconstruct information from folders and messages, while each role retains its own technical responsibility.",
+    "de": "Der praktische Nutzen entsteht, wenn Werkstatt und Büro dieselben aktuellen Projektdaten nutzen. Prüfer, QA/QC und Schweißaufsicht müssen Informationen dann nicht erneut aus Ordnern und Nachrichten zusammenstellen, während jede Rolle ihre eigene fachliche Verantwortung behält.",
+    "nl": "De praktische waarde ontstaat wanneer werkvloer en kantoor dezelfde actuele projectgegevens gebruiken. Inspecteur, QA/QC en lascoördinator hoeven informatie dan niet opnieuw samen te stellen uit mappen en berichten, terwijl iedere rol wel de eigen inhoudelijke verantwoordelijkheid behoudt."
+  },
+  "2324": {
+    "en": "The project structure supports collaboration without blurring responsibilities. Users see the same facts and relationships, while technical acceptance, document release and formal decisions remain explicitly with the designated people and organisations.",
+    "de": "Die Projektstruktur unterstützt die Zusammenarbeit, ohne Verantwortlichkeiten zu verwischen. Nutzer sehen dieselben Fakten und Zusammenhänge; technische Annahme, Dokumentenfreigabe und formelle Entscheidungen bleiben ausdrücklich bei den dafür bestimmten Personen und Organisationen.",
+    "nl": "De projectstructuur ondersteunt samenwerking zonder verantwoordelijkheden te vervagen. Gebruikers zien dezelfde feiten en relaties, maar technische acceptatie, documentvrijgave en formele besluiten blijven expliciet bij de daarvoor aangewezen personen en organisaties."
+  },
+  "2325": {
+    "en": "This approach makes the differences between available, reviewed and completed more visible. That matters for a realistic project overview: a file being present does not automatically make it technically suitable, and a completed record has not automatically been formally accepted.",
+    "de": "Dieser Ansatz macht die Unterschiede zwischen verfügbar, geprüft und abgeschlossen deutlicher. Das ist für einen realistischen Projektüberblick wichtig: Eine vorhandene Datei ist nicht automatisch fachlich geeignet und ein ausgefüllter Datensatz nicht automatisch formell angenommen.",
+    "nl": "Deze aanpak maakt verschillen tussen beschikbaar, beoordeeld en afgerond beter zichtbaar. Dat is belangrijk voor een realistisch projectoverzicht: een aanwezig bestand is niet automatisch inhoudelijk geschikt en een ingevuld record is niet automatisch formeel geaccepteerd."
+  },
+  "2326": {
+    "en": "This page connects to weld inspection software, EN 1090 software and CE technical file software so visitors can navigate naturally through the knowledge structure.",
+    "de": "Diese Seite knüpft an Software für Schweißnahtprüfung, EN 1090 und CE-Dokumentation an, damit Besucher die Wissensstruktur nachvollziehbar durchlaufen können.",
+    "nl": "Deze pagina sluit aan op lasinspectie software, EN 1090 software en CE-dossier software zodat bezoekers natuurlijk door de kennisstructuur kunnen navigeren."
+  },
+  "2327": {
+    "en": "A demo is useful when photos are currently collected through personal phones, chat or shared folders. Teams with duplicate data entry between the shop floor and office can also compare the process. The demo focuses on roles, devices and existing procedures.",
+    "de": "Eine Demo ist sinnvoll, wenn Fotos derzeit über private Telefone, Chats oder gemeinsame Ordner gesammelt werden. Auch Teams mit doppelter Dateneingabe zwischen Werkstatt und Büro können den Prozess vergleichen. Im Mittelpunkt der Demo stehen Rollen, Geräte und bestehende Verfahren.",
+    "nl": "Een demo is zinvol wanneer foto’s nu via privételefoons, chat of gedeelde mappen worden verzameld. Ook teams met dubbele invoer tussen werkvloer en kantoor kunnen het proces vergelijken. Tijdens de demo staan rollen, apparaten en bestaande procedures centraal."
+  },
+  "2328": {
+    "en": "Use the final check to confirm that the reports are understandable without reconstructing conversations from email or separate folders. Record every remaining gap as an action with an owner, context and status. This makes handover more concrete, while formal technical decisions remain with authorised people.",
+    "de": "Bestätigen Sie bei der letzten Kontrolle, dass die Berichte verständlich sind, ohne Gespräche aus E-Mails oder separaten Ordnern rekonstruieren zu müssen. Erfassen Sie jede verbleibende Lücke als Maßnahme mit Verantwortlichem, Kontext und Status. So wird die Übergabe konkreter, während formelle technische Entscheidungen bei befugten Personen bleiben.",
+    "nl": "Gebruik de laatste controle om te bevestigen dat rapportage begrijpelijk is zonder gesprekken uit e-mail of losse mappen te reconstrueren. Leg ieder resterend gat vast als een actie met eigenaar, context en status. Zo wordt de overdracht concreter, terwijl formele technische besluiten bij de bevoegde personen blijven."
+  },
+  "2329": {
+    "en": "Use a consistent structure for weld numbers, locations, procedure references, inspection status and open items. Link photos and documents to the record they support, with sufficient context for a colleague reviewing the work later. A clear status distinguishes between prepared, inspected, under review and ready for handover.",
+    "de": "Verwenden Sie eine feste Struktur für Schweißnahtnummern, Orte, Verfahrensverweise, Prüfstatus und offene Punkte. Verknüpfen Sie Fotos und Dokumente mit dem Datensatz, den sie unterstützen, und mit genügend Kontext für einen Kollegen, der die Arbeit später prüft. Ein klarer Status unterscheidet zwischen vorbereitet, geprüft, in Bewertung und bereit zur Übergabe.",
+    "nl": "Gebruik een vaste structuur voor lasnummers, locaties, procedureverwijzingen, inspectiestatus en open punten. Koppel foto’s en documenten aan het record dat zij ondersteunen, met voldoende context voor een collega die het werk later beoordeelt. Een duidelijke status maakt onderscheid tussen voorbereid, geïnspecteerd, in beoordeling en gereed voor overdracht."
+  },
+  "2330": {
+    "en": "Use consistent weld numbers in drawings, inspections and evidence.",
+    "de": "Verwenden Sie einheitliche Schweißnahtnummern in Zeichnungen, Prüfungen und Nachweisen.",
+    "nl": "Gebruik vaste lasnummers in tekeningen, inspecties en bewijs."
+  },
+  "2331": {
+    "en": "Make qualification context accessible without replacing formal assessment.",
+    "de": "Machen Sie Qualifikationsinformationen auffindbar, ohne die formelle Bewertung zu ersetzen.",
+    "nl": "Maak kwalificatiecontext vindbaar zonder formele beoordeling te vervangen."
+  },
+  "2332": {
+    "en": "Material evidence becomes part of the wider handover.",
+    "de": "Materialnachweise werden Teil der umfassenden Übergabe.",
+    "nl": "Materiaalbewijs wordt onderdeel van de bredere overdracht."
+  },
+  "2333": {
+    "en": "No. The app records status and evidence; an authorised person makes the technical decision.",
+    "de": "Nein. Die App erfasst Status und Nachweise; eine befugte Person trifft die fachliche Entscheidung.",
+    "nl": "Nee. De app registreert status en bewijs; een bevoegde persoon neemt de inhoudelijke beslissing."
+  },
+  "2334": {
+    "en": "Structural steelwork companies, QA/QC and documentation teams work from the same context.",
+    "de": "Stahlbauunternehmen, QA/QC und Dokumentationsteams arbeiten im selben Zusammenhang.",
+    "nl": "Staalbouwers, QA/QC en documentatieteams werken vanuit dezelfde context."
+  },
+  "2335": {
+    "en": "Many questions concern devices, photo linking and handling actions. The answers describe how the process works in practice. Technical acceptance remains with authorised people.",
+    "de": "Viele Fragen betreffen Geräte, die Verknüpfung von Fotos und die Bearbeitung von Maßnahmen. Die Antworten beschreiben die praktische Funktionsweise. Die technische Annahme bleibt bei befugten Personen.",
+    "nl": "Veel vragen gaan over apparaten, fotokoppeling en de afhandeling van acties. De antwoorden beschrijven de praktische werking. Technische acceptatie blijft bij bevoegde personen."
+  },
+  "2336": {
+    "en": "Which documents commonly feature in weld inspection, evidence and handover.",
+    "de": "Welche Dokumente häufig bei Schweißnahtprüfung, Nachweisen und Übergabe vorkommen.",
+    "nl": "Welke documenten vaak rond lasinspectie, bewijs en overdracht terugkomen."
+  },
+  "2337": {
+    "en": "View the platform",
+    "de": "Plattform ansehen",
+    "nl": "Bekijk platform"
+  },
+  "2338": {
+    "en": "Collecting documents only at handover creates time pressure and uncertainty. Recording information during fabrication and inspection makes gaps visible earlier. The team can follow up missing information before handover begins.",
+    "de": "Dokumente erst bei der Übergabe zu sammeln, führt zu Zeitdruck und Unklarheiten. Wenn Informationen während der Fertigung und Prüfung erfasst werden, werden Lücken früher sichtbar. Das Team kann fehlende Informationen nachverfolgen, bevor die Übergabe beginnt.",
+    "nl": "Documenten pas bij oplevering verzamelen zorgt voor tijdsdruk en onduidelijkheid. Door tijdens fabricage en inspectie te registreren, worden hiaten eerder zichtbaar. Het team kan ontbrekende informatie opvolgen voordat de overdracht begint."
+  },
+  "2339": {
+    "en": "Link to the weld register",
+    "de": "Verknüpfung mit dem Schweißnahtregister",
+    "nl": "Koppeling met lasregister"
+  },
+  "2340": {
+    "en": "Weld inspection app for shop floor inspections | WeldInspect Pro",
+    "de": "App für Schweißnahtkontrolle in der Werkstatt | WeldInspect Pro",
+    "nl": "Las controle app voor inspecties op de werkvloer | WeldInspect Pro"
+  },
+  "2341": {
+    "en": "Weld inspection software should help inspectors record information correctly at the source and help QA/QC assess the same context. WeldInspect Pro connects welds, inspection reports, photos, findings and open actions without taking over the role of authorised people.",
+    "de": "Software für Schweißnahtprüfung soll Prüfern helfen, Informationen direkt korrekt zu erfassen, und QA/QC ermöglichen, denselben Zusammenhang zu bewerten. WeldInspect Pro verbindet Schweißnähte, Prüfberichte, Fotos, Befunde und offene Maßnahmen, ohne die Rolle befugter Personen zu übernehmen.",
+    "nl": "Lasinspectie software moet de inspecteur helpen om informatie direct goed vast te leggen en QA/QC helpen om dezelfde context te beoordelen. WeldInspect Pro verbindt lassen, inspectieverslagen, foto’s, bevindingen en open acties zonder de rol van bevoegde personen over te nemen."
+  },
+  "2342": {
+    "en": "Weld inspection software should help inspectors record information correctly at the source and help QA/QC assess the same context. WeldInspect Pro connects welds, inspection reports, photos, findings and open actions without taking over the role of authorised people. The software supports retrieval, follow-up and report preparation, while technical and formal decisions remain with authorised people.",
+    "de": "Software für Schweißnahtprüfung soll Prüfern helfen, Informationen direkt korrekt zu erfassen, und QA/QC ermöglichen, denselben Zusammenhang zu bewerten. WeldInspect Pro verbindet Schweißnähte, Prüfberichte, Fotos, Befunde und offene Maßnahmen, ohne die Rolle befugter Personen zu übernehmen. Die Software unterstützt das Auffinden, die Nachverfolgung und die Berichtsvorbereitung; technische und formelle Entscheidungen bleiben bei befugten Personen.",
+    "nl": "Lasinspectie software moet de inspecteur helpen om informatie direct goed vast te leggen en QA/QC helpen om dezelfde context te beoordelen. WeldInspect Pro verbindt lassen, inspectieverslagen, foto’s, bevindingen en open acties zonder de rol van bevoegde personen over te nemen. De software ondersteunt vindbaarheid, opvolging en rapportagevoorbereiding, terwijl technische en formele beslissingen bij bevoegde personen blijven."
+  },
+  "2343": {
+    "en": "Weld inspection software for structural steelwork and QA/QC | WeldInspect Pro",
+    "de": "Software für Schweißnahtprüfung im Stahlbau und QA/QC | WeldInspect Pro",
+    "nl": "Lasinspectie software voor staalbouw en QA/QC | WeldInspect Pro"
+  },
+  "2344": {
+    "en": "Weld inspection reporting software | WeldInspect Pro",
+    "de": "Software für Schweißnahtprüfberichte | WeldInspect Pro",
+    "nl": "Lasinspectierapportage software | WeldInspect Pro"
+  },
+  "2345": {
+    "en": "Weld inspection reporting software.",
+    "de": "Software für Schweißnahtprüfberichte.",
+    "nl": "Lasinspectierapportage software."
+  },
+  "2346": {
+    "en": "The difference between WPS and WPQ",
+    "de": "Der Unterschied zwischen WPS und WPQ",
+    "nl": "Verschil tussen WPS en WPQ"
+  },
+  "2347": {
+    "en": "The difference between WPS and WPQ | WeldInspect Pro",
+    "de": "Der Unterschied zwischen WPS und WPQ | WeldInspect Pro",
+    "nl": "Verschil tussen WPS en WPQ | WeldInspect Pro"
+  },
+  "2348": {
+    "en": "Link WPS/WPQ documentation | WeldInspect Pro",
+    "de": "WPS/WPQ-Dokumentation verknüpfen | WeldInspect Pro",
+    "nl": "WPS/WPQ-documentatie koppelen | WeldInspect Pro"
+  },
+  "2349": {
+    "en": "Clearly link WPS/WPQ documentation.",
+    "de": "WPS/WPQ-Dokumentation übersichtlich verknüpfen.",
+    "nl": "WPS/WPQ-documentatie overzichtelijk koppelen."
+  },
+  "2350": {
+    "en": "WPS/WPQR software is especially valuable when procedure and qualification documents remain visible alongside the projects and welds they relate to. WeldInspect Pro supports these connections for welding coordination, QA/QC and documentation.",
+    "de": "WPS/WPQR-Software ist besonders wertvoll, wenn Verfahrens- und Qualifikationsdokumente bei den Projekten und Schweißnähten sichtbar bleiben, auf die sie sich beziehen. WeldInspect Pro unterstützt diese Zusammenhänge für Schweißaufsicht, QA/QC und Dokumentation.",
+    "nl": "WPS/WPQR software is vooral waardevol wanneer procedure- en kwalificatiedocumenten zichtbaar blijven bij de projecten en lassen waarop ze betrekking hebben. WeldInspect Pro ondersteunt die samenhang voor lascoördinatie, QA/QC en documentatie."
+  },
+  "2351": {
+    "en": "WPS/WPQR software is especially valuable when procedure and qualification documents remain visible alongside the projects and welds they relate to. WeldInspect Pro supports these connections for welding coordination, QA/QC and documentation. The software supports retrieval, follow-up and report preparation, while technical and formal decisions remain with authorised people.",
+    "de": "WPS/WPQR-Software ist besonders wertvoll, wenn Verfahrens- und Qualifikationsdokumente bei den Projekten und Schweißnähten sichtbar bleiben, auf die sie sich beziehen. WeldInspect Pro unterstützt diese Zusammenhänge für Schweißaufsicht, QA/QC und Dokumentation. Die Software unterstützt das Auffinden, die Nachverfolgung und die Berichtsvorbereitung; technische und formelle Entscheidungen bleiben bei befugten Personen.",
+    "nl": "WPS/WPQR software is vooral waardevol wanneer procedure- en kwalificatiedocumenten zichtbaar blijven bij de projecten en lassen waarop ze betrekking hebben. WeldInspect Pro ondersteunt die samenhang voor lascoördinatie, QA/QC en documentatie. De software ondersteunt vindbaarheid, opvolging en rapportagevoorbereiding, terwijl technische en formele beslissingen bij bevoegde personen blijven."
+  },
+  "2352": {
+    "en": "WPS/WPQR software for welding documentation | WeldInspect Pro",
+    "de": "WPS/WPQR-Software für Schweißdokumentation | WeldInspect Pro",
+    "nl": "WPS/WPQR software voor lasdocumentatie | WeldInspect Pro"
+  },
+  "2353": {
+    "en": "Explore the demo, start a trial or contact us for a focused workflow discussion.",
+    "de": "Sehen Sie sich die Demo an, starten Sie eine Testphase oder kontaktieren Sie uns für eine gezielte Besprechung Ihres Arbeitsablaufs.",
+    "nl": "Bekijk de demo, start een proefperiode of neem contact op voor een gerichte workflowbespreking."
+  },
+  "2354": {
+    "en": "Does the app decide whether a corrective action is accepted?",
+    "de": "Entscheidet die App, ob eine Korrekturmaßnahme angenommen wird?",
+    "nl": "Beslist de app of een herstelactie is geaccepteerd?"
+  },
+  "2355": {
+    "en": "Documentation, QA/QC, welding coordination and project management have different responsibilities but use the same project data. A shared status prevents parallel versions. Technical file readiness remains an aid to preparation and handover.",
+    "de": "Dokumentation, QA/QC, Schweißaufsicht und Projektleitung haben unterschiedliche Verantwortlichkeiten, nutzen jedoch dieselben Projektdaten. Ein gemeinsamer Status verhindert parallele Versionen. Die Bereitschaft der Dokumentation bleibt ein Hilfsmittel für Vorbereitung und Übergabe.",
+    "nl": "Documentatie, QA/QC, lascoördinatie en projectleiding hebben verschillende verantwoordelijkheden maar gebruiken dezelfde projectgegevens. Een gedeelde status voorkomt parallelle versies. Dossiergereedheid blijft een hulpmiddel voor voorbereiding en overdracht."
+  },
+  "2356": {
+    "en": "In structural steelwork and welding projects, documentation pressure often arises when inspections, evidence and documents are managed separately. A clear workflow helps teams see earlier what is complete and what needs attention.",
+    "de": "In Stahlbau- und Schweißprojekten entsteht Dokumentationsdruck häufig, wenn Prüfungen, Nachweise und Dokumente getrennt verwaltet werden. Ein klarer Arbeitsablauf hilft Teams, früher zu erkennen, was vollständig ist und was Aufmerksamkeit erfordert.",
+    "nl": "In staalbouw- en lasprojecten ontstaat documentatiedruk vaak wanneer inspecties, bewijs en documenten los van elkaar worden beheerd. Een duidelijk werkproces helpt teams eerder te zien wat compleet is en wat aandacht vraagt."
+  },
+  "2357": {
+    "en": "Internal connections",
+    "de": "Interne Zusammenhänge",
+    "nl": "Interne samenhang"
+  },
+  "2358": {
+    "en": "Yes. Evidence and explanations can remain with the relevant inspection record and checkpoint.",
+    "de": "Ja. Nachweise und Erläuterungen können beim relevanten Prüfdatensatz und Prüfpunkt bleiben.",
+    "nl": "Ja. Bewijs en toelichting kunnen bij het relevante inspectierecord en controlepunt blijven."
+  },
+  "2359": {
+    "en": "Yes. The project relationships between welds, inspections, evidence and documents are preserved.",
+    "de": "Ja. Die Projektbeziehungen zwischen Schweißnähten, Prüfungen, Nachweisen und Dokumenten bleiben erhalten.",
+    "nl": "Ja. De projectrelaties tussen lassen, inspecties, bewijs en documenten blijven behouden."
+  },
+  "2360": {
+    "en": "Yes. The workflow supports an overview of missing information, open actions and review status.",
+    "de": "Ja. Der Arbeitsablauf unterstützt die Übersicht über fehlende Informationen, offene Maßnahmen und Prüfstatus.",
+    "nl": "Ja. De werkstroom ondersteunt overzicht van ontbrekende informatie, open acties en reviewstatus."
+  },
+  "2361": {
+    "en": "Yes. The workflow is designed to keep evidence with the correct project and weld record.",
+    "de": "Ja. Der Arbeitsablauf ist darauf ausgelegt, Nachweise beim richtigen Projekt- und Schweißnahtdatensatz zu speichern.",
+    "nl": "Ja. De workflow is ingericht om bewijs bij het juiste project- en lasrecord te bewaren."
+  },
+  "2362": {
+    "en": "Yes. Preserving that project and weld context is a central part of the workflow.",
+    "de": "Ja. Der Erhalt dieses Projekt- und Schweißnahtkontexts ist ein zentraler Bestandteil des Arbeitsablaufs.",
+    "nl": "Ja. Het behouden van die project- en lascontext is een centraal onderdeel van het werkproces."
+  },
+  "2363": {
+    "en": "Yes. The open item can remain visible for assignment, follow-up and later review.",
+    "de": "Ja. Der offene Punkt kann für Zuweisung, Nachverfolgung und spätere Prüfung sichtbar bleiben.",
+    "nl": "Ja. Het open punt kan zichtbaar blijven voor toewijzing, opvolging en latere review."
+  },
+  "2364": {
+    "en": "Yes. Procedure context can remain visible alongside project and weld information.",
+    "de": "Ja. Verfahrenskontext kann neben Projekt- und Schweißnahtinformationen sichtbar bleiben.",
+    "nl": "Ja. Procedurecontext kan naast project- en lasinformatie zichtbaar worden gehouden."
+  },
+  "2365": {
+    "en": "Yes. WeldInspect Pro provides a responsive web interface for current mobile browsers, tablets and desktops.",
+    "de": "Ja. WeldInspect Pro bietet eine responsive Weboberfläche für aktuelle mobile Browser, Tablets und Desktopcomputer.",
+    "nl": "Ja. WeldInspect Pro biedt een responsieve webinterface voor actuele mobiele browsers, tablets en desktops."
+  },
+  "2366": {
+    "en": "Yes. WeldInspect Pro has a responsive web interface for common desktop, tablet and mobile screens.",
+    "de": "Ja. WeldInspect Pro verfügt über eine responsive Weboberfläche für übliche Desktop-, Tablet- und Smartphonebildschirme.",
+    "nl": "Ja. WeldInspect Pro heeft een responsieve webinterface voor gangbare desktop-, tablet- en mobiele schermen."
+  },
+  "2367": {
+    "en": "Welding coordinators, QA/QC, inspectors and documentation managers can work from the same context.",
+    "de": "Schweißaufsichtspersonen, QA/QC, Prüfer und Dokumentationsverantwortliche können im selben Zusammenhang arbeiten.",
+    "nl": "Lascoördinatoren, QA/QC, inspecteurs en documentatieverantwoordelijken kunnen vanuit dezelfde context werken."
+  },
+  "2368": {
+    "en": "Manage a weld inspection checklist digitally | WeldInspect Pro",
+    "de": "Eine Checkliste für die Schweißnahtprüfung digital verwalten | WeldInspect Pro",
+    "nl": "Lasinspectie checklist digitaal beheren | WeldInspect Pro"
+  },
+  "2369": {
+    "en": "Keep material certificates accessible",
+    "de": "Materialzeugnisse auffindbar halten",
+    "nl": "Materiaalcertificaten vindbaar houden"
+  },
+  "2370": {
+    "en": "Keep procedure context visible",
+    "de": "Verfahrenskontext sichtbar halten",
+    "nl": "Procedurecontext zichtbaar houden"
+  },
+  "2371": {
+    "en": "Teams see missing information earlier.",
+    "de": "Teams erkennen früher, welche Informationen noch fehlen.",
+    "nl": "Teams zien eerder welke informatie nog ontbreekt."
+  },
+  "2372": {
+    "en": "Careful standards context",
+    "de": "Sorgfältiger Normkontext",
+    "nl": "Veilige normcontext"
+  },
+  "2373": {
+    "en": "Which roles is this useful for?",
+    "de": "Für welche Rollen ist dies nützlich?",
+    "nl": "Voor welke rollen is dit nuttig?"
+  },
+  "2374": {
+    "en": "Who is this page for?",
+    "de": "Für wen ist diese Seite gedacht?",
+    "nl": "Voor wie is deze pagina bedoeld?"
+  },
+  "2375": {
+    "en": "Where spreadsheets become vulnerable for inspection evidence, status and handover.",
+    "de": "Wo Tabellen bei Prüfnachweisen, Status und Übergabe anfällig werden.",
+    "nl": "Waar spreadsheets kwetsbaar worden voor inspectiebewijs, status en overdracht."
+  },
+  "2376": {
+    "en": "Why inspection photos are more valuable when they stay with the correct weld and finding.",
+    "de": "Warum Prüffotos wertvoller sind, wenn sie bei der richtigen Schweißnaht und dem zugehörigen Befund bleiben.",
+    "nl": "Waarom inspectiefoto’s waardevoller zijn wanneer ze bij de juiste las en bevinding blijven."
+  },
+  "2377": {
+    "en": "Why reporting improves when records are structured during execution.",
+    "de": "Warum Berichte besser werden, wenn Datensätze bereits während der Ausführung strukturiert werden.",
+    "nl": "Waarom rapportage sterker wordt als records al tijdens uitvoering worden gestructureerd."
+  },
+  "2378": {
+    "en": "What to look for during a demo and trial",
+    "de": "Worauf bei Demo und Testphase zu achten ist",
+    "nl": "Waarop letten tijdens demo en proefperiode"
+  },
+  "2379": {
+    "en": "When should you request a demo?",
+    "de": "Wann sollten Sie eine Demo anfragen?",
+    "nl": "Wanneer demo aanvragen?"
+  },
+  "2380": {
+    "en": "What teams can record in practice",
+    "de": "Was Teams in der Praxis erfassen können",
+    "nl": "Wat teams praktisch kunnen vastleggen"
+  },
+  "2381": {
+    "en": "WeldInspect Pro helps keep project information, inspections and evidence visible in the same documentation flow. This enables QA/QC, welding coordination and documentation teams to collaborate with less pressure.",
+    "de": "WeldInspect Pro hilft, Projektinformationen, Prüfungen und Nachweise im selben Dokumentationsablauf sichtbar zu halten. Dadurch können QA/QC, Schweißaufsicht und Dokumentationsteams mit weniger Zeitdruck zusammenarbeiten.",
+    "nl": "WeldInspect Pro helpt om projectinformatie, inspecties en bewijs in dezelfde documentatiestroom zichtbaar te houden. Daardoor kunnen QA/QC, lascoördinatie en documentatieteams rustiger samenwerken."
+  },
+  "2382": {
+    "en": "WeldInspect Pro supports workflows and documentation around relevant standards. Official standard texts, certification, assessment by authorised people and formal conformity decisions remain authoritative.",
+    "de": "WeldInspect Pro unterstützt Arbeitsabläufe und Dokumentation zu relevanten Normen. Offizielle Normtexte, Zertifizierung, Bewertung durch befugte Personen und formelle Konformitätsentscheidungen bleiben maßgeblich.",
+    "nl": "WeldInspect Pro ondersteunt werkprocessen en documentatie rondom relevante normen. Officiële normteksten, certificering, beoordeling door bevoegde personen en formele conformiteitsbesluiten blijven leidend."
+  },
+  "2383": {
+    "en": "What is the right next step?",
+    "de": "Was ist der passende nächste Schritt?",
+    "nl": "Welke vervolgstap past hierbij?"
+  },
+  "2384": {
+    "en": "EN 1090 software",
+    "de": "EN-1090-Software",
+    "nl": "en 1090 software"
+  },
+  "2385": {
+    "en": "weld inspection software",
+    "de": "Software für Schweißnahtprüfung",
+    "nl": "lasinspectie software"
+  }
+}
