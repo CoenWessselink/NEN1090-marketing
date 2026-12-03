@@ -107,6 +107,9 @@
 /contact-v2.html /contact 301
 /nl/contact-v2 /nl/contact 301
 /nl/contact-v2.html /nl/contact 301
+/nl/contact-sales /nl/contact 301
+/nl/contact-sales/ /nl/contact 301
+/nl/contact-sales.html /nl/contact 301
 
 # Preserve the previous billing terms URL.
 /nl/algemene-voorwaarden /terms/ 301

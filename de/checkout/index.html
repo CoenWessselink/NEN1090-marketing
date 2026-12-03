@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WeldInspect Pro sicher über Mollie starten | WeldInspect Pro</title><meta name="description" content="Zahlungsseite | WeldInspect Pro für digitale Schweißnahtprüfung, Rückverfolgbarkeit und nachvollziehbare Projektdokumentation.">
+<link rel="canonical" href="https://weldinspectpro.com/de/checkout">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WeldInspect Pro sicher über Mollie starten | WeldInspect Pro">
+<meta property="og:description" content="Zahlungsseite | WeldInspect Pro für digitale Schweißnahtprüfung, Rückverfolgbarkeit und nachvollziehbare Projektdokumentation.">
+<meta property="og:url" content="https://weldinspectpro.com/de/checkout">
+<meta property="og:image" content="https://weldinspectpro.com/assets/photos/welding-workshop.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex,follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"WeldInspect Pro sicher über Mollie starten | WeldInspect Pro","description":"Zahlungsseite | WeldInspect Pro für digitale Schweißnahtprüfung, Rückverfolgbarkeit und nachvollziehbare Projektdokumentation.","url":"https://weldinspectpro.com/de/checkout","isPartOf":{"@type":"WebSite","name":"WeldInspect Pro","url":"https://weldinspectpro.com/"},"inLanguage":"de"}</script>
+<link rel="stylesheet" href="/assets/css/site.css?v=20261202">
+<link rel="stylesheet" href="/assets/css/language.css?v=20261203">
+<link rel="stylesheet" href="/assets/css/legal.css?v=20261203-legal">
+</head>
+<body class="checkout-page">
+<a class="skip-link" href="#main-content">Direkt zum Inhalt</a>
+<header class="brandbar checkout-header">
+  <a class="brand" href="/de/"><span class="brand-mark" aria-hidden="true">W</span><span><strong>WELDINSPECT <em>PRO</em></strong><small>Schweißnahtprüfung und Dokumentation</small></span></a>
+  <span class="checkout-security"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"></path></svg>Sicher bezahlen</span>
+  <a class="checkout-login" href="https://app.weldinspectpro.com/login">Bereits ein Konto? Anmelden</a>
+</header>
+<main id="main-content" tabindex="-1" class="wrap checkout-main">
+  <div class="checkout-intro"><a class="checkout-back" href="/de/pricing">← Zurück zu den Abonnements</a><p class="kicker">WeldInspect Pro</p><h1>Ihr Abonnement abschließen.</h1><p>Von der Werkstatt zum Dossier. Wählen Sie Ihr Abonnement, prüfen Sie Ihre Angaben und bezahlen Sie sicher über Mollie.</p></div>
+  <ol class="checkout-steps" aria-label="Schritte im Bezahlvorgang"><li class="active" data-checkout-stage="1" aria-current="step"><span>1</span>Abonnement und Angaben</li><li data-checkout-stage="2"><span>2</span>Überprüfen</li><li data-checkout-stage="3"><span>3</span>Bezahlen</li></ol>
+  <div class="checkout-grid">
+    <form action="/api/v1/billing/public-checkout" class="form-panel betaalroute-shell" data-checkout-form id="checkoutForm" method="post">
+      <section aria-live="polite" class="status-box" data-payment-status hidden role="status"></section>
+      <fieldset class="checkout-fields" data-checkout-fields disabled><legend class="sr-only">Abonnement und Rechnungsangaben</legend>
+        <section class="checkout-section" id="checkout-plan" data-form-stage="1">
+          <div class="checkout-section-heading"><span class="section-number">01</span><div><h2 class="section-title">Abonnement auswählen</h2><p>Wählen Sie den Abrechnungszeitraum, der zu Ihrem Team passt.</p></div></div>
+          <div class="plan-options" aria-label="Abrechnungszeitraum">
+            <button aria-pressed="false" class="plan-option" data-plan="monthly" type="button"><strong>Monatlich <span class="plan-radio" aria-hidden="true"></span></strong><span class="price-main">59 €</span><span class="price-sub">inkl. MwSt. pro Benutzer / Monat</span><span class="plan-benefit">Monatlich kündbar</span></button>
+            <button aria-pressed="true" class="plan-option active" data-plan="yearly" type="button"><strong>Jährlich <span class="plan-radio" aria-hidden="true"></span></strong><span class="price-main">592,90 €</span><span class="price-sub">inkl. MwSt. pro Benutzer / Jahr</span><span class="plan-benefit">Günstiges Jahresabonnement</span></button>
+          </div>
+          <div class="checkout-seats"><div><label id="seats-label">Benutzeranzahl</label><p>Ein eigenes Konto für jedes Teammitglied.</p></div><div class="seat-row" role="group" aria-labelledby="seats-label"><button aria-label="Einen Benutzer entfernen" class="seat-button" data-seat-minus type="button">−</button><span aria-live="polite" class="seat-count" data-seat-count>1</span><button aria-label="Einen Benutzer hinzufügen" class="seat-button" data-seat-plus type="button">+</button><button aria-label="3 Benutzer wählen" class="seat-quick" data-seat-3 type="button">3</button><button aria-label="5 Benutzer wählen" class="seat-quick" data-seat-5 type="button">5</button></div></div>
+          <input name="seats" type="hidden" value="1"><input name="billing_cycle" type="hidden" value="yearly">
+        </section>
+        <section class="checkout-section" data-form-stage="1">
+          <div class="checkout-section-heading"><span class="section-number">02</span><div><h2 class="section-title">Ihr Konto</h2><p>Mit dieser E-Mail-Adresse melden Sie sich später an.</p></div></div>
+          <div class="form-grid">
+            <label class="field"><span>Vorname</span><input aria-label="Vorname" autocomplete="given-name" id="checkout-first_name" name="first_name" required></label>
+            <label class="field"><span>Nachname</span><input aria-label="Nachname" autocomplete="family-name" id="checkout-last_name" name="last_name" required></label>
+            <label class="field"><span>E-Mail-Adresse</span><input aria-label="E-Mail" autocomplete="email" id="checkout-email" name="email" required type="email"></label>
+            <label class="field"><span>Passwort</span><input aria-describedby="password-help" aria-label="Passwort" autocomplete="new-password" id="checkout-password" maxlength="200" minlength="10" name="password" required type="password"><small id="password-help">10 bis 200 Zeichen, einschließlich Großbuchstaben, Kleinbuchstaben, Zahl und Sonderzeichen.</small></label>
+            <label class="field fullish"><span>Telefon <small>(optional)</small></span><input aria-label="Telefon optional" autocomplete="tel" id="checkout-phone" name="phone" type="tel"></label>
+          </div>
+        </section>
+        <section class="checkout-section" data-form-stage="1">
+          <div class="checkout-section-heading"><span class="section-number">03</span><div><h2 class="section-title">Firmen- und Rechnungsangaben</h2><p>Diese Angaben erscheinen auf Ihrer Rechnung.</p></div></div>
+          <div class="form-grid">
+            <label class="field"><span>Firmenname</span><input aria-label="Firmenname" autocomplete="organization" id="checkout-legal_name" name="legal_name" required></label>
+
+            <label class="field"><span>Straße</span><input aria-label="Straße" autocomplete="address-line1" id="checkout-street" name="street" required></label>
+            <label class="field"><span>Hausnummer</span><input aria-label="Hausnummer" id="checkout-house_number" name="house_number" required></label>
+            <label class="field"><span>Postleitzahl</span><input aria-label="Postleitzahl" autocomplete="postal-code" id="checkout-postal_code" name="postal_code" required></label>
+            <label class="field"><span>Ort</span><input aria-label="Ort" autocomplete="address-level2" id="checkout-city" name="city" required></label>
+            <label class="field"><span>Land</span><select id="checkout-country" name="country" autocomplete="country"><option value="NL">Niederlande</option><option value="BE">Belgien</option><option value="DE">Deutschland</option></select></label>
+
+
+
+          </div><details class="checkout-optional"><summary>Weitere Rechnungsangaben <span>(optional)</span></summary><div class="form-grid"><label class="field"><span>USt-IdNr. <small>(optional)</small></span><input aria-label="USt-IdNr. optional" id="checkout-vat_number" name="vat_number"></label><label class="field"><span>Rechnungs-E-Mail <small>(optional)</small></span><input aria-label="Rechnungs-E-Mail optional" id="checkout-billing_email" name="billing_email" type="email"><small>Leer lassen, um die E-Mail-Adresse Ihres Kontos zu verwenden.</small></label><label class="field"><span>Handelsregisternummer <small>(optional)</small></span><input aria-label="Handelsregisternummer optional" id="checkout-kvk_number" name="kvk_number"></label><label class="field"><span>Referenz <small>(optional)</small></span><input aria-label="Referenz optional" id="checkout-po_reference" name="po_reference"></label></div></details>
+        </section>
+        <section class="checkout-section checkout-review" id="checkout-review" data-form-stage="2">
+          <div class="checkout-section-heading"><span class="section-number">04</span><div><h2 class="section-title">Prüfen und bezahlen</h2><p>Betrag und Abrechnungszeitraum sehen Sie unten. Die Zahlungsmethode wählen Sie bei Mollie.</p></div></div>
+          <div class="checkout-total-inline"><div><span>Heute zu zahlen</span><small>Einschließlich MwSt. · <span data-seat-label>1 Benutzer</span></small></div><strong data-price-total>—</strong></div>
+          <p class="checkout-renewal">Anschließend <strong data-price-total>—</strong> pro <span data-recurring-cycle>Jahr</span> für die gewählte Benutzeranzahl. <span data-plan-label>Jährlich</span> abgerechnet gemäß den <a data-legal-terms href="/terms" target="_blank" rel="noopener">Abonnementbedingungen</a>.</p>
+          <div data-methods-mobile-anchor></div>
+          <div class="checkout-legal-details" data-checkout-legal hidden></div>
+          <div class="checkout-consent">
+            <label class="check"><input name="accepted_business_order" required type="checkbox"><span>Ich bestelle für berufliche oder geschäftliche Zwecke und bin berechtigt, diese Organisation zu vertreten.</span></label>
+            <label class="check"><input name="accepted_terms" required type="checkbox"><span>Ich akzeptiere diese niederländischen Dokumente: <a data-legal-terms href="/terms" rel="noopener" target="_blank">Bedingungen</a> und <a data-legal-dpa href="/dpa" rel="noopener" target="_blank">Auftragsverarbeitungsvertrag</a>, Version <span data-legal-version>wird abgerufen</span>.</span></label>
+            <label class="check"><input name="accepted_direct_debit" required type="checkbox"><span>Ich ermächtige die wiederkehrende Zahlung von <strong data-price-total>—</strong> pro <span data-recurring-cycle>Jahr</span> für die gewählte Benutzeranzahl gemäß den angezeigten Abonnementbedingungen.</span></label>
+          </div>
+          <p class="checkout-privacy-note">Wie wir personenbezogene Daten verwenden, erfahren Sie in der <a data-legal-privacy href="/privacy" target="_blank" rel="noopener">Datenschutzerklärung</a>. Dies ist eine Information und keine Einwilligung in Werbung oder optionale Analysen.</p>
+          <div aria-live="polite" class="status-box" data-checkout-status id="checkoutStatus" role="status" tabindex="-1"></div>
+          <button class="btn btn-primary checkout-pay" type="submit"><span>Sicher weiter zu Mollie</span><span data-price-total>—</span><span aria-hidden="true">→</span></button>
+          <p class="secure-note">Mollie verarbeitet Ihre Zahlung. Nach der Zahlungsbestätigung wird Ihr Abonnement eingerichtet und Sie können sich anmelden.</p>
+        </section>
+      </fieldset>
+      <noscript><p class="status-box">Aktivieren Sie JavaScript, um den aktuellen Betrag sicher abzurufen. Ohne JavaScript kann dieses Formular keine Zahlung starten. Sie können auch schreiben an <a href="mailto:info@weldinspectpro.com">info@weldinspectpro.com</a>.</p></noscript>
+    </form>
+    <aside class="checkout-summary summary-card" aria-label="Ihre Bestellung">
+      <figure class="checkout-photo"><img src="/assets/photos/welding-workshop.webp" alt="Schweißer mit Schutzausrüstung bei der Arbeit in einer Werkstatt" width="1200" height="800" decoding="async" srcset="/assets/photos/welding-workshop-800.webp 800w, /assets/photos/welding-workshop.webp 1600w" sizes="(max-width: 820px) 100vw, 600px"><figcaption>Für die Praxis im Schweißen und Stahlbau · Branchenfoto</figcaption></figure>
+      <div class="summary-content"><p class="kicker">Ihre Bestellung</p><h2>WeldInspect Pro</h2><p class="summary-product">Projekte, Prüfungen und Nachweise an einem Ort.</p>
+        <div class="summary-row"><span>Abonnement</span><strong data-plan-label>Jährlich</strong></div>
+        <div class="summary-row"><span>Benutzer</span><strong data-seat-label>1 Benutzer</strong></div>
+        <div class="summary-row"><span>Pro Benutzer, zzgl. MwSt.</span><strong data-price-unit>—</strong></div>
+        <div class="summary-row"><span>Zwischensumme, zzgl. MwSt.</span><strong data-price-subtotal>—</strong></div>
+        <div class="summary-row"><span data-vat-label>21 % MwSt.</span><strong data-price-vat>—</strong></div>
+        <div class="summary-row total"><span>Heute zu zahlen<small>Einschließlich MwSt.</small></span><strong data-price-total>—</strong></div>
+        <p class="summary-confirmation" data-price-saving>Aktueller Betrag wird abgerufen</p>
+        <div class="summary-benefits"><span>Prüfungen und Dossiervorbereitung</span><span>Konto pro Benutzer</span><span>Monats- oder Jahresabonnement</span></div>
+        <section class="payment-panel" data-payment-panel><h3>Über Mollie bezahlen</h3><div class="payment-logos" data-payment-methods aria-label="Verfügbare Zahlungsmethoden"></div><p class="pay-help" data-methods-status>Die verfügbaren Zahlungsmethoden werden in der sicheren Zahlungsumgebung von Mollie angezeigt.</p>
+          <div class="payment-explainer" data-sepa-explainer hidden><div class="payment-explainer-title"><img data-sepa-logo src="/assets/payments/directdebit.svg" alt="SEPA-Lastschrift" width="50" height="30" hidden><strong>Weitere Raten per SEPA-Lastschrift</strong></div><p>Mit einer ersten Zahlung über iDEAL | Wero ermächtigen Sie den automatischen Einzug der folgenden Raten vom selben Konto.</p></div>
+        </section>
+        <p class="checkout-help">Eine Frage zu Ihrem Abonnement?<br><a href="mailto:info@weldinspectpro.com">info@weldinspectpro.com</a></p>
+      </div>
+    </aside>
+  </div>
+  <footer class="checkout-footer"><span>WeldInspect Pro · für Ihr Team</span><nav aria-label="Rechtliche Informationen"><a href="/terms">Bedingungen</a><a href="/privacy">Datenschutz</a><a href="/legal">Unternehmensangaben</a><a href="/de/contact">Kontakt</a></nav></footer>
+</main>
+<nav class="required-links" hidden><a href="/de/en-1090-software">EN-1090-Software</a><a href="/de/weld-inspection-software">Software zur Schweißnahtprüfung</a><a href="/de/ce-dossier-software">CE-Dossier-Software</a></nav>
+<script src="/assets/i18n/catalog.js?v=20261203"></script><script src="/assets/js/language.js?v=20261203"></script><script src="/assets/js/checkout-flow.js?v=20261203-legal-languages"></script>
+<script src="/assets/js/site.js?v=20261203"></script>
+</body>
+</html>

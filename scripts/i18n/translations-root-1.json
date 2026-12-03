@@ -1,0 +1,239 @@
+{
+  "431": {
+    "de": "CE-Dossier-Software für die Stahlbaudokumentation | WeldInspect Pro"
+  },
+  "432": {
+    "nl": "Gids voor CE-dossiersoftware",
+    "de": "Leitfaden für CE-Dossier-Software"
+  },
+  "433": {
+    "nl": "CE-dossiersoftware met documentvolledigheid en open acties in beeld",
+    "de": "CE-Dossier-Software mit Übersicht über Dokumentenvollständigkeit und offene Maßnahmen"
+  },
+  "434": {
+    "en": "CE dossier software for structured project documentation",
+    "nl": "CE-dossiersoftware voor gestructureerde projectdocumentatie",
+    "de": "CE-Dossier-Software für strukturierte Projektdokumentation"
+  },
+  "435": {
+    "de": "Können WPS/WPQ-Referenzen mit Schweißnahtaufzeichnungen verknüpft werden?"
+  },
+  "436": {
+    "de": "Kann WeldInspect Pro den Kontext von Werkstoffzeugnissen speichern?"
+  },
+  "437": {
+    "de": "Kann eine WPS/WPQR-Referenz einer Schweißnaht zugeordnet werden?"
+  },
+  "438": {
+    "de": "Können Checklistenpunkte Fotos und Kommentare enthalten?"
+  },
+  "439": {
+    "de": "Können Fotos vom Einsatzort der richtigen Schweißnaht zugeordnet werden?"
+  },
+  "440": {
+    "de": "Können Schmelzennummern in der Projektdokumentation verwendet werden?"
+  },
+  "441": {
+    "nl": "Kunnen inspecties en bewijs aan individuele lassen worden gekoppeld?",
+    "de": "Können Prüfungen und Nachweise einzelnen Schweißnähten zugeordnet werden?"
+  },
+  "442": {
+    "de": "Können fehlende Dokumente und offene Punkte vor der Übergabe geprüft werden?"
+  },
+  "443": {
+    "de": "Können offene Maßnahmen nach der Prüfung vor Ort weiterverfolgt werden?"
+  },
+  "444": {
+    "de": "Können offene Maßnahmen verfolgt werden?"
+  },
+  "445": {
+    "de": "Können Fotos und offene Maßnahmen mit einer Schweißnaht verknüpft bleiben?"
+  },
+  "446": {
+    "de": "Können Fotos mit Prüfeinträgen verknüpft werden?"
+  },
+  "447": {
+    "de": "Können Berichte während der Ausführung vorbereitet werden?"
+  },
+  "448": {
+    "nl": "Kunnen teams tijdens de uitvoering CE-dossierinformatie voorbereiden?",
+    "de": "Können Teams Informationen für das CE-Dossier während der Ausführung vorbereiten?"
+  },
+  "449": {
+    "nl": "Kunnen de hulpmiddelen de kwaliteitsprocedures van het project vervangen?",
+    "de": "Können die Werkzeuge die Qualitätsverfahren des Projekts ersetzen?"
+  },
+  "450": {
+    "de": "Kann dies Teams im Stahlbau unterstützen?"
+  },
+  "451": {
+    "de": "Können Schweißnaht- und Prüfeinträge im Dossier miteinander verknüpft bleiben?"
+  },
+  "452": {
+    "de": "Können Schweißnahtprüfer die Software auf einem Tablet verwenden?"
+  },
+  "453": {
+    "nl": "Leg bewijs bij de bron vast.",
+    "de": "Nachweise direkt an der Quelle erfassen."
+  },
+  "454": {
+    "nl": "Leg registraties op locatie vast en houd de beoordelingscontext verbonden.",
+    "de": "Aufzeichnungen vor Ort erfassen und den Prüfungskontext erhalten."
+  },
+  "455": {
+    "nl": "Leg de inspectiecontext vast terwijl het werk nog zichtbaar is.",
+    "de": "Den Prüfungskontext erfassen, solange die Arbeiten noch sichtbar sind."
+  },
+  "456": {
+    "de": "Prüffeststellungen zeitnah erfassen und Fotos, Maßnahmen sowie berichtsreife Aufzeichnungen der richtigen Schweißnaht oder dem richtigen Projekt zuordnen."
+  },
+  "457": {
+    "nl": "Leg inspectieregistraties en bewijs vast.",
+    "de": "Prüfaufzeichnungen und Nachweise erfassen."
+  },
+  "458": {
+    "de": "Prüfaufzeichnungen erfassen, solange der Kontext noch präsent ist"
+  },
+  "459": {
+    "nl": "Leg inspectieresultaten, bewijs, opmerkingen en open acties vast bij de juiste las, zodat de context niet verloren gaat in papieren formulieren, mappen en chatberichten.",
+    "de": "Prüfergebnisse, Nachweise, Kommentare und offene Maßnahmen der richtigen Schweißnaht zuordnen, damit der Kontext nicht in Papierformularen, Ordnern und Chatnachrichten verloren geht."
+  },
+  "460": {
+    "de": "Fotos, Feststellungen und Schweißnahtkontext erfassen"
+  },
+  "461": {
+    "nl": "Leg resultaten, bevindingen en fotobewijs vast.",
+    "de": "Ergebnisse, Feststellungen und Fotonachweise erfassen."
+  },
+  "462": {
+    "nl": "Leg lascontroles, foto's en bevindingen vast.",
+    "de": "Schweißnahtprüfungen, Fotos und Feststellungen erfassen."
+  },
+  "463": {
+    "nl": "Leg lasinspectieregistraties, foto's, bevindingen en open acties vast in samenhangende rapportageworkflows voor projectoverdracht.",
+    "de": "Aufzeichnungen zur Schweißnahtprüfung, Fotos, Feststellungen und offene Maßnahmen in verbundenen Berichtsabläufen für die Projektübergabe erfassen."
+  },
+  "464": {
+    "nl": "Leg lasinspecties, foto's, bevindingen en open acties op locatie vast en houd de kwaliteitsbeoordeling gekoppeld aan het project.",
+    "de": "Schweißnahtprüfungen, Fotos, Feststellungen und offene Maßnahmen vor Ort erfassen und die Qualitätsprüfung mit dem Projekt verbinden."
+  },
+  "465": {
+    "nl": "Zorgvuldige positionering rond normen",
+    "de": "Sorgfältiger Umgang mit Normen"
+  },
+  "466": {
+    "nl": "Categorieën",
+    "de": "Kategorien"
+  },
+  "467": {
+    "nl": "Certificaten",
+    "de": "Zeugnisse"
+  },
+  "468": {
+    "nl": "Certificaten en materiaalverwijzingen zijn gekoppeld aan de projectcontext.",
+    "de": "Zeugnisse und Werkstoffreferenzen sind mit dem Projektkontext verknüpft."
+  },
+  "469": {
+    "nl": "Certificaten, tekeningen en ondersteunende bestanden.",
+    "de": "Zeugnisse, Zeichnungen und zugehörige Dateien."
+  },
+  "470": {
+    "nl": "Certificaten, chargenummers en bewijs blijven vindbaar.",
+    "de": "Zeugnisse, Schmelzennummern und Nachweise bleiben auffindbar."
+  },
+  "471": {
+    "nl": "Certificaten, chargenummers en traceerbaarheidsbewijs.",
+    "de": "Zeugnisse, Schmelzennummern und Rückverfolgbarkeitsnachweise."
+  },
+  "472": {
+    "de": "Checklistenpunkte und Status"
+  },
+  "473": {
+    "de": "Checklistenpunkte können die im Projektverfahren festgelegten Prüfpunkte abbilden. Eindeutige Zustände wie angenommen, abgelehnt, nicht zutreffend und offen machen den Fortschritt verständlich. Die Bedeutung jedes Zustands muss mit den freigegebenen Arbeitsweisen übereinstimmen."
+  },
+  "474": {
+    "de": "Grenzen von Checklisten und qualifizierte Prüfung"
+  },
+  "475": {
+    "de": "Checklistensoftware sollte Prüfungen unterstützen, ohne selbst als Prüfungsinstanz aufzutreten. Diese Antworten erläutern Status, individuelle Verwendung und den Umgang mit Nachweisen. Eine Demo zeigt den Ablauf im Zusammenhang."
+  },
+  "476": {
+    "nl": "Afrekenen | WeldInspect Pro",
+    "de": "Bezahlen | WeldInspect Pro"
+  },
+  "477": {
+    "nl": "Controles en bewijs gekoppeld aan lassen.",
+    "de": "Prüfungen und Nachweise mit Schweißnähten verknüpft."
+  },
+  "478": {
+    "nl": "Kies hoe u wilt kennismaken.",
+    "de": "Wählen Sie, wie Sie die Plattform kennenlernen möchten."
+  },
+  "479": {
+    "nl": "Duidelijke projectcontext en verantwoordelijkheid voor beoordeling.",
+    "de": "Klarer Projektkontext und eindeutige Zuständigkeit für Prüfungen."
+  },
+  "480": {
+    "nl": "Bekijk de context van de normen.",
+    "de": "Den Normenkontext ansehen."
+  },
+  "481": {
+    "nl": "Themapagina's",
+    "de": "Themenseiten"
+  },
+  "482": {
+    "de": "WPS, Prüfungen und CE-Dossierarbeit verbinden"
+  },
+  "483": {
+    "de": "WPS, Prüfungen und CE-Dossierarbeit verbinden | WeldInspect Pro"
+  },
+  "485": {
+    "nl": "Veelgestelde vragen over EN 10204-workflows voor materiaaltraceerbaarheidsdocumentatie",
+    "de": "Häufige Fragen zu Dokumentationsabläufen für Werkstoffrückverfolgbarkeit nach EN 10204"
+  },
+  "486": {
+    "nl": "Veelgestelde vragen over EN 1090-documentatieworkflows",
+    "de": "Häufige Fragen zu EN-1090-Dokumentationsabläufen"
+  },
+  "487": {
+    "nl": "Veelgestelde vragen over WPS-documentatieworkflows rond ISO 15609",
+    "de": "Häufige Fragen zu WPS-Dokumentationsabläufen nach ISO 15609"
+  },
+  "488": {
+    "nl": "Veelgestelde vragen over ISO 3834-documentatieworkflows",
+    "de": "Häufige Fragen zu ISO-3834-Dokumentationsabläufen"
+  },
+  "489": {
+    "nl": "Veelgestelde vragen over ISO 5817-documentatieworkflows",
+    "de": "Häufige Fragen zu ISO-5817-Dokumentationsabläufen"
+  },
+  "490": {
+    "nl": "Veelgestelde vragen over WPQ-documentatieworkflows rond ISO 9606-1",
+    "de": "Häufige Fragen zu WPQ-Dokumentationsabläufen nach ISO 9606-1"
+  },
+  "491": {
+    "de": "Häufige Fragen betreffen die mobile Nutzung, Fotonachweise und den Unterschied zwischen Aufzeichnung und formeller Annahme. WeldInspect Pro unterstützt Aufzeichnung und Prüfung. Qualifizierte Personen bleiben für technische Entscheidungen verantwortlich."
+  },
+  "494": {
+    "nl": "Stel documentatierapporten samen uit traceerbare projectgegevens in plaats van losse spreadsheets en mappen.",
+    "de": "Dokumentationsberichte aus rückverfolgbaren Projektdaten statt aus getrennten Tabellen und Ordnern zusammenstellen."
+  },
+  "495": {
+    "de": "Bei Vollständigkeit geht es praktisch um erwartete Aufzeichnungen, den aktuellen Status und noch offene Lücken. Eine gemeinsame Übersicht hilft Dokumentations- und Qualitätsteams, ihre Arbeit abzustimmen. Projektspezifische Anforderungen bestimmen weiterhin, was enthalten sein muss."
+  },
+  "496": {
+    "nl": "Naleving",
+    "de": "Regelkonformität"
+  },
+  "497": {
+    "de": "Projektumfang und Verantwortlichkeiten vor Beginn der Erfassung bestätigen."
+  },
+  "498": {
+    "nl": "Verbind CE-dossierwerk met EN 1090-workflows.",
+    "de": "CE-Dossierarbeit mit EN-1090-Abläufen verbinden."
+  },
+  "499": {
+    "nl": "Koppel WPQ en lasserkwalificatiecontext waar dit het project ondersteunt.",
+    "de": "WPQ und Schweißerqualifikationen verknüpfen, soweit dies das Projekt unterstützt."
+  }
+}

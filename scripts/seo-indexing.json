@@ -61,7 +61,9 @@
     "/checkout",
     "/nl/checkout",
     "/nl/betaling-gelukt",
-    "/nl/betaling-geannuleerd"
+    "/nl/betaling-geannuleerd",
+    "/de/checkout",
+    "/en/checkout"
   ],
   "legacyRedirects": {
     "/contact-v2": "/contact",

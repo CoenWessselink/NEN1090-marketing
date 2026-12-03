@@ -91,3 +91,8 @@
 @media (prefers-reduced-motion:reduce){.checkout-page .plan-option{transition:none}}
 .product-video{margin-block:0 28px}.product-video>summary{display:list-item;padding:18px 22px;background:#edf4ff;border:1px solid #d5e4fb;border-radius:12px;color:#245bb8;font-weight:650;font-size:.94rem;cursor:pointer}.product-video[open]>summary{margin-bottom:20px}.sector-feature small{margin-top:12px;color:#788b9d}.sector-photo-grid figcaption>span{display:block;color:#8090a1;font-size:.63rem;margin-top:5px}
 .checkout-optional{margin-top:22px;border-top:1px solid #e6edf5;padding-top:16px}.checkout-optional>summary{cursor:pointer;color:#285bae;font-size:.81rem;font-weight:600}.checkout-optional>summary span{font-size:.73rem;color:#6b7d90;font-weight:400}.checkout-optional>.form-grid{padding-top:18px}.checkout-review>[data-methods-mobile-anchor] .payment-panel{margin-top:18px;padding:17px;border:1px solid #e0e8f3;border-radius:11px;background:#fff}.checkout-review>[data-methods-mobile-anchor] .payment-explainer{margin-top:12px}.checkout-review>[data-methods-mobile-anchor] .payment-panel h3{margin:0}
+
+/* Keep supplementary article sections on the same reading grid as the main article. */
+.article-depth,.article-review{width:min(1248px,calc(100% - 64px));margin-inline:auto}
+@media(max-width:820px){.article-depth,.article-review{width:calc(100% - 40px)}}
+@media(max-width:540px){.article-depth,.article-review{width:calc(100% - 36px)}}

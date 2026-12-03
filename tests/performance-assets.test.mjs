@@ -6,7 +6,8 @@ import test from 'node:test';
 import sharp from 'sharp';
 import { preparePerformanceAssets } from '../scripts/prepare-performance-assets.mjs';
 
-const sources = ['assets/css/site.css', 'assets/js/site.js', 'assets/js/enterprise-flow.js', 'assets/js/checkout-flow.js'];
+const sources = ['assets/css/site.css', 'assets/js/site.js', 'assets/js/enterprise-flow.js', 'assets/js/checkout-flow.js',
+  'assets/css/language.css', 'assets/js/language.js', 'assets/i18n/catalog.js', 'assets/js/checkout-legacy-return.js'];
 const images = ['r01-projects-demo', 'r01-dashboard-demo', 'r01-reports-demo'].map(name => `assets/images/screenshots/${name}.png`);
 
 test('release assets preserve pixels, scripts, zoom links and private cache rules', async () => {
@@ -26,8 +27,8 @@ test('release assets preserve pixels, scripts, zoom links and private cache rule
     const files = [...sources, ...images, '_headers', 'index.html'];
     const assets = await preparePerformanceAssets(output, files);
     const actualHtml = await readFile(join(output, 'index.html'), 'utf8');
-    assert.equal(assets.length, 7);
-    assert.equal(files.length, 16);
+    assert.equal(assets.length, sources.length + images.length);
+    assert.equal(files.length, (sources.length + images.length) * 2 + 2);
     for (const asset of assets) {
       const bytes = await readFile(join(output, asset.target));
       assert.match(asset.target, /\.[0-9a-f]{16}\.(?:js|css|webp)$/);
@@ -46,7 +47,7 @@ test('release assets preserve pixels, scripts, zoom links and private cache rule
     assert.match(actualHtml, /poster="\/assets\/images\/screenshots\/r01-dashboard-demo\.[a-f0-9]{16}\.webp"/);
     const actualHeaders = await readFile(join(output, '_headers'), 'utf8');
     assert.ok(actualHeaders.startsWith(headers.trimEnd() + '\n\n'), 'all existing HTML, checkout, API and legacy cache rules remain intact');
-    assert.equal(actualHeaders.match(/immutable/g).length, 7);
+    assert.equal(actualHeaders.match(/immutable/g).length, sources.length + images.length);
     assert.ok(!actualHeaders.includes('/assets/js/*\n'), 'unversioned scripts must never be given immutable caching');
     // Changing a shared script produces a different URL in newly built HTML;
     // an already cached release cannot pin visitors to old application logic.

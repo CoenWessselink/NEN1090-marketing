@@ -1,0 +1,227 @@
+{
+  "2386": {
+    "nl": "Afspraken bij deze bestelling · versie {version}",
+    "en": "Terms for this order · version {version}",
+    "de": "Vereinbarungen zu dieser Bestellung · Version {version}"
+  },
+  "2387": {
+    "nl": "Nederlands is de contracttaal. Open en bewaar de voorwaarden met de verwerkersovereenkomst vóór u bestelt. Privacy en cookies zijn informatie over de verwerking van gegevens.",
+    "en": "The contract language is Dutch. Open and save the complete Dutch terms and data processing agreement before ordering. Privacy and cookie notices explain how data is processed.",
+    "de": "Die Vertragssprache ist Niederländisch. Öffnen und speichern Sie vor der Bestellung die vollständigen niederländischen Bedingungen und den Auftragsverarbeitungsvertrag. Die Datenschutz- und Cookiehinweise erläutern die Datenverarbeitung."
+  },
+  "2388": {
+    "nl": "Bewaren als tekst",
+    "en": "Save text",
+    "de": "Als Text speichern"
+  },
+  "2389": {
+    "nl": "Bevestig de getoonde voorwaardenversie en dat u bevoegd zakelijk bestelt.",
+    "en": "Confirm the displayed terms version and that you are authorised to place a business order.",
+    "de": "Bestätigen Sie die angezeigte Version der Bedingungen und Ihre Berechtigung zur geschäftlichen Bestellung."
+  },
+  "2390": {
+    "nl": "De voorwaardenversie is gewijzigd. Lees de nieuwe documenten en bevestig uw keuzes opnieuw.",
+    "en": "The terms version has changed. Read the new documents and confirm your choices again.",
+    "de": "Die Version der Bedingungen hat sich geändert. Lesen Sie die neuen Dokumente und bestätigen Sie Ihre Auswahl erneut."
+  },
+  "2391": {
+    "nl": "De voorwaarden bij deze bestelling kunnen nog niet worden bevestigd. Er is geen nieuwe betaalopdracht gestart. Neem contact op.",
+    "en": "The terms for this order cannot be confirmed yet. No new payment was started. Please contact us.",
+    "de": "Die Bedingungen für diese Bestellung können noch nicht bestätigt werden. Es wurde keine neue Zahlung gestartet. Bitte kontaktieren Sie uns."
+  },
+  "2392": {
+    "nl": "Ik bestel voor beroep of bedrijf en mag deze organisatie vertegenwoordigen.",
+    "en": "I am ordering for business purposes and am authorised to represent this organisation.",
+    "de": "Ich bestelle für berufliche oder geschäftliche Zwecke und bin berechtigt, diese Organisation zu vertreten."
+  },
+  "2393": {
+    "nl": "Ik ga opnieuw akkoord met de Nederlandse voorwaarden en verwerkersovereenkomst, versie {version}.",
+    "en": "I agree again to the Dutch terms and data processing agreement, version {version}.",
+    "de": "Ich stimme den niederländischen Bedingungen und dem Auftragsverarbeitungsvertrag in der Version {version} erneut zu."
+  },
+  "2394": {
+    "nl": "Optionele analyse staat aan. U kunt uw toestemming hieronder intrekken.",
+    "en": "Optional analytics are enabled. You can withdraw permission below.",
+    "de": "Optionale Analysen sind aktiviert. Sie können Ihre Einwilligung unten widerrufen."
+  },
+  "2395": {
+    "nl": "Optionele analyse staat uit. Noodzakelijke functies blijven beschikbaar.",
+    "en": "Optional analytics are disabled. Necessary functions remain available.",
+    "de": "Optionale Analysen sind deaktiviert. Erforderliche Funktionen bleiben verfügbar."
+  },
+  "2396": {
+    "nl": "Cookievoorkeuren",
+    "en": "Cookie preferences",
+    "de": "Cookie-Einstellungen"
+  },
+  "2397": {
+    "nl": "Uw privacykeuze",
+    "en": "Your privacy choice",
+    "de": "Ihre Datenschutzauswahl"
+  },
+  "2398": {
+    "nl": "Noodzakelijke opslag houdt de website en betaling werkend. Mogen wij daarnaast uw gebruik van website en app meten om deze te verbeteren? Weigeren verandert de dienstverlening niet.",
+    "en": "Necessary storage keeps the website and payment working. May we also measure website and app usage to improve them? Declining does not affect the service.",
+    "de": "Erforderliche Speicherung ermöglicht die Nutzung der Website und die Zahlung. Dürfen wir zusätzlich Ihre Nutzung von Website und App messen, um diese zu verbessern? Eine Ablehnung hat keine Auswirkungen auf den Dienst."
+  },
+  "2399": {
+    "nl": "Uitleg en keuze wijzigen",
+    "en": "Details and changing your choice",
+    "de": "Erläuterungen und Auswahl ändern"
+  },
+  "2400": {
+    "nl": "Optionele analyse weigeren",
+    "en": "Decline optional analytics",
+    "de": "Optionale Analysen ablehnen"
+  },
+  "2401": {
+    "nl": "Optionele analyse toestaan",
+    "en": "Allow optional analytics",
+    "de": "Optionale Analysen zulassen"
+  },
+  "2402": {
+    "nl": ", versie",
+    "en": ", version",
+    "de": ", Version"
+  },
+  "2403": {
+    "nl": ". Dit is informatie, geen toestemming voor reclame of optionele analyse.",
+    "en": ". This is information, not consent to advertising or optional analytics.",
+    "de": ". Dies ist eine Information und keine Einwilligung in Werbung oder optionale Analysen."
+  },
+  "2404": {
+    "nl": "Ik ga akkoord met de Nederlandse",
+    "en": "I agree to the Dutch",
+    "de": "Ich akzeptiere diese niederländischen Dokumente:"
+  },
+  "2405": {
+    "nl": "Lees hoe wij persoonsgegevens gebruiken in de",
+    "en": "Read how we use personal data in the",
+    "de": "Wie wir personenbezogene Daten verwenden, erfahren Sie in der"
+  },
+  "2406": {
+    "nl": "privacyverklaring",
+    "en": "privacy notice",
+    "de": "Datenschutzerklärung"
+  },
+  "2407": {
+    "nl": "verwerkersovereenkomst",
+    "en": "data processing agreement",
+    "de": "Auftragsverarbeitungsvertrag"
+  },
+  "2408": {
+    "nl": "wordt opgehaald",
+    "en": "being retrieved",
+    "de": "wird abgerufen"
+  },
+  "2409": {
+    "nl": "Algemene voorwaarden WeldInspectPro | WeldInspect Pro",
+    "en": "General Terms and Conditions for WeldInspectPro | WeldInspect Pro",
+    "de": "Allgemeine Geschäftsbedingungen für WeldInspectPro | WeldInspect Pro"
+  },
+  "2410": {
+    "nl": "Algemene voorwaarden WeldInspectPro. De Nederlandse tekst, versie 2026-12-03.1, van CWS Projectmanagement & Engineering voor WeldInspectPro.",
+    "en": "General Terms and Conditions for WeldInspectPro. The Dutch text, version 2026-12-03.1, from CWS Projectmanagement & Engineering for WeldInspectPro.",
+    "de": "Allgemeine Geschäftsbedingungen für WeldInspectPro. Der niederländische Text, Version 2026-12-03.1, von CWS Projectmanagement & Engineering für WeldInspectPro."
+  },
+  "2411": {
+    "nl": "Privacyverklaring WeldInspectPro | WeldInspect Pro",
+    "en": "Privacy Notice for WeldInspectPro | WeldInspect Pro",
+    "de": "Datenschutzerklärung für WeldInspectPro | WeldInspect Pro"
+  },
+  "2412": {
+    "nl": "Privacyverklaring WeldInspectPro. De Nederlandse tekst, versie 2026-12-03.1, van CWS Projectmanagement & Engineering voor WeldInspectPro.",
+    "en": "Privacy Notice for WeldInspectPro. The Dutch text, version 2026-12-03.1, from CWS Projectmanagement & Engineering for WeldInspectPro.",
+    "de": "Datenschutzerklärung für WeldInspectPro. Der niederländische Text, Version 2026-12-03.1, von CWS Projectmanagement & Engineering für WeldInspectPro."
+  },
+  "2413": {
+    "nl": "Verwerkersovereenkomst WeldInspectPro | WeldInspect Pro",
+    "en": "Data Processing Agreement for WeldInspectPro | WeldInspect Pro",
+    "de": "Auftragsverarbeitungsvertrag für WeldInspectPro | WeldInspect Pro"
+  },
+  "2414": {
+    "nl": "Verwerkersovereenkomst WeldInspectPro. De Nederlandse tekst, versie 2026-12-03.1, van CWS Projectmanagement & Engineering voor WeldInspectPro.",
+    "en": "Data Processing Agreement for WeldInspectPro. The Dutch text, version 2026-12-03.1, from CWS Projectmanagement & Engineering for WeldInspectPro.",
+    "de": "Auftragsverarbeitungsvertrag für WeldInspectPro. Der niederländische Text, Version 2026-12-03.1, von CWS Projectmanagement & Engineering für WeldInspectPro."
+  },
+  "2415": {
+    "nl": "Bedrijfsgegevens en juridische informatie | WeldInspect Pro",
+    "en": "Company Details and Legal Information | WeldInspect Pro",
+    "de": "Unternehmensangaben und rechtliche Informationen | WeldInspect Pro"
+  },
+  "2416": {
+    "nl": "Bedrijfsgegevens en juridische informatie. De Nederlandse tekst, versie 2026-12-03.1, van CWS Projectmanagement & Engineering voor WeldInspectPro.",
+    "en": "Company Details and Legal Information. The Dutch text, version 2026-12-03.1, from CWS Projectmanagement & Engineering for WeldInspectPro.",
+    "de": "Unternehmensangaben und rechtliche Informationen. Der niederländische Text, Version 2026-12-03.1, von CWS Projectmanagement & Engineering für WeldInspectPro."
+  },
+  "2417": {
+    "nl": "Toegestaan gebruik en inspectieverantwoordelijkheid | WeldInspect Pro",
+    "en": "Acceptable Use and Inspection Responsibility | WeldInspect Pro",
+    "de": "Zulässige Nutzung und Prüfverantwortung | WeldInspect Pro"
+  },
+  "2418": {
+    "nl": "Toegestaan gebruik en inspectieverantwoordelijkheid. De Nederlandse tekst, versie 2026-12-03.1, van CWS Projectmanagement & Engineering voor WeldInspectPro.",
+    "en": "Acceptable Use and Inspection Responsibility. The Dutch text, version 2026-12-03.1, from CWS Projectmanagement & Engineering for WeldInspectPro.",
+    "de": "Zulässige Nutzung und Prüfverantwortung. Der niederländische Text, Version 2026-12-03.1, von CWS Projectmanagement & Engineering für WeldInspectPro."
+  },
+  "2419": {
+    "nl": "Betaling, verlenging, opzegging en terugbetaling | WeldInspect Pro",
+    "en": "Payment, Renewal, Cancellation and Refunds | WeldInspect Pro",
+    "de": "Zahlung, Verlängerung, Kündigung und Erstattungen | WeldInspect Pro"
+  },
+  "2420": {
+    "nl": "Betaling, verlenging, opzegging en terugbetaling. De Nederlandse tekst, versie 2026-12-03.1, van CWS Projectmanagement & Engineering voor WeldInspectPro.",
+    "en": "Payment, Renewal, Cancellation and Refunds. The Dutch text, version 2026-12-03.1, from CWS Projectmanagement & Engineering for WeldInspectPro.",
+    "de": "Zahlung, Verlängerung, Kündigung und Erstattungen. Der niederländische Text, Version 2026-12-03.1, von CWS Projectmanagement & Engineering für WeldInspectPro."
+  },
+  "2421": {
+    "nl": "Dienstverlening, ondersteuning en veiligheidsinformatie | WeldInspect Pro",
+    "en": "Service, Support and Safety Information | WeldInspect Pro",
+    "de": "Dienstleistung, Support und Sicherheitsinformationen | WeldInspect Pro"
+  },
+  "2422": {
+    "nl": "Dienstverlening, ondersteuning en veiligheidsinformatie. De Nederlandse tekst, versie 2026-12-03.1, van CWS Projectmanagement & Engineering voor WeldInspectPro.",
+    "en": "Service, Support and Safety Information. The Dutch text, version 2026-12-03.1, from CWS Projectmanagement & Engineering for WeldInspectPro.",
+    "de": "Dienstleistung, Support und Sicherheitsinformationen. Der niederländische Text, Version 2026-12-03.1, von CWS Projectmanagement & Engineering für WeldInspectPro."
+  },
+  "2423": {
+    "nl": "Cookies en browseropslag WeldInspectPro | WeldInspect Pro",
+    "en": "Cookies and Browser Storage for WeldInspectPro | WeldInspect Pro",
+    "de": "Cookies und Browserspeicherung für WeldInspectPro | WeldInspect Pro"
+  },
+  "2424": {
+    "nl": "Cookies en browseropslag WeldInspectPro. De Nederlandse tekst, versie 2026-12-03.1, van CWS Projectmanagement & Engineering voor WeldInspectPro.",
+    "en": "Cookies and Browser Storage for WeldInspectPro. The Dutch text, version 2026-12-03.1, from CWS Projectmanagement & Engineering for WeldInspectPro.",
+    "de": "Cookies und Browserspeicherung für WeldInspectPro. Der niederländische Text, Version 2026-12-03.1, von CWS Projectmanagement & Engineering für WeldInspectPro."
+  },
+  "2425": {
+    "nl": "Subverwerkers en overige ontvangers | WeldInspect Pro",
+    "en": "Subprocessors and Other Recipients | WeldInspect Pro",
+    "de": "Unterauftragsverarbeiter und weitere Empfänger | WeldInspect Pro"
+  },
+  "2426": {
+    "nl": "Subverwerkers en overige ontvangers. De Nederlandse tekst, versie 2026-12-03.1, van CWS Projectmanagement & Engineering voor WeldInspectPro.",
+    "en": "Subprocessors and Other Recipients. The Dutch text, version 2026-12-03.1, from CWS Projectmanagement & Engineering for WeldInspectPro.",
+    "de": "Unterauftragsverarbeiter und weitere Empfänger. Der niederländische Text, Version 2026-12-03.1, von CWS Projectmanagement & Engineering für WeldInspectPro."
+  },
+  "2427": {
+    "nl": "Uw privacykeuze wijzigen",
+    "en": "Change your privacy choice",
+    "de": "Ihre Datenschutzauswahl ändern"
+  },
+  "2428": {
+    "nl": "Optionele analyse staat uit totdat u toestemt.",
+    "en": "Optional analytics remain disabled until you consent.",
+    "de": "Optionale Analysen bleiben deaktiviert, bis Sie einwilligen."
+  },
+  "2429": {
+    "nl": "JavaScript is uitgeschakeld. De website verstuurt dan geen optionele analyse. U kunt bestaande keuzes ook wissen via de sitegegevens in uw browser.",
+    "en": "JavaScript is disabled. The website therefore sends no optional analytics. You can also clear existing choices through your browser’s site data.",
+    "de": "JavaScript ist deaktiviert. Die Website sendet daher keine optionalen Analysedaten. Bestehende Einstellungen können Sie auch über die Websitedaten Ihres Browsers löschen."
+  },
+  "2430": {
+    "nl": "Naar inhoud",
+    "en": "Skip to content",
+    "de": "Zum Inhalt"
+  }
+}

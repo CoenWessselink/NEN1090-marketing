@@ -4,7 +4,9 @@
   const APP_LOGIN_URL = 'https://app.weldinspectpro.com/login';
   const TRIAL_ENDPOINT = '/api/v1/onboarding/trial-signup';
   const isDutch = () => document.documentElement.lang.toLowerCase().startsWith('nl');
-  const text = (nl, en) => isDutch() ? nl : en;
+  const text = (nl, en, de) => window.WIPLanguage?.say(nl, en, de) || (isDutch() ? nl : en);
+  const label = (element, value) => window.WIPLanguage ? window.WIPLanguage.bindText(element, value) : element && (element.textContent = typeof value === 'function' ? value() : value);
+  const languageUrl = value => window.WIPLanguage?.url(value) || value;
   const consentCookie = 'wip_privacy_choice';
   const productionDomain = location.hostname === 'weldinspectpro.com' || location.hostname.endsWith('.weldinspectpro.com');
   function privacyChoice() {
@@ -33,7 +35,7 @@
   }
   function updatePrivacyControls() {
     const choice = privacyChoice();
-    document.querySelectorAll('[data-privacy-state]').forEach(node => { node.textContent = choice === 'accept' ? text('Optionele analyse staat aan. U kunt uw toestemming hieronder intrekken.', 'Optional analytics are enabled. You can withdraw permission below.') : text('Optionele analyse staat uit. Noodzakelijke functies blijven beschikbaar.', 'Optional analytics are disabled. Necessary functions remain available.'); });
+    document.querySelectorAll('[data-privacy-state]').forEach(node => label(node, () => privacyChoice() === 'accept' ? text('Optionele analyse staat aan. U kunt uw toestemming hieronder intrekken.', 'Optional analytics are enabled. You can withdraw permission below.', 'Optionale Analysen sind aktiviert. Sie können Ihre Einwilligung unten widerrufen.') : text('Optionele analyse staat uit. Noodzakelijke functies blijven beschikbaar.', 'Optional analytics are disabled. Necessary functions remain available.', 'Optionale Analysen sind deaktiviert. Erforderliche Funktionen bleiben verfügbar.')));
     document.querySelectorAll('[data-privacy-choice]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.privacyChoice === choice)));
     const banner = document.querySelector('[data-privacy-banner]');
     if (banner) banner.hidden = choice !== null;
@@ -43,23 +45,26 @@
     if (!document.querySelector('link[href^="/assets/css/legal.css"]')) {
       const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = '/assets/css/legal.css?v=20261203-legal'; document.head.append(style);
     }
-    const cookieUrl = '/cookies';
+    const cookieUrl = languageUrl('/cookies');
     const footer = document.querySelector('.footer .copyright, .checkout-footer nav, footer');
     if (footer && !footer.querySelector('[data-privacy-link]')) {
-      const link = document.createElement('a'); link.href = cookieUrl; link.dataset.privacyLink = ''; link.textContent = text('Cookievoorkeuren', 'Cookie preferences'); footer.append(link);
+      const link = document.createElement('a'); link.href = cookieUrl; link.dataset.privacyLink = ''; label(link, () => text('Cookievoorkeuren', 'Cookie preferences', 'Cookie-Einstellungen')); footer.append(link);
     }
     if (!document.querySelector('[data-privacy-controls]') && privacyChoice() === null) {
       const banner = document.createElement('section'); banner.className = 'privacy-banner'; banner.dataset.privacyBanner = ''; banner.setAttribute('role', 'region'); banner.setAttribute('aria-labelledby', 'privacy-banner-title');
-      const title = document.createElement('h2'); title.id = 'privacy-banner-title'; title.textContent = text('Uw privacykeuze', 'Your privacy choice');
-      const explanation = document.createElement('p'); explanation.textContent = text('Noodzakelijke opslag houdt de website en betaling werkend. Mogen wij daarnaast uw gebruik van website en app meten om deze te verbeteren? Weigeren verandert de dienstverlening niet.', 'Necessary storage keeps the website and payment working. May we also measure website and app usage to improve them? Declining does not affect the service.');
-      const link = document.createElement('a'); link.href = cookieUrl; link.textContent = text('Uitleg en keuze wijzigen', 'Details and changing your choice'); explanation.append(document.createTextNode(' '), link);
+      const title = document.createElement('h2'); title.id = 'privacy-banner-title'; label(title, () => text('Uw privacykeuze', 'Your privacy choice', 'Ihre Datenschutzauswahl'));
+      const explanation = document.createElement('p'), explanationText = document.createElement('span'); label(explanationText, () => text('Noodzakelijke opslag houdt de website en betaling werkend. Mogen wij daarnaast uw gebruik van website en app meten om deze te verbeteren? Weigeren verandert de dienstverlening niet.', 'Necessary storage keeps the website and payment working. May we also measure website and app usage to improve them? Declining does not affect the service.', 'Erforderliche Speicherung ermöglicht die Nutzung der Website und die Zahlung. Dürfen wir zusätzlich Ihre Nutzung von Website und App messen, um diese zu verbessern? Eine Ablehnung hat keine Auswirkungen auf den Dienst.'));
+      const link = document.createElement('a'); link.href = cookieUrl; label(link, () => text('Uitleg en keuze wijzigen', 'Details and changing your choice', 'Erläuterungen und Auswahl ändern')); explanation.append(explanationText, document.createTextNode(' '), link);
       const actions = document.createElement('div'); actions.className = 'privacy-banner-actions';
       for (const choice of ['reject', 'accept']) {
-        const button = document.createElement('button'); button.type = 'button'; button.dataset.privacyChoice = choice; button.textContent = choice === 'reject' ? text('Optionele analyse weigeren', 'Decline optional analytics') : text('Optionele analyse toestaan', 'Allow optional analytics'); actions.append(button);
+        const button = document.createElement('button'); button.type = 'button'; button.dataset.privacyChoice = choice; label(button, () => choice === 'reject' ? text('Optionele analyse weigeren', 'Decline optional analytics', 'Optionale Analysen ablehnen') : text('Optionele analyse toestaan', 'Allow optional analytics', 'Optionale Analysen zulassen')); actions.append(button);
       }
       banner.append(title, explanation, actions); document.body.append(banner);
     }
-    document.querySelectorAll('[data-privacy-choice]').forEach(button => button.addEventListener('click', () => setPrivacyChoice(button.dataset.privacyChoice)));
+    document.querySelectorAll('[data-privacy-choice]').forEach(button => {
+      label(button, () => button.dataset.privacyChoice === 'reject' ? text('Optionele analyse weigeren', 'Decline optional analytics', 'Optionale Analysen ablehnen') : text('Optionele analyse toestaan', 'Allow optional analytics', 'Optionale Analysen zulassen'));
+      button.addEventListener('click', () => setPrivacyChoice(button.dataset.privacyChoice));
+    });
     updatePrivacyControls();
     document.addEventListener('visibilitychange', () => { if (!document.hidden) { if (privacyChoice() !== 'accept') clearOptionalIdentifiers(); updatePrivacyControls(); } });
   }
@@ -127,7 +132,7 @@
     document.querySelectorAll('.desktop-nav a,.mobile-menu>a').forEach((link) => {
       if (normalise(new URL(link.href).pathname) === path) link.setAttribute('aria-current', 'page');
     });
-    document.querySelectorAll('a[href*="nen-1090-app.pages.dev/login"]').forEach((link) => { link.href = APP_LOGIN_URL; });
+    document.querySelectorAll('a[href*="nen-1090-app.pages.dev/login"]').forEach((link) => { link.href = languageUrl(APP_LOGIN_URL); });
   }
 
   function bindProductTabs() {
@@ -185,11 +190,11 @@
         const heading = document.createElement('div'); heading.className = 'image-dialog-heading';
         const title = document.createElement('h2'); title.id = 'image-dialog-title';
         const close = document.createElement('button'); close.type = 'button'; close.className = 'image-dialog-close'; close.autofocus = true;
-        close.textContent = text('Sluiten', 'Close'); close.addEventListener('click', () => dialog.close());
+        label(close, text('Sluiten', 'Close')); close.addEventListener('click', () => dialog.close());
         heading.append(title, close);
         const image = document.createElement('img');
         const caption = document.createElement('p'); caption.className = 'image-dialog-caption';
-        caption.textContent = text('Productvoorbeeld uit de demo-omgeving. Druk op Escape om te sluiten.', 'Product example from the demo environment. Press Escape to close.');
+        label(caption, text('Productvoorbeeld uit de demo-omgeving. Druk op Escape om te sluiten.', 'Product example from the demo environment. Press Escape to close.'));
         dialog.append(heading, image, caption); document.body.append(dialog);
         dialog.addEventListener('close', () => { if (trigger?.isConnected) trigger.focus(); });
         dialog.addEventListener('click', (click) => {
@@ -217,7 +222,7 @@
     if (company.length < 2 || contact.length < 2 || !email) throw new Error(text('Vul uw bedrijfsnaam, contactpersoon en e-mailadres volledig in.', 'Enter your company name, contact person and email address.'));
     const standard = String(data.get('standard') || '').trim();
     const message = String(data.get('message') || '').trim();
-    return { company_name: company, contact_name: contact, email, seat_count: seats, notes: [standard ? `Evaluation focus: ${standard}` : '', message].filter(Boolean).join('\n') };
+    return { company_name: company, contact_name: contact, email, seat_count: seats, language: window.WIPLanguage?.get() || document.documentElement.lang.slice(0, 2), notes: [standard ? `Evaluation focus: ${standard}` : '', message].filter(Boolean).join('\n') };
   }
 
   function setFormStatus(form, state, message, login = false) {
@@ -225,11 +230,12 @@
     const error = form.querySelector('.error-box');
     for (const [box, active] of [[success, state === 'success'], [error, state === 'error']]) {
       if (!box) continue;
-      box.style.display = active ? 'block' : 'none'; box.textContent = active ? message : '';
+      box.style.display = active ? 'block' : 'none'; label(box, '');
+      if (active && message) { const content = document.createElement('span'); label(content, message); box.append(content); }
     }
     if (state === 'error' && error) {
       if (login) {
-        const link = document.createElement('a'); link.href = APP_LOGIN_URL; link.textContent = text('Ga naar inloggen', 'Go to login');
+        const link = document.createElement('a'); link.href = languageUrl(APP_LOGIN_URL); label(link, text('Ga naar inloggen', 'Go to login'));
         error.append(document.createTextNode(' '), link);
       }
       error.focus();
@@ -259,7 +265,7 @@
         let timeout;
         form.dataset.submitting = 'true'; form.setAttribute('aria-busy', 'true');
         setFormStatus(form, 'idle', '');
-        if (submit) { submit.disabled = true; submit.textContent = text('Aanvraag versturen…', 'Sending request…'); }
+        if (submit) { submit.disabled = true; label(submit, text('Aanvraag versturen…', 'Sending request…')); }
         try {
           const payload = trialPayload(form);
           const controller = new AbortController();
@@ -280,13 +286,18 @@
           setFormStatus(form, 'error', message && error?.name !== 'TypeError' ? message : trialError(null, 0).message);
         } finally {
           clearTimeout(timeout); form.dataset.submitting = 'false'; form.removeAttribute('aria-busy');
-          if (submit) { submit.disabled = false; submit.textContent = original; }
+          if (submit) { submit.disabled = false; label(submit, original); }
         }
       });
     });
   }
 
   const initialise = () => { bindPrivacyChoices(); bindMobileMenu(); markActiveNavigation(); bindProductTabs(); bindImagePreview(); bindTrialForms(); };
+  window.addEventListener('wip:languagechange', () => {
+    updatePrivacyControls();
+    const menu = document.querySelector('.menu-button');
+    if (menu) menu.setAttribute('aria-label', menu.getAttribute('aria-expanded') === 'true' ? text('Menu sluiten', 'Close menu') : text('Menu openen', 'Open menu'));
+  });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initialise, { once: true });
   else initialise();
   window.addEventListener('load', () => track('page_view', { path: location.pathname }), { once: true });
