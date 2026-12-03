@@ -72,6 +72,35 @@ function receipt(status = 'open', overrides = {}) {
     await page.locator('[name=legal_name]').fill('Fixture Company'); await page.locator('[name=street]').fill('Teststraat');
     await page.locator('[name=house_number]').fill('1'); await page.locator('[name=postal_code]').fill('1000AA'); await page.locator('[name=city]').fill('Teststad');
   }
+  for (const [selected, expected] of [['de', 'de'], ['en', 'en'], ['', 'nl']]) {
+    await run(`selected language ${selected || 'default NL'} reaches checkout and the next retry`, async ({ page, handle, requests }) => {
+      handle(async url => {
+        if (url.pathname.endsWith('/public-checkout')) return { json: receipt() };
+        if (url.pathname.endsWith('/retry')) return { json: receipt('open', { payment_id: secondId, checkout_token: secondToken }) };
+        if (url.pathname.includes('/public-payment-status/')) return { json: receipt('failed') };
+        return { json: quote() };
+      });
+      const languageQuery = selected ? `&lang=${selected}` : '';
+      await page.goto(`${origin}/nl/checkout?cycle=monthly${languageQuery}`);
+      await page.waitForFunction(() => !document.querySelector('[data-checkout-fields]').disabled);
+      await fill(page);
+      for (const name of ['accepted_business_order', 'accepted_terms', 'accepted_direct_debit']) await page.locator(`[name=${name}]`).check();
+      await page.locator('[type=submit]').click(); await page.waitForURL(/www\.mollie\.com/);
+      const initial = requests.find(request => request.path.endsWith('/public-checkout'));
+      assert.equal(initial.body.language, expected);
+      assert.equal(initial.body.accepted_legal_version, legal.version);
+      await page.goto(`${origin}/nl/checkout?payment_id=${id}${languageQuery}`);
+      await page.getByRole('button', { name: 'Betaling opnieuw starten' }).waitFor();
+      for (const name of ['retry_accepted_business_order', 'retry_accepted_terms', 'retry_accepted_recurring_payment']) await page.locator(`[name=${name}]`).check();
+      await page.getByRole('button', { name: 'Betaling opnieuw starten' }).click(); await page.waitForURL(/www\.mollie\.com/);
+      const retry = requests.find(request => request.path.endsWith('/retry'));
+      assert.equal(retry.body.language, expected);
+      assert.equal(retry.body.accepted_legal_version, legal.version);
+      assert.equal(retry.body.accepted_legal_digest, legalDigest);
+      assert.equal(retry.headers['x-checkout-token'], token);
+      assert.notEqual(retry.body.request_key, initial.body.request_key);
+    });
+  }
   await run('existing-account checkout preserves the selected subscription and language through login', async ({ page, handle, requests }) => {
     handle(async (url) => url.pathname.endsWith('/public-checkout')
       ? { status: 409, json: { detail: { code: 'ACCOUNT_EXISTS_SIGN_IN' } } }
@@ -192,12 +221,15 @@ function receipt(status = 'open', overrides = {}) {
       }
       return { json: receipt() };
     });
-    await page.goto(`${origin}/nl/checkout?cycle=monthly`); await page.waitForFunction(() => !document.querySelector('[data-checkout-fields]').disabled);
+    await page.goto(`${origin}/nl/checkout?cycle=monthly&lang=en`); await page.waitForFunction(() => !document.querySelector('[data-checkout-fields]').disabled);
     await fill(page); await page.locator('[name=accepted_business_order]').check(); await page.locator('[name=accepted_terms]').check(); await page.locator('[name=accepted_direct_debit]').check(); await page.locator('[type=submit]').click();
     await page.getByRole('button', { name: 'Dezelfde aanvraag hervatten' }).click();
-    await page.waitForURL(new RegExp(`payment_id=${id}`)); await page.getByRole('button', { name: 'Dezelfde aanvraag hervatten' }).click();
+    await page.waitForURL(new RegExp(`payment_id=${id}`));
+    assert.equal(new URL(page.url()).searchParams.get('lang'), 'en', 'Saved recovery URL retains the selected language across a reload');
+    await page.getByRole('button', { name: 'Dezelfde aanvraag hervatten' }).click();
     await page.waitForURL(/www\.mollie\.com/);
     const posts = requests.filter(r => r.path.endsWith('/public-checkout')); assert.equal(posts.length, 3); assert.deepEqual(posts[0].body, posts[1].body); assert.deepEqual(posts[1].body, posts[2].body);
+    assert.equal(posts[0].body.language, 'en');
   });
   await run('provider redirect whitelist blocks a malicious URL', async ({ page, handle, external }) => {
     handle(async url => ({ json: url.pathname.endsWith('/public-quote') ? quote() : receipt('open', { checkout_url: 'https://www.mollie.com.evil.invalid/collect' }) }));
@@ -235,13 +267,14 @@ function receipt(status = 'open', overrides = {}) {
       if (url.pathname.endsWith('/retry')) return ++retries === 1 ? { abort: true } : { json: receipt('open', { payment_id: secondId, checkout_token: secondToken }) };
       return { json: receipt('canceled') };
     });
-    await page.goto(`${origin}/nl/checkout?payment_id=${id}`); await page.getByRole('button', { name: 'Betaling opnieuw starten' }).waitFor();
+    await page.goto(`${origin}/nl/checkout?payment_id=${id}&lang=de`); await page.getByRole('button', { name: 'Betaling opnieuw starten' }).waitFor();
     await page.locator('[name=retry_accepted_business_order]').check(); await page.locator('[name=retry_accepted_terms]').check(); await page.locator('[name=retry_accepted_recurring_payment]').check(); await page.getByRole('button', { name: 'Betaling opnieuw starten' }).click();
     await page.getByRole('button', { name: 'Betaalstatus controleren' }).click();
     await page.getByText('De ontvangst van uw betaalverzoek is nog niet bevestigd. Hervat dezelfde aanvraag; start geen tweede betaling.').waitFor();
     assert.equal(await page.getByRole('button', { name: 'Betaling opnieuw starten' }).count(), 0);
     await page.getByRole('button', { name: 'Dezelfde aanvraag hervatten' }).click(); await page.waitForURL(/www\.mollie\.com/);
     const retryRequests = requests.filter(r => r.path.endsWith('/retry')); assert.equal(retryRequests.length, 2); assert.deepEqual(retryRequests[0].body, retryRequests[1].body);
+    assert.equal(retryRequests[0].body.language, 'de');
   });
   await run('restored checkout refreshes its existing receipt without creating another payment', async ({ page, context, handle, requests }) => {
     await context.addInitScript(({ id, token }) => sessionStorage.setItem(`wip:checkout:${id}`, token), { id, token });
