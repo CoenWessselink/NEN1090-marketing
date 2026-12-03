@@ -72,6 +72,90 @@ function receipt(status = 'open', overrides = {}) {
     await page.locator('[name=legal_name]').fill('Fixture Company'); await page.locator('[name=street]').fill('Teststraat');
     await page.locator('[name=house_number]').fill('1'); await page.locator('[name=postal_code]').fill('1000AA'); await page.locator('[name=city]').fill('Teststad');
   }
+  async function assertSelection(page, seats, cycle, language) {
+    await page.waitForFunction(({ seats, cycle }) => !document.querySelector('[data-checkout-fields]').disabled && document.querySelector('[name=seats]').value === String(seats) && document.querySelector('[name=billing_cycle]').value === cycle, { seats, cycle });
+    const url = new URL(page.url());
+    assert.deepEqual(url.searchParams.getAll('seats'), [String(seats)]);
+    assert.deepEqual(url.searchParams.getAll('cycle'), [cycle]);
+    assert.equal(url.searchParams.get('lang'), language);
+    assert.equal(await page.locator('html').getAttribute('lang'), language);
+    assert.equal(await page.locator(`[data-plan="${cycle}"]`).getAttribute('aria-pressed'), 'true');
+    const amount = new Intl.NumberFormat({ nl: 'nl-NL', de: 'de-DE', en: 'en-GB' }[language], { style: 'currency', currency: 'EUR' }).format(quote(seats, cycle).total_cents / 100);
+    const normalise = value => String(value).replace(/\s+/g, ' ').trim();
+    for (const displayed of await page.locator('[data-price-total]').allTextContents()) assert.equal(normalise(displayed), normalise(amount));
+    const login = new URL(await page.locator('.checkout-login').getAttribute('href'));
+    const next = new URL(login.searchParams.get('next'), login.origin);
+    assert.equal(next.pathname, '/billing');
+    assert.equal(next.searchParams.get('seats'), String(seats));
+    assert.equal(next.searchParams.get('billing_cycle'), cycle);
+    assert.equal(next.searchParams.get('lang'), language);
+  }
+  for (const [language, pricing, switched] of [['nl', '/nl/prijzen', 'de'], ['de', '/de/pricing', 'en'], ['en', '/pricing', 'nl']]) {
+    await run(`checkout selection survives language, reload and browser back from ${language}`, async ({ page, requests }) => {
+      await page.goto(`${origin}${pricing}?lang=${language}`);
+      await page.locator('a[href*="cycle=monthly"]').first().click();
+      await assertSelection(page, 1, 'monthly', language);
+      const historyLength = await page.evaluate(() => {
+        const url = new URL(location.href);
+        url.searchParams.set('utm_source', 'continuity-fixture');
+        url.hash = 'subscription';
+        history.replaceState({ continuity: 'preserve' }, '', url.href);
+        return history.length;
+      });
+      await page.locator('[name=first_name]').fill('Fixture');
+      await page.locator('[data-seat-3]').click();
+      await assertSelection(page, 3, 'monthly', language);
+      await page.locator('[data-plan="yearly"]').click();
+      await assertSelection(page, 3, 'yearly', language);
+      const quoteCount = requests.filter(request => request.path.endsWith('/public-quote')).length;
+      await page.locator('[data-wip-language]').first().selectOption(switched);
+      await assertSelection(page, 3, 'yearly', switched);
+      assert.equal(await page.locator('[name=first_name]').inputValue(), 'Fixture');
+      assert.equal(requests.filter(request => request.path.endsWith('/public-quote')).length, quoteCount, 'A language switch does not restart the quote');
+      assert.equal(await page.evaluate(() => history.length), historyLength, 'Seat and cycle choices do not create browser-back steps');
+      assert.deepEqual(await page.evaluate(() => history.state), { continuity: 'preserve' });
+      assert.equal(new URL(page.url()).searchParams.get('utm_source'), 'continuity-fixture');
+      assert.equal(new URL(page.url()).hash, '#subscription');
+      await page.reload();
+      await assertSelection(page, 3, 'yearly', switched);
+      await page.locator('.checkout-back').click();
+      await page.waitForURL(/\/(?:prijzen|pricing)(?:\?|$)/);
+      await page.goBack();
+      await assertSelection(page, 3, 'yearly', switched);
+      assert.equal(new URL(page.url()).searchParams.get('utm_source'), 'continuity-fixture');
+      assert.equal(new URL(page.url()).hash, '#subscription');
+      assert.equal(requests.some(request => request.method !== 'GET'), false);
+    });
+  }
+  await run('checkout selection normalises incoming defaults, bounds and duplicate query values', async ({ page, requests }) => {
+    for (const [query, seats, cycle] of [
+      ['', 1, 'yearly'],
+      ['cycle=weekly&seats=1001', 1000, 'yearly'],
+      ['cycle=monthly&seats=0', 1, 'monthly'],
+      ['cycle=monthly&seats=2.5', 1, 'monthly'],
+      ['cycle=yearly&cycle=monthly&seats=3&seats=5', 3, 'yearly'],
+    ]) {
+      await page.goto(`${origin}/nl/checkout?lang=nl&${query}`);
+      await assertSelection(page, seats, cycle, 'nl');
+    }
+    assert.equal(requests.some(request => request.method !== 'GET'), false);
+  });
+  await run('checkout selection restores the previous confirmed choice after a quote failure', async ({ page, handle, requests }) => {
+    handle(async url => Number(url.searchParams.get('seats')) === 3
+      ? { status: 503, json: { detail: { code: 'BILLING_PRICE_UNAVAILABLE' } } }
+      : { json: quote(1, 'monthly') });
+    await page.goto(`${origin}/nl/checkout?cycle=monthly&seats=1&lang=nl`);
+    await assertSelection(page, 1, 'monthly', 'nl');
+    await page.locator('[data-seat-3]').click();
+    await page.getByRole('button', { name: 'Vorige selectie herstellen' }).waitFor();
+    assert.equal(new URL(page.url()).searchParams.get('seats'), '3');
+    assert.equal(await page.locator('[data-price-total]').first().innerText(), '—');
+    await page.getByRole('button', { name: 'Vorige selectie herstellen' }).click();
+    await assertSelection(page, 1, 'monthly', 'nl');
+    await page.reload();
+    await assertSelection(page, 1, 'monthly', 'nl');
+    assert.equal(requests.some(request => request.method !== 'GET'), false);
+  });
   for (const [selected, expected] of [['de', 'de'], ['en', 'en'], ['', 'nl']]) {
     await run(`selected language ${selected || 'default NL'} reaches checkout and the next retry`, async ({ page, handle, requests }) => {
       handle(async url => {
@@ -229,6 +313,7 @@ function receipt(status = 'open', overrides = {}) {
     await page.getByRole('button', { name: 'Resume the same request' }).click();
     await page.waitForURL(new RegExp(`payment_id=${id}`));
     assert.equal(new URL(page.url()).searchParams.get('lang'), 'en', 'Saved recovery URL retains the selected language across a reload');
+    assert.deepEqual([...new URL(page.url()).searchParams.keys()].sort(), ['lang', 'payment_id'], 'A receipt URL never receives draft selection parameters');
     await page.getByRole('button', { name: 'Resume the same request' }).click();
     await page.waitForURL(/www\.mollie\.com/);
     const posts = requests.filter(r => r.path.endsWith('/public-checkout')); assert.equal(posts.length, 3); assert.deepEqual(posts[0].body, posts[1].body); assert.deepEqual(posts[1].body, posts[2].body);
@@ -290,14 +375,23 @@ function receipt(status = 'open', overrides = {}) {
     restored = true;
     await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })));
     await page.getByText('Uw betaling is bevestigd en uw abonnement is ingericht. U kunt inloggen.').waitFor();
+    assert.deepEqual([...new URL(page.url()).searchParams.entries()], [['payment_id', id]], 'Restoring a receipt does not rewrite it as a new checkout choice');
+    await page.locator('[data-wip-language]').first().selectOption('de');
+    assert.equal(new URL(page.url()).searchParams.get('payment_id'), id);
+    assert.deepEqual([...new URL(page.url()).searchParams.keys()].sort(), ['lang', 'payment_id']);
     assert.equal(requests.filter(r => r.path.endsWith('/refresh')).length, 2);
     assert.equal(requests.some(r => r.path.endsWith('/public-checkout') || r.path.endsWith('/retry')), false);
     assert.equal(requests.every(r => r.headers['x-checkout-token'] === token), true);
   });
   await run('restored checkout renews its quote while preserving entered details and resetting consent', async ({ page, requests }) => {
-    await page.goto(`${origin}/nl/checkout?cycle=monthly`);
-    await page.waitForFunction(() => !document.querySelector('[data-checkout-fields]').disabled);
+    await page.goto(`${origin}/nl/checkout?cycle=monthly&lang=nl`);
+    await assertSelection(page, 1, 'monthly', 'nl');
+    await page.locator('[data-seat-3]').click();
+    await assertSelection(page, 3, 'monthly', 'nl');
+    await page.locator('[data-plan="yearly"]').click();
+    await assertSelection(page, 3, 'yearly', 'nl');
     await fill(page); await page.locator('[name=accepted_business_order]').check(); await page.locator('[name=accepted_terms]').check(); await page.locator('[name=accepted_direct_debit]').check();
+    const quotesBeforeRestore = requests.filter(r => r.path.endsWith('/public-quote')).length;
     await page.evaluate(() => {
       window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true }));
       window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
@@ -306,7 +400,8 @@ function receipt(status = 'open', overrides = {}) {
     assert.equal(await page.locator('[name=email]').inputValue(), 'buyer@example.invalid');
     assert.equal(await page.locator('[name=password]').inputValue(), 'OnlyFixture9!Alpha');
     assert.equal(await page.locator('[name=accepted_direct_debit]').isChecked(), false);
-    assert.equal(requests.filter(r => r.path.endsWith('/public-quote')).length, 2);
+    await assertSelection(page, 3, 'yearly', 'nl');
+    assert.equal(requests.filter(r => r.path.endsWith('/public-quote')).length, quotesBeforeRestore + 1);
     assert.equal(requests.some(r => r.method === 'POST'), false);
   });
   await run('restored checkout retains an interrupted request and only resumes on explicit action', async ({ page, handle, requests }) => {
