@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "app": "WeldInspectPro",
+  "createdOn": "2026-12-03",
+  "photography": [
+    {
+      "id": "welding-workshop",
+      "kind": "genuine-stock-photography",
+      "provider": "Pexels",
+      "photoId": 11624248,
+      "author": "Rik Schots",
+      "sourceUrl": "https://www.pexels.com/photo/photo-of-a-person-welding-11624248/",
+      "downloadUrl": "https://images.pexels.com/photos/11624248/pexels-photo-11624248.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "commercialUseGuidanceUrl": "https://help.pexels.com/hc/en-us/articles/360042295214-Can-I-use-the-photos-and-videos-for-a-commercial-project",
+      "retrievedOn": "2026-12-03",
+      "altNl": "Lasser met beschermingsmiddelen aan het werk in een werkplaats.",
+      "altEn": "Welder wearing protective equipment at work in a workshop.",
+      "usage": "Illustrative industry photography. Do not identify these people or sites as customers, employees, users or owned projects, and do not imply endorsement.",
+      "derivatives": [
+        {
+          "path": "photos/welding-workshop.webp",
+          "bytes": 85976,
+          "sha256": "950fbbf3045704c0923b384c3ec7148889466b75f81d77eb1992103e1c2b62b0",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "path": "photos/welding-workshop-800.webp",
+          "bytes": 29644,
+          "sha256": "69c6fdfbb469a8e98c21a7856a5ba5f61641d2a051ba3d13e75250b03c06a83a",
+          "width": 800,
+          "height": 533
+        }
+      ]
+    },
+    {
+      "id": "welding-inspection",
+      "kind": "genuine-stock-photography",
+      "provider": "Pexels",
+      "photoId": 8853473,
+      "author": "Los Muertos Crew",
+      "sourceUrl": "https://www.pexels.com/photo/selective-focus-of-maintenance-man-measuring-purlins-8853473/",
+      "downloadUrl": "https://images.pexels.com/photos/8853473/pexels-photo-8853473.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "commercialUseGuidanceUrl": "https://help.pexels.com/hc/en-us/articles/360042295214-Can-I-use-the-photos-and-videos-for-a-commercial-project",
+      "retrievedOn": "2026-12-03",
+      "altNl": "Medewerker in veiligheidsvest meet een metalen frame.",
+      "altEn": "Worker in a safety vest measuring a metal frame.",
+      "usage": "Illustrative industry photography. Do not identify these people or sites as customers, employees, users or owned projects, and do not imply endorsement.",
+      "derivatives": [
+        {
+          "path": "photos/welding-inspection.webp",
+          "bytes": 73758,
+          "sha256": "cb20edcb9813942f15f3fa2eee17b7ea2b5d4d40901471ea69ba72ee47ab3232",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "path": "photos/welding-inspection-800.webp",
+          "bytes": 31282,
+          "sha256": "0f89fc7e419a2285f870ebde10b864224a47cc0bbdc82085cf9fd001e8a9264c",
+          "width": 800,
+          "height": 534
+        }
+      ],
+      "subjectClarification": "Measuring a metal frame; this image is not evidence of a weld inspection."
+    },
+    {
+      "id": "welding-project",
+      "kind": "genuine-stock-photography",
+      "provider": "Pexels",
+      "photoId": 3970339,
+      "author": "Nishant Aneja",
+      "sourceUrl": "https://www.pexels.com/photo/man-welding-3970339/",
+      "downloadUrl": "https://images.pexels.com/photos/3970339/pexels-photo-3970339.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "commercialUseGuidanceUrl": "https://help.pexels.com/hc/en-us/articles/360042295214-Can-I-use-the-photos-and-videos-for-a-commercial-project",
+      "retrievedOn": "2026-12-03",
+      "altNl": "Lasser bewerkt een metalen buis in de werkplaats.",
+      "altEn": "Welder working on a metal pipe in a workshop.",
+      "usage": "Illustrative industry photography. Do not identify these people or sites as customers, employees, users or owned projects, and do not imply endorsement.",
+      "derivatives": [
+        {
+          "path": "photos/welding-project.webp",
+          "bytes": 126656,
+          "sha256": "803a4ebb59ede5ba588ebeb06405b21a5e355e729cdff6861ca0fde3a9a5359f",
+          "width": 1500,
+          "height": 1200
+        },
+        {
+          "path": "photos/welding-project-800.webp",
+          "bytes": 28586,
+          "sha256": "e1344e67ef11d294f8e2d237fd3bb33f874cf264b72d6c7fb353f5521cf761aa",
+          "width": 800,
+          "height": 640
+        }
+      ]
+    }
+  ],
+  "video": {
+    "path": "product-demo.mp4",
+    "bytes": 4331440,
+    "sha256": "ca12eb7923fb4a96db2c5e4a5348f40b166d533ddb61da420064992d36aece1a",
+    "durationSeconds": 40.0,
+    "content": "Branded 40-second montage of genuine industry photographs and actual captured app screens with demo/test data. Gentle camera motion; no simulated product interaction.",
+    "audio": {
+      "provenance": "Original instrumental composition generated for this project. No third-party samples or music, no voice-over, no voice imitation.",
+      "composition": "Original layered synth chords, plucked motif, bass and restrained percussion; distinct CWS and WeldInspectPro variations.",
+      "sourcePcmSha256": "23d630c1b3b2f3a6428ceded4696e1e2c4fd38cfb5957961dd9c70d513d17daa",
+      "targetLoudnessLufs": -18,
+      "targetTruePeakDbtp": -1.5,
+      "measuredIntegratedLoudnessLufs": -17.6,
+      "measuredTruePeakDbfs": -1.6
+    },
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration": "40.000000"
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "40.000000"
+      }
+    ],
+    "captions": {
+      "path": "product-demo.vtt",
+      "bytes": 726,
+      "sha256": "9103e03ce8b18cd44704d92d801acc66937a5d7eaae7658211c16f723bf9fa6f"
+    },
+    "poster": {
+      "path": "product-demo-poster.webp",
+      "bytes": 82824,
+      "sha256": "5be374cfe72111d7123e222fd8d5219439afd85743f6fc4010ff8aefe7f9501b",
+      "width": 1600,
+      "height": 900
+    },
+    "generatorSha256": "e198a8d740409c718071c6c973f25a46811040bdcc843769f299772032a2f56c",
+    "soundGeneratorSha256": "099584ac9604b5ff45d7bc1919a63841cc1683c5770448898ba5054a85ebd7b3",
+    "sourceScreenCaptures": [
+      {
+        "sourceName": "r01-dashboard-demo.png",
+        "sha256": "6d001e9025892a95cdae64562ab4ed5194f0d5086a60f38f0528f24e6e9e268f",
+        "width": 1440,
+        "height": 960,
+        "data": "Demo or test data; current captured app UI, not invented interface artwork."
+      },
+      {
+        "sourceName": "r01-projects-demo.png",
+        "sha256": "c296cbaa38d7a62b90a21e8f7e183a99e7ab29d8b35a2f0b08e934cdeca21861",
+        "width": 1440,
+        "height": 960,
+        "data": "Demo or test data; current captured app UI, not invented interface artwork."
+      },
+      {
+        "sourceName": "inspection.png",
+        "sha256": "54e1d8e788ff612d983063812fae7b33c664fb68942d4e883f61056c9ae1de53",
+        "width": 441,
+        "height": 954,
+        "data": "Demo or test data; current captured app UI, not invented interface artwork."
+      },
+      {
+        "sourceName": "ce-review.png",
+        "sha256": "55f49ff9531115b3d8501e40e01ebf173ec426d57244f5746111874afa760316",
+        "width": 441,
+        "height": 954,
+        "data": "Demo or test data; current captured app UI, not invented interface artwork."
+      }
+    ],
+    "englishCaptions": {
+      "path": "product-demo-en.vtt",
+      "bytes": 608,
+      "sha256": "23b4fcfb8c3bc487726e9c0571f15b59c6225606a8ff25713fc83bbd79d33d17"
+    }
+  },
+  "paymentIcons": [
+    {
+      "path": "payments/ideal.svg",
+      "bytes": 6179,
+      "sha256": "91956881649391a8bff8a5d396f6723a632bb8d908e3d33843f0feb2d769becc",
+      "methodId": "ideal",
+      "sourceUrl": "https://mollie.com/external/icons/payment-methods/ideal.svg",
+      "retrievedOn": "2026-12-03",
+      "retrievalStatus": 200,
+      "usage": "Official unmodified method icon. Render only where appropriate for methods returned by the payment API. An included asset does not mean the method is enabled for this merchant."
+    },
+    {
+      "path": "payments/directdebit.svg",
+      "bytes": 4598,
+      "sha256": "979abeb13c9b660b1778e718a994b8a5f50820b1919f6d96c2fe5d9670054d2e",
+      "methodId": "directdebit",
+      "sourceUrl": "https://mollie.com/external/icons/payment-methods/directdebit.svg",
+      "retrievedOn": "2026-12-03",
+      "retrievalStatus": 200,
+      "usage": "Official unmodified method icon. Render only where appropriate for methods returned by the payment API. An included asset does not mean the method is enabled for this merchant."
+    },
+    {
+      "path": "payments/creditcard.svg",
+      "bytes": 4077,
+      "sha256": "543c48dea3c80835602f9af0815fe90ec62c6a78b95e1656998f4716061131ad",
+      "methodId": "creditcard",
+      "sourceUrl": "https://mollie.com/external/icons/payment-methods/creditcard.svg",
+      "retrievedOn": "2026-12-03",
+      "retrievalStatus": 200,
+      "usage": "Official unmodified method icon. Render only where appropriate for methods returned by the payment API. An included asset does not mean the method is enabled for this merchant."
+    },
+    {
+      "path": "payments/paypal.svg",
+      "bytes": 2054,
+      "sha256": "60d42f5f61b67440706f3039386e532c5579d26eda4b8b1c20b2729d054d2eae",
+      "methodId": "paypal",
+      "sourceUrl": "https://mollie.com/external/icons/payment-methods/paypal.svg",
+      "retrievedOn": "2026-12-03",
+      "retrievalStatus": 200,
+      "usage": "Official unmodified method icon. Render only where appropriate for methods returned by the payment API. An included asset does not mean the method is enabled for this merchant."
+    },
+    {
+      "path": "payments/wero.svg",
+      "bytes": 3595,
+      "sha256": "3a1a56448dfb37278fdd87a5c31c81344fd760593d36a29ce5126aa0b5f23284",
+      "methodId": "wero",
+      "sourceUrl": "https://mollie.com/external/icons/payment-methods/wero.svg",
+      "retrievedOn": "2026-12-03",
+      "retrievalStatus": 200,
+      "usage": "Official unmodified method icon. Render only where appropriate for methods returned by the payment API. An included asset does not mean the method is enabled for this merchant."
+    }
+  ],
+  "verification": {
+    "photographs": "All six selected source photos visually inspected; subjects and framing checked.",
+    "icons": "All five retrieved SVGs visually inspected and checked for script, event handlers and external embedded resources.",
+    "storyboard": "All six scene compositions per app visually inspected.",
+    "deliveryScope": "Media assets only. Merchant method activation and production/browser checks are separate.",
+    "finalEncodedFrames": "Visually inspected six frames from the encoded MP4, at 3, 9, 15, 23, 30.5 and 37.5 seconds; checked layout, real screenshots, retained demo context and photo subjects.",
+    "mediaDecode": "FFmpeg decoded the complete 40-second MP4 without errors; H.264 video and AAC stereo audio both report 40.000 seconds."
+  }
+}
