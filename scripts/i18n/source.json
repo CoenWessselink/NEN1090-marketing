@@ -32382,5 +32382,200 @@
       "subprocessors.html"
     ],
     "protected": false
+  },
+  {
+    "id": 2431,
+    "key": "Interactieve demo | WeldInspect Pro",
+    "en": "Interactive Demo | WeldInspect Pro",
+    "nl": "Interactieve demo | WeldInspect Pro",
+    "de": "Interaktive Demo | WeldInspect Pro",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2432,
+    "key": "Probeer WeldInspect Pro zelf.",
+    "en": "Try WeldInspect Pro yourself.",
+    "nl": "Probeer WeldInspect Pro zelf.",
+    "de": "Probieren Sie WeldInspect Pro selbst aus.",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2433,
+    "key": "Werk van project naar rapport in vier duidelijke stappen. Kies een voorbeeld, pas gegevens aan en ervaar de inspectieflow.",
+    "en": "Work from project to report in four clear steps. Choose an example, edit the details and experience the inspection workflow.",
+    "nl": "Werk van project naar rapport in vier duidelijke stappen. Kies een voorbeeld, pas gegevens aan en ervaar de inspectieflow.",
+    "de": "Arbeiten Sie in vier klaren Schritten vom Projekt bis zum Bericht. Wählen Sie ein Beispiel, ändern Sie Daten und erleben Sie den Prüfablauf.",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2434,
+    "key": "Start de interactieve demo",
+    "en": "Start the interactive demo",
+    "nl": "Start de interactieve demo",
+    "de": "Interaktive Demo starten",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2435,
+    "key": "Demo met begeleiding",
+    "en": "Guided demonstration",
+    "nl": "Demo met begeleiding",
+    "de": "Demo mit Begleitung",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2436,
+    "key": "Direct proberen, zonder account. Fictieve gegevens blijven in deze browser; rapporten zijn gemarkeerd als DEMO.",
+    "en": "Try it now, without an account. Fictional data stays in this browser; reports are marked DEMO.",
+    "nl": "Direct proberen, zonder account. Fictieve gegevens blijven in deze browser; rapporten zijn gemarkeerd als DEMO.",
+    "de": "Sofort ausprobieren, ohne Konto. Fiktive Daten bleiben in diesem Browser; Berichte sind als DEMO gekennzeichnet.",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2437,
+    "key": "Project starten",
+    "en": "Start project",
+    "nl": "Project starten",
+    "de": "Projekt starten",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2438,
+    "key": "Uitgangspunten kiezen",
+    "en": "Choose project basis",
+    "nl": "Uitgangspunten kiezen",
+    "de": "Grundlagen wählen",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2439,
+    "key": "Lassen controleren",
+    "en": "Inspect welds",
+    "nl": "Lassen controleren",
+    "de": "Schweißnähte prüfen",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2440,
+    "key": "Rapportage afronden",
+    "en": "Complete reporting",
+    "nl": "Rapportage afronden",
+    "de": "Bericht abschließen",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2441,
+    "key": "De vier stappen in de demo",
+    "en": "The four demo steps",
+    "nl": "De vier stappen in de demo",
+    "de": "Die vier Schritte in der Demo",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2442,
+    "key": "Liever samen met uw team?",
+    "en": "Prefer a demonstration with your team?",
+    "nl": "Liever samen met uw team?",
+    "de": "Lieber gemeinsam mit Ihrem Team?",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
+  },
+  {
+    "id": 2443,
+    "key": "Probeer de interactieve WeldInspect Pro-demo: project starten, uitgangspunten kiezen, lassen controleren en rapportage afronden met fictieve gegevens.",
+    "en": "Try the interactive WeldInspect Pro demo: start a project, choose the project basis, inspect welds and complete reporting with fictional data.",
+    "nl": "Probeer de interactieve WeldInspect Pro-demo: project starten, uitgangspunten kiezen, lassen controleren en rapportage afronden met fictieve gegevens.",
+    "de": "Probieren Sie die interaktive WeldInspect Pro-Demo: Projekt starten, Grundlagen wählen, Schweißnähte prüfen und Berichte mit fiktiven Daten abschließen.",
+    "sources": [
+      "demo.html",
+      "demo/index.html",
+      "nl/demo.html",
+      "nl/demo/index.html",
+      "de/demo/index.html"
+    ],
+    "protected": false
   }
 ]
