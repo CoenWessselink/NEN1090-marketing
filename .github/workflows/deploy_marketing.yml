@@ -23,11 +23,14 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: ${{ github.sha }}
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
+      - name: Preserve published legal versions
+        run: node scripts/check-legal-archive.mjs
       - name: Install locked tooling
         run: npm ci
       - name: Build and verify public files, SEO and proxy

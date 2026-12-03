@@ -37,6 +37,21 @@ await test('same-origin request forwards receipt header and preserves JSON plus 
   assert.equal(captured.init.headers.get('X-Checkout-Token'), token); assert.equal(captured.init.headers.get('X-Forwarded-Host'), 'weldinspectpro.com'); assert.equal(captured.init.headers.get('X-Internal-Secret'), null);
   assert.equal(captured.init.redirect, 'manual'); assert.match(response.headers.get('Cache-Control'), /no-store/); assert.equal(response.headers.get('X-WIP-Proxy-Target'), null);
 });
+await test('explicit analytics choice header and reject cookie survive the proxy together', async () => {
+  let captured;
+  globalThis.fetch = async (_url, init) => { captured = init; return Response.json({ ok: true, tracked: false }); };
+  const request = new Request(`${origin}/api/v1/analytics/events`, { method: 'POST', headers: { Origin: origin, 'X-WIP-Analytics-Consent': 'v1', Cookie: 'wip_privacy_choice=v1.reject', 'Content-Type': 'application/json' }, body: '{}' });
+  await onRequest(context(request, { API_BASE_URL: upstreamOrigin }, ['v1', 'analytics', 'events']));
+  assert.equal(captured.headers.get('x-wip-analytics-consent'), 'v1');
+  assert.equal(captured.headers.get('cookie'), 'wip_privacy_choice=v1.reject');
+});
+await test('legal configuration rejection remains explicit without leaking upstream diagnostics', async () => {
+  globalThis.fetch = async () => Response.json({ detail: { code: 'BILLING_LEGAL_UNAVAILABLE', message: 'Voorwaarden niet bevestigd.', manifest_path: '/private/source', secret: 'SECRET' } }, { status: 503 });
+  const response = await onRequest(context(new Request(`${origin}/api/test`)));
+  const body = await response.json();
+  assert.equal(response.status, 503); assert.equal(body.detail.code, 'BILLING_LEGAL_UNAVAILABLE');
+  assert.equal(body.detail.secret, undefined); assert.equal(body.detail.manifest_path, undefined);
+});
 await test('provider timeout preserves private recovery receipt while hiding diagnostics', async () => {
   globalThis.fetch = async () => Response.json({ detail: { code: 'PROVIDER_RESPONSE_UNCONFIRMED', message: 'Controleer dezelfde aanvraag.', payment_id: paymentId, checkout_token: token, target_url: upstreamOrigin, password: 'SECRET', stack: 'STACK' } }, { status: 502 });
   const response = await onRequest(context(new Request(`${origin}/api/test`)));

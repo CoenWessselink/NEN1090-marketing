@@ -14,6 +14,7 @@
 <meta name="robots" content="noindex,follow">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Start WeldInspect Pro veilig via Mollie | WeldInspect Pro","description":"Checkout | WeldInspect Pro voor digitale lasinspectie, traceerbaarheid en controleerbare dossieropbouw met WeldInspect Pro.","url":"https://weldinspectpro.com/nl/checkout","isPartOf":{"@type":"WebSite","name":"WeldInspect Pro","url":"https://weldinspectpro.com/"},"inLanguage":"nl"}</script>
 <link rel="stylesheet" href="/assets/css/site.css?v=20261202">
+<link rel="stylesheet" href="/assets/css/legal.css?v=20261203-legal">
 </head>
 <body class="checkout-page">
 <a class="skip-link" href="#main-content">Direct naar de inhoud</a>
@@ -66,12 +67,15 @@
         <section class="checkout-section checkout-review" id="checkout-review" data-form-stage="2">
           <div class="checkout-section-heading"><span class="section-number">04</span><div><h2 class="section-title">Controleren en betalen</h2><p>Het bedrag en de betaalperiode staan hieronder. De betaalmethode kiest u bij Mollie.</p></div></div>
           <div class="checkout-total-inline"><div><span>Vandaag te betalen</span><small>Inclusief btw · <span data-seat-label>1 gebruiker</span></small></div><strong data-price-total>—</strong></div>
-          <p class="checkout-renewal">Daarna <strong data-price-total>—</strong> per <span data-recurring-cycle>jaar</span> voor het gekozen aantal gebruikers. <span data-plan-label>Jaarlijks</span> gefactureerd volgens de <a href="/terms" target="_blank" rel="noopener">abonnementsvoorwaarden</a>.</p>
+          <p class="checkout-renewal">Daarna <strong data-price-total>—</strong> per <span data-recurring-cycle>jaar</span> voor het gekozen aantal gebruikers. <span data-plan-label>Jaarlijks</span> gefactureerd volgens de <a data-legal-terms href="/terms" target="_blank" rel="noopener">abonnementsvoorwaarden</a>.</p>
           <div data-methods-mobile-anchor></div>
+          <div class="checkout-legal-details" data-checkout-legal hidden></div>
           <div class="checkout-consent">
-            <label class="check"><input name="accepted_terms" required type="checkbox"><span>Ik ga akkoord met de <a href="/terms" rel="noopener" target="_blank">voorwaarden</a> en heb de <a href="/privacy" rel="noopener" target="_blank">privacyinformatie</a> gelezen.</span></label>
+            <label class="check"><input name="accepted_business_order" required type="checkbox"><span>Ik bestel voor beroep of bedrijf en mag deze organisatie vertegenwoordigen.</span></label>
+            <label class="check"><input name="accepted_terms" required type="checkbox"><span>Ik ga akkoord met de Nederlandse <a data-legal-terms href="/terms" rel="noopener" target="_blank">voorwaarden</a> en <a data-legal-dpa href="/dpa" rel="noopener" target="_blank">verwerkersovereenkomst</a>, versie <span data-legal-version>wordt opgehaald</span>.</span></label>
             <label class="check"><input name="accepted_direct_debit" required type="checkbox"><span>Ik geef toestemming voor de terugkerende betaling van <strong data-price-total>—</strong> per <span data-recurring-cycle>jaar</span> voor het gekozen aantal gebruikers, volgens de getoonde abonnementsvoorwaarden.</span></label>
           </div>
+          <p class="checkout-privacy-note">Lees hoe wij persoonsgegevens gebruiken in de <a data-legal-privacy href="/privacy" target="_blank" rel="noopener">privacyverklaring</a>. Dit is informatie, geen toestemming voor reclame of optionele analyse.</p>
           <div aria-live="polite" class="status-box" data-checkout-status id="checkoutStatus" role="status" tabindex="-1"></div>
           <button class="btn btn-primary checkout-pay" type="submit"><span>Veilig verder naar Mollie</span><span data-price-total>—</span><span aria-hidden="true">→</span></button>
           <p class="secure-note">Mollie verwerkt uw betaling. Na de betaalbevestiging wordt uw abonnement ingericht en kunt u inloggen.</p>
@@ -100,7 +104,7 @@
   <footer class="checkout-footer"><span>WeldInspect Pro · voor uw team</span><nav aria-label="Juridische informatie"><a href="/terms">Voorwaarden</a><a href="/privacy">Privacy</a><a href="/legal">Bedrijfsinformatie</a><a href="/nl/contact">Contact</a></nav></footer>
 </main>
 <nav class="required-links" hidden><a href="/nl/en-1090-software">EN 1090 software</a><a href="/nl/lasinspectie-software">Lasinspectie software</a><a href="/nl/ce-dossier-software">CE-dossier software</a></nav>
-<script src="/assets/js/checkout-flow.js?v=20261203-checkout-media"></script>
+<script src="/assets/js/checkout-flow.js?v=20261203-legal"></script>
 <script src="/assets/js/site.js?v=20261203"></script>
 </body>
 </html>

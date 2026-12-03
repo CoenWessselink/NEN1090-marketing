@@ -1,8 +1,8 @@
 const PUBLIC_ORIGINS = new Set(['https://weldinspectpro.com', 'https://www.weldinspectpro.com', 'https://app.weldinspectpro.com']);
-const REQUEST_HEADERS = ['accept', 'accept-language', 'authorization', 'content-type', 'cookie', 'x-wip-visitor', 'x-checkout-token', 'x-tenant', 'x-tenant-id', 'x-request-id', 'x-csrf-token', 'idempotency-key'];
+const REQUEST_HEADERS = ['accept', 'accept-language', 'authorization', 'content-type', 'cookie', 'x-wip-visitor', 'x-wip-analytics-consent', 'x-checkout-token', 'x-tenant', 'x-tenant-id', 'x-request-id', 'x-csrf-token', 'idempotency-key'];
 const CORS_HEADERS = REQUEST_HEADERS.filter((header) => !['cookie', 'accept-language'].includes(header));
 const METHODS = ['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'];
-const RECOVERABLE_ERRORS = new Set(['PROVIDER_RESPONSE_UNCONFIRMED', 'CHECKOUT_RECONCILIATION_REQUIRED', 'BILLING_PROVIDER_UNAVAILABLE', 'BILLING_PRICE_UNAVAILABLE', 'BILLING_VAT_UNAVAILABLE', 'BILLING_PLAN_UNAVAILABLE', 'BILLING_QUOTA_UNAVAILABLE', 'BILLING_SELLER_UNAVAILABLE', 'LEAD_STORAGE_UNAVAILABLE']);
+const RECOVERABLE_ERRORS = new Set(['PROVIDER_RESPONSE_UNCONFIRMED', 'CHECKOUT_RECONCILIATION_REQUIRED', 'BILLING_PROVIDER_UNAVAILABLE', 'BILLING_LEGAL_UNAVAILABLE', 'BILLING_PRICE_UNAVAILABLE', 'BILLING_VAT_UNAVAILABLE', 'BILLING_PLAN_UNAVAILABLE', 'BILLING_QUOTA_UNAVAILABLE', 'BILLING_SELLER_UNAVAILABLE', 'LEAD_STORAGE_UNAVAILABLE']);
 
 function apiBase(env = {}) {
   const value = String(env.API_BASE_URL || env.VITE_API_BASE_URL || env.WELDINSPECT_API_BASE_URL || '').trim();

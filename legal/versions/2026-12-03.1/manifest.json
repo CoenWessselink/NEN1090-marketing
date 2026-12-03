@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "version": "2026-12-03.1",
+  "effective_at": "2026-12-03",
+  "language": "nl",
+  "documents": [
+    {
+      "id": "terms",
+      "title": "Algemene voorwaarden WeldInspectPro",
+      "url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/terms.html",
+      "sha256": "795988d595e31ecd1398df38e71c13c8743e9bd9a5c55b0255718d707e298851",
+      "download_url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/terms.txt",
+      "download_sha256": "f17be626992114d182e830053a570df13cdc49ee77ddd1dd7196257c3ec48878"
+    },
+    {
+      "id": "dpa",
+      "title": "Verwerkersovereenkomst WeldInspectPro",
+      "url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/dpa.html",
+      "sha256": "837b30c447f8cd726eff7869ce2028a76961297c469450273da681e068617f2a",
+      "download_url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/dpa.txt",
+      "download_sha256": "fd56bc94eafaff53f22a703fd99d40bf2ba228738e6b0401015b400739e7f719"
+    },
+    {
+      "id": "privacy",
+      "title": "Privacyverklaring WeldInspectPro",
+      "url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/privacy.html",
+      "sha256": "8ed300278cd2271d9a642e46c953c464d878510a53261dbbf869af99a0267e7d",
+      "download_url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/privacy.txt",
+      "download_sha256": "c36debc8538241dd50a34a65d2e3c66a082a01f6aa7054be29261005dada9946"
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies en browseropslag WeldInspectPro",
+      "url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/cookies.html",
+      "sha256": "ad4466117296cbf561d9fafa54a9f80723ea61232d917ed17dd6ce130ec66af7",
+      "download_url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/cookies.txt",
+      "download_sha256": "8602e3adf7c08d357c2493d372a879cfe0e53b64260e260e4417d9eddb8cabb6"
+    },
+    {
+      "id": "service",
+      "title": "Dienstverlening, ondersteuning en veiligheidsinformatie",
+      "url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/service.html",
+      "sha256": "cb0075f979faa2a3aa8cd3720f14b32e9cea83d31fff3bee57887f37b7fe95c8",
+      "download_url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/service.txt",
+      "download_sha256": "b6f0ce90f3852695c9d47c5dfff2c68c30389caf7c64a0ba5e7b0a2c888a0999"
+    },
+    {
+      "id": "subprocessors",
+      "title": "Subverwerkers en overige ontvangers",
+      "url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/subprocessors.html",
+      "sha256": "907afae1127e1758c342848c567f8429024f2e8d57875e91b349cb6c0909e27d",
+      "download_url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/subprocessors.txt",
+      "download_sha256": "bdb6638e89f4aa67b9c3c70c265f21c50e02741994a2e4f750df1f36e6d64495"
+    }
+  ],
+  "contract_bundle": {
+    "title": "Voorwaarden, verwerkersovereenkomst en bijlagen",
+    "url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/weldinspectpro-contract-2026-12-03.1.html",
+    "sha256": "b4a7f04779d03da7177290d5ecc8c0959adfd07cffdfdc34c3ec539945d84f12",
+    "download_url": "https://weldinspectpro.com/legal/versions/2026-12-03.1/weldinspectpro-contract-2026-12-03.1.txt",
+    "download_sha256": "32e545517b593dbdfc4e14b25198a1658ef6856b073a28b99f008e852010bf21"
+  }
+}

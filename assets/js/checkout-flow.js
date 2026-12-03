@@ -192,7 +192,45 @@
     return login.href;
   }
   function eligible() {
-    return quote?.checkout_configured === true && ['live', 'test'].includes(quote.provider_mode) && (!production || quote.provider_mode === 'live');
+    return quote?.checkout_configured === true && validLegal(quote.legal) && ['live', 'test'].includes(quote.provider_mode) && (!production || quote.provider_mode === 'live');
+  }
+  const legalIds = ['terms', 'dpa', 'privacy', 'cookies', 'service', 'subprocessors'];
+  function legalUrl(raw, version, id, extension = 'html') {
+    try {
+      const url = new URL(raw);
+      return url.origin === 'https://weldinspectpro.com' && !url.username && !url.password && !url.search && !url.hash && url.pathname === `/legal/versions/${version}/${id}.${extension}` ? url.href : null;
+    } catch { return null; }
+  }
+  function validLegal(legal, requireConfigured = true) {
+    return legal && (!requireConfigured || legal.configured === true) && /^\d{4}-\d{2}-\d{2}\.\d+$/.test(legal.version || '') && /^[a-f0-9]{64}$/.test(legal.manifest_sha256 || '') && /^\d{4}-\d{2}-\d{2}$/.test(legal.effective_at || '') && Array.isArray(legal.documents) && legal.documents.length === legalIds.length && legalIds.every(id => {
+      const matches = legal.documents.filter(doc => doc?.id === id);
+      const doc = matches[0];
+      return matches.length === 1 && typeof doc.title === 'string' && doc.title.length > 0 && doc.title.length <= 180 && /^[a-f0-9]{64}$/.test(doc.sha256 || '') && legalUrl(doc.url, legal.version, id) && (!doc.download_url || (legalUrl(doc.download_url, legal.version, id, 'txt') && /^[a-f0-9]{64}$/.test(doc.download_sha256 || '')));
+    });
+  }
+  function legalEvidence(legal) {
+    return { accepted_legal_version: legal.version, accepted_legal_digest: legal.manifest_sha256 };
+  }
+  function renderLegal(legal, target) {
+    if (!target) return;
+    target.replaceChildren();
+    target.hidden = !validLegal(legal, false);
+    if (target.hidden) return;
+    const heading = document.createElement('strong'); heading.textContent = say(`Afspraken bij deze bestelling · versie ${legal.version}`, `Terms for this order · version ${legal.version}`);
+    const note = document.createElement('p'); note.textContent = say('Nederlands is de contracttaal. Open en bewaar de voorwaarden met de verwerkersovereenkomst vóór u bestelt. Privacy en cookies zijn informatie over de verwerking van gegevens.', 'The contract language is Dutch. Open and save the complete Dutch terms and data processing agreement before ordering. Privacy and cookie notices explain how data is processed.');
+    const list = document.createElement('ul');
+    for (const id of legalIds) {
+      const doc = legal.documents.find(item => item.id === id);
+      const item = document.createElement('li'); const anchor = document.createElement('a');
+      anchor.href = doc.url; anchor.textContent = doc.title; anchor.target = '_blank'; anchor.rel = 'noopener'; item.append(anchor);
+      if (doc.download_url) {
+        const download = document.createElement('a'); download.href = doc.download_url; download.textContent = say('Bewaren als tekst', 'Save text'); download.setAttribute('download', ''); item.append(document.createTextNode(' · '), download);
+      }
+      list.append(item);
+      if (['terms', 'dpa', 'privacy'].includes(id)) document.querySelectorAll(`[data-legal-${id}]`).forEach(link => { link.href = doc.url; });
+    }
+    text('[data-legal-version]', legal.version);
+    target.append(heading, note, list);
   }
   function lock() {
     if (fields) fields.disabled = busy || !eligible() || Boolean(receipt) || Boolean(attempt?.uncertain);
@@ -200,7 +238,7 @@
     form.setAttribute('aria-busy', String(busy));
   }
   function resetConsent() {
-    for (const name of ['accepted_terms', 'accepted_direct_debit']) if (field(name)) field(name).checked = false;
+    for (const name of ['accepted_terms', 'accepted_direct_debit', 'accepted_business_order']) if (field(name)) field(name).checked = false;
   }
   function validPricing(data, wantedSeats, wantedCycle) {
     const amounts = ['unit_amount_cents', 'unit_gross_cents', 'subtotal_cents', 'vat_cents', 'total_cents'];
@@ -258,6 +296,9 @@
       ACCOUNT_EXISTS_SIGN_IN: say('Dit e-mailadres heeft al een account. Log in om uw abonnement te beheren.', 'This email already has an account. Log in to manage your subscription.'),
       BILLING_QUOTE_CHANGED: say('Het bedrag is gewijzigd. Controleer de nieuwe berekening en bevestig de voorwaarden opnieuw.', 'The amount has changed. Review the new quote and confirm the terms again.'),
       BILLING_CONSENT_REQUIRED: say('Bevestig de voorwaarden en de terugkerende betaling.', 'Confirm the terms and recurring payment.'),
+      BILLING_LEGAL_ACCEPTANCE_REQUIRED: say('Bevestig de getoonde voorwaardenversie en dat u bevoegd zakelijk bestelt.', 'Confirm the displayed terms version and that you are authorised to place a business order.'),
+      BILLING_LEGAL_CHANGED: say('De voorwaardenversie is gewijzigd. Lees de nieuwe documenten en bevestig uw keuzes opnieuw.', 'The terms version has changed. Read the new documents and confirm your choices again.'),
+      BILLING_LEGAL_UNAVAILABLE: say('De voorwaarden bij deze bestelling kunnen nog niet worden bevestigd. Er is geen nieuwe betaalopdracht gestart. Neem contact op.', 'The terms for this order cannot be confirmed yet. No new payment was started. Please contact us.'),
       PLAN_SEAT_LIMIT: say('Dit aantal gebruikers past niet binnen het abonnement. Kies een kleiner aantal of neem contact op.', 'This plan does not support that number of users. Choose fewer users or contact us.'),
       BILLING_PROVIDER_UNAVAILABLE: say('Online betalen is nog niet beschikbaar. Neem contact op voor uw abonnement.', 'Online payment is not available yet. Contact us about your subscription.'),
       CHECKOUT_RECONCILIATION_REQUIRED: say('Deze betaalpoging moet eerst worden gecontroleerd. Er wordt geen nieuwe betaling gestart. Neem contact op met uw betaalreferentie.', 'This payment attempt needs review before another payment can be started. Contact us with your payment reference.'),
@@ -275,6 +316,7 @@
     quote = null;
     lock();
     unknownPricing();
+    renderLegal(null, document.querySelector('[data-checkout-legal]'));
     resetMethods();
     feedbackText(say('Het actuele bedrag wordt opgehaald…', 'Retrieving the current amount…'));
     panel.hidden = true;
@@ -286,16 +328,8 @@
       quote = data;
       previousQuote = data;
       renderPricing(data);
+      renderLegal(data.legal, document.querySelector('[data-checkout-legal]'));
       void loadMethods(data, sequence, quoteController.signal);
-      if (data.terms_url) {
-        try {
-          const url = new URL(data.terms_url, location.origin);
-          if (url.origin === location.origin && !url.username && !url.password) {
-            const anchor = field('accepted_terms')?.closest('label')?.querySelector('a');
-            if (anchor) anchor.href = url.href;
-          }
-        } catch { /* Keep the existing owned terms link. */ }
-      }
       if (!eligible()) {
         clearPanel(say('Online betalen is nog niet beschikbaar. Uw gegevens zijn niet verstuurd en er is geen betaalopdracht gestart. Neem contact op om uw abonnement te bespreken.', 'Online payment is not available yet. Your details have not been submitted and no payment has been started. Contact us about your subscription.'));
         supportLink();
@@ -341,6 +375,8 @@
       billing_cycle: quote.billing_cycle, seats: quote.seats,
       accepted_terms: field('accepted_terms')?.checked === true,
       accepted_direct_debit: field('accepted_direct_debit')?.checked === true,
+      accepted_business_order: field('accepted_business_order')?.checked === true,
+      ...legalEvidence(quote.legal),
       request_key: crypto.randomUUID(), expected_total_cents: quote.total_cents,
     };
   }
@@ -390,7 +426,7 @@
         attempt = null;
         if (field('password')) field('password').value = '';
         showUncertain(error);
-      } else if (error.code === 'BILLING_PROVIDER_UNAVAILABLE') {
+      } else if (['BILLING_PROVIDER_UNAVAILABLE', 'BILLING_LEGAL_UNAVAILABLE'].includes(error.code)) {
         attempt = null;
         quote = null;
         clearPanel(messageFor(error), 'error'); supportLink();
@@ -401,7 +437,12 @@
       } else {
         attempt = null;
         feedbackText(messageFor(error), 'error');
-        if (error.code === 'BILLING_QUOTE_CHANGED') { await loadQuote(); feedbackText(messageFor(error), 'error'); }
+        if (['BILLING_QUOTE_CHANGED', 'BILLING_LEGAL_CHANGED'].includes(error.code)) {
+          resetConsent();
+          if (receipt) await checkStatus(true);
+          else await loadQuote();
+          feedbackText(messageFor(error), 'error');
+        }
         if (['ACCOUNT_EXISTS_SIGN_IN', 'SUBSCRIPTION_ALREADY_MANAGED'].includes(error.code)) {
           clearPanel(messageFor(error), 'error'); link(say('Inloggen', 'Log in'), loginUrl());
         }
@@ -441,13 +482,18 @@
       const checkout = validMollieUrl(data.checkout_url);
       if (checkout) link(say('Ga verder bij Mollie', 'Continue at Mollie'), checkout);
     }
-    if (terminal && data.can_retry === true && !uncertain) {
-      link(say('Abonnementsvoorwaarden', 'Subscription terms'), '/terms');
-      const terms = retryConsent('retry_accepted_terms', say('Ik ga opnieuw akkoord met de abonnementsvoorwaarden.', 'I agree to the subscription terms again.'));
+    const retryLegal = data.retry_legal ?? data.legal;
+    if (validLegal(data.legal, false)) {
+      const accepted = document.createElement('div'); accepted.className = 'checkout-legal-details'; panel.append(accepted); renderLegal(data.legal, accepted);
+    }
+    if (terminal && data.can_retry === true && !uncertain && validLegal(retryLegal) && (!production || data.provider_mode === 'live')) {
+      if (retryLegal !== data.legal) { const updated = document.createElement('div'); updated.className = 'checkout-legal-details'; panel.append(updated); renderLegal(retryLegal, updated); }
+      const business = retryConsent('retry_accepted_business_order', say('Ik bestel voor beroep of bedrijf en mag deze organisatie vertegenwoordigen.', 'I am ordering for business purposes and am authorised to represent this organisation.'));
+      const terms = retryConsent('retry_accepted_terms', say(`Ik ga opnieuw akkoord met de Nederlandse voorwaarden en verwerkersovereenkomst, versie ${retryLegal.version}.`, `I agree again to the Dutch terms and data processing agreement, version ${retryLegal.version}.`));
       const recurring = retryConsent('retry_accepted_recurring_payment', say(`Ik geef toestemming voor ${money(data.amount_cents)} per ${data.billing_cycle === 'monthly' ? 'maand' : 'jaar'} voor dit abonnement.`, `I authorise ${money(data.amount_cents)} per ${data.billing_cycle === 'monthly' ? 'month' : 'year'} for this subscription.`));
       action(say('Betaling opnieuw starten', 'Retry payment'), () => {
-        if (busy || !terms.reportValidity() || !recurring.reportValidity()) return;
-        attempt = { path: `public-payment-status/${receipt.id}/retry`, headers: { 'X-Checkout-Token': receipt.token }, payload: { request_key: crypto.randomUUID(), expected_total_cents: data.amount_cents, accepted_terms: terms.checked, accepted_recurring_payment: recurring.checked }, uncertain: false };
+        if (busy || !business.reportValidity() || !terms.reportValidity() || !recurring.reportValidity()) return;
+        attempt = { path: `public-payment-status/${receipt.id}/retry`, headers: { 'X-Checkout-Token': receipt.token }, payload: { request_key: crypto.randomUUID(), expected_total_cents: data.amount_cents, accepted_terms: terms.checked, accepted_recurring_payment: recurring.checked, accepted_business_order: business.checked, ...legalEvidence(retryLegal) }, uncertain: false };
         sendAttempt();
       });
     }
@@ -489,7 +535,7 @@
     event.preventDefault();
     if (disposed || busy || receipt || attempt?.uncertain || !eligible()) return;
     validatePassword();
-    if (!form.reportValidity() || !field('accepted_terms')?.checked || !field('accepted_direct_debit')?.checked) return;
+    if (!form.reportValidity() || !field('accepted_business_order')?.checked || !field('accepted_terms')?.checked || !field('accepted_direct_debit')?.checked) return;
     if (!storageReady() || !crypto.randomUUID) {
       clearPanel(say('Uw browser kan de betaalreferentie niet veilig bewaren. Sta sessieopslag toe of neem contact op voordat u betaalt.', 'Your browser cannot safely retain the payment reference. Allow session storage or contact us before paying.'), 'error'); supportLink(); return;
     }
@@ -519,7 +565,7 @@
   window.addEventListener('pageshow', (event) => {
     if (!event.persisted || !disposed) return;
     disposed = false;
-    if (!fields || !field('accepted_terms') || !field('accepted_direct_debit')) return;
+    if (!fields || !field('accepted_terms') || !field('accepted_direct_debit') || !field('accepted_business_order')) return;
     if (receipt) {
       clearPanel(say('De betaalstatus wordt opnieuw gecontroleerd…', 'Rechecking payment status…'));
       checkStatus(true);
@@ -533,7 +579,7 @@
   });
   document.querySelectorAll('a.checkout-login').forEach(anchor => { anchor.href = loginUrl(); });
   lock(); unknownPricing();
-  if (!fields || !field('accepted_terms') || !field('accepted_direct_debit')) {
+  if (!fields || !field('accepted_terms') || !field('accepted_direct_debit') || !field('accepted_business_order')) {
     clearPanel(say('Deze betaalpagina is nog niet gereed. Neem contact op om uw abonnement te bespreken.', 'This checkout page is not ready yet. Contact us about your subscription.'), 'error'); supportLink(); return;
   }
   const paymentId = params.get('payment_id');
