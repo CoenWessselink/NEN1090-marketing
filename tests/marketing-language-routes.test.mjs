@@ -171,6 +171,12 @@ test('generated variants preserve outbound URLs from their original source',()=>
     return new Set([...html.matchAll(/<a\b[^>]*>/gi)].map(match=>attributes(match[0]).href).filter(href=>{
       if(!href)return false;
       try{const url=new URL(href,origin);return ['http:','https:'].includes(url.protocol)&&!['weldinspectpro.com','www.weldinspectpro.com'].includes(url.hostname);}catch{return false;}
+    }).map(href=>{
+      const target=new URL(href,origin);
+      // The public demo is deliberately linked in the page's language. Its
+      // origin, path and all other query values must remain source-identical.
+      if(target.origin==='https://app.weldinspectpro.com'&&/^\/demo\/?$/.test(target.pathname)&&supported.includes(target.searchParams.get('lang')))target.searchParams.delete('lang');
+      return target.href;
     }));
   }
   for(const record of records){
@@ -206,4 +212,28 @@ test('runtime language links preserve outside hosts and keep the app login inten
   const next=new URL(login.searchParams.get('next'),login.origin);
   assert.equal(next.origin,login.origin);assert.equal(next.pathname,'/billing');
   assert.equal(next.searchParams.get('billing_cycle'),'yearly');assert.equal(next.searchParams.get('seats'),'3');assert.equal(next.searchParams.get('lang'),'de');
+});
+
+
+test('interactive demo entries preserve locale and the separate guided enquiry form',()=>{
+  for(const [file,language] of [['demo.html','en'],['demo/index.html','en'],['nl/demo.html','nl'],['nl/demo/index.html','nl'],['de/demo/index.html','de']]){
+    const html=readFileSync(path.join(root,file),'utf8');
+    const demoLink=[...html.matchAll(/<a\b[^>]*>/gi)].map(match=>attributes(match[0])).find(attrs=>Object.hasOwn(attrs,'data-interactive-demo'));
+    assert.ok(demoLink,file+': direct demo missing');
+    const target=new URL(demoLink.href);
+    assert.equal(target.origin,'https://app.weldinspectpro.com');
+    assert.equal(target.pathname,'/demo/');
+    assert.equal(target.searchParams.get('lang'),language);
+    assert.equal((html.match(/data-enterprise-form=/g)||[]).length,1);
+    assert.ok(html.includes('data-form-purpose="demo"'));
+    assert.ok(html.includes('mailto:info@weldinspectpro.com'));
+    assert.ok(html.includes('id="demo-aanvraag"'));
+  }
+  const api=languageApi();
+  for(const language of supported){
+    const result=new URL(api.url('https://app.weldinspectpro.com/demo/?lang=en',language));
+    assert.equal(result.origin,'https://app.weldinspectpro.com');
+    assert.equal(result.pathname,'/demo/');
+    assert.equal(result.searchParams.get('lang'),language);
+  }
 });
