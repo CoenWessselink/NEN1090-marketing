@@ -17,7 +17,8 @@ async function collect(directory) {
     if (entry.isSymbolicLink()) throw new Error(`Release does not accept symlinks: ${relative(root, path)}`);
     if (entry.isDirectory()) { await collect(path); continue; }
     const name = relative(root, path).replaceAll('\\', '/');
-    if (extname(name) === '.html' || special.has(name) || (name.startsWith('assets/') && assets.has(extname(name)))) files.push(name);
+    const legalEvidence = /^legal\/versions\/\d{4}-\d{2}-\d{2}\.\d+\/[a-z0-9.-]+\.(?:txt|json|sha256)$/.test(name);
+    if (extname(name) === '.html' || special.has(name) || legalEvidence || (name.startsWith('assets/') && assets.has(extname(name)))) files.push(name);
   }
 }
 await collect(root);

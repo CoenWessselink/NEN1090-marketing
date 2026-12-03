@@ -23,6 +23,9 @@ function canonicalUrl(value) {
 }
 
 for (const record of files) {
+  // Versioned legal documents are exact downloadable contract evidence.
+  // Their bytes are pinned by the published legal manifest.
+  if (record.file.startsWith('legal/versions/')) continue;
   if (!record.canonical) continue;
   const primary = pages.get(record.canonical) || record;
   const path = new URL(record.canonical).pathname;

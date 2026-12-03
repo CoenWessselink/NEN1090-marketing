@@ -134,8 +134,14 @@ for (const file of textFiles) {
 
 for (const file of htmlFiles) {
   const text = readFileSync(join(root, file), 'utf8');
-  if (!text.includes('assets/css/site.css') && !text.includes('assets/css/home-performance.css')) violations.push(`${file}: missing stylesheet`);
-  if (!text.includes('assets/js/site.js')) violations.push(`${file}: missing script`);
+  const savedLegalDocument = /^legal\/versions\/\d{4}-\d{2}-\d{2}\.\d+\/(?!index\.html)[a-z0-9.-]+\.html$/.test(file);
+  if (savedLegalDocument) {
+    if (!text.includes('<style>') || !text.includes('@media print')) violations.push(`${file}: saved legal document needs self-contained print styling`);
+    if (/<script\b|<link\b[^>]*rel=["']stylesheet["']/i.test(text)) violations.push(`${file}: saved legal document must not depend on scripts or external styles`);
+  } else {
+    if (!text.includes('assets/css/site.css') && !text.includes('assets/css/home-performance.css')) violations.push(`${file}: missing stylesheet`);
+    if (!text.includes('assets/js/site.js')) violations.push(`${file}: missing script`);
+  }
   if (!/<title>[^<]{8,}<\/title>/i.test(text)) violations.push(`${file}: missing useful <title>`);
   if (!/<meta\s+name="description"\s+content="[^\"]{40,}"/i.test(text)) violations.push(`${file}: missing useful meta description`);
 }

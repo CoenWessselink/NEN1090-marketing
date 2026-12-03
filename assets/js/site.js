@@ -5,8 +5,67 @@
   const TRIAL_ENDPOINT = '/api/v1/onboarding/trial-signup';
   const isDutch = () => document.documentElement.lang.toLowerCase().startsWith('nl');
   const text = (nl, en) => isDutch() ? nl : en;
+  const consentCookie = 'wip_privacy_choice';
+  const productionDomain = location.hostname === 'weldinspectpro.com' || location.hostname.endsWith('.weldinspectpro.com');
+  function privacyChoice() {
+    const values = document.cookie.split(';').map(part => part.trim()).filter(part => part.startsWith(`${consentCookie}=`)).map(part => part.slice(consentCookie.length + 1));
+    if (!values.length) return null;
+    if (values.every(value => value === 'v1.accept')) return 'accept';
+    return values.every(value => value === 'v1.reject') ? 'reject' : null;
+  }
+  function clearOptionalIdentifiers() {
+    try { localStorage.removeItem('wip_visitor'); } catch { /* Optional storage may be disabled. */ }
+    const names = new Set(['wip_visitor', '_ga', ...document.cookie.split(';').map(part => part.trim().split('=')[0]).filter(name => /^_ga_[A-Za-z0-9_]+$/.test(name))]);
+    for (const name of names) {
+      document.cookie = `${name}=; Max-Age=0; Path=/; SameSite=Lax; Secure`;
+      if (productionDomain) document.cookie = `${name}=; Max-Age=0; Path=/; Domain=weldinspectpro.com; SameSite=Lax; Secure`;
+    }
+  }
+  function setPrivacyChoice(choice) {
+    if (!['accept', 'reject'].includes(choice)) return;
+    // Remove a previous host-only choice before setting the shared production
+    // choice. Conflicting or malformed cookies always keep analysis disabled.
+    document.cookie = `${consentCookie}=; Max-Age=0; Path=/; SameSite=Lax; Secure`;
+    document.cookie = `${consentCookie}=v1.${choice}; Max-Age=15552000; Path=/; SameSite=Lax; Secure${productionDomain ? '; Domain=weldinspectpro.com' : ''}`;
+    if (privacyChoice() !== 'accept') clearOptionalIdentifiers();
+    updatePrivacyControls();
+    if (privacyChoice() === 'accept') track('page_view', { path: location.pathname });
+  }
+  function updatePrivacyControls() {
+    const choice = privacyChoice();
+    document.querySelectorAll('[data-privacy-state]').forEach(node => { node.textContent = choice === 'accept' ? text('Optionele analyse staat aan. U kunt uw toestemming hieronder intrekken.', 'Optional analytics are enabled. You can withdraw permission below.') : text('Optionele analyse staat uit. Noodzakelijke functies blijven beschikbaar.', 'Optional analytics are disabled. Necessary functions remain available.'); });
+    document.querySelectorAll('[data-privacy-choice]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.privacyChoice === choice)));
+    const banner = document.querySelector('[data-privacy-banner]');
+    if (banner) banner.hidden = choice !== null;
+  }
+  function bindPrivacyChoices() {
+    if (privacyChoice() !== 'accept') clearOptionalIdentifiers();
+    if (!document.querySelector('link[href^="/assets/css/legal.css"]')) {
+      const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = '/assets/css/legal.css?v=20261203-legal'; document.head.append(style);
+    }
+    const cookieUrl = '/cookies';
+    const footer = document.querySelector('.footer .copyright, .checkout-footer nav, footer');
+    if (footer && !footer.querySelector('[data-privacy-link]')) {
+      const link = document.createElement('a'); link.href = cookieUrl; link.dataset.privacyLink = ''; link.textContent = text('Cookievoorkeuren', 'Cookie preferences'); footer.append(link);
+    }
+    if (!document.querySelector('[data-privacy-controls]') && privacyChoice() === null) {
+      const banner = document.createElement('section'); banner.className = 'privacy-banner'; banner.dataset.privacyBanner = ''; banner.setAttribute('role', 'region'); banner.setAttribute('aria-labelledby', 'privacy-banner-title');
+      const title = document.createElement('h2'); title.id = 'privacy-banner-title'; title.textContent = text('Uw privacykeuze', 'Your privacy choice');
+      const explanation = document.createElement('p'); explanation.textContent = text('Noodzakelijke opslag houdt de website en betaling werkend. Mogen wij daarnaast uw gebruik van website en app meten om deze te verbeteren? Weigeren verandert de dienstverlening niet.', 'Necessary storage keeps the website and payment working. May we also measure website and app usage to improve them? Declining does not affect the service.');
+      const link = document.createElement('a'); link.href = cookieUrl; link.textContent = text('Uitleg en keuze wijzigen', 'Details and changing your choice'); explanation.append(document.createTextNode(' '), link);
+      const actions = document.createElement('div'); actions.className = 'privacy-banner-actions';
+      for (const choice of ['reject', 'accept']) {
+        const button = document.createElement('button'); button.type = 'button'; button.dataset.privacyChoice = choice; button.textContent = choice === 'reject' ? text('Optionele analyse weigeren', 'Decline optional analytics') : text('Optionele analyse toestaan', 'Allow optional analytics'); actions.append(button);
+      }
+      banner.append(title, explanation, actions); document.body.append(banner);
+    }
+    document.querySelectorAll('[data-privacy-choice]').forEach(button => button.addEventListener('click', () => setPrivacyChoice(button.dataset.privacyChoice)));
+    updatePrivacyControls();
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) { if (privacyChoice() !== 'accept') clearOptionalIdentifiers(); updatePrivacyControls(); } });
+  }
 
   function visitorId() {
+    if (privacyChoice() !== 'accept') return '';
     try {
       let id = localStorage.getItem('wip_visitor');
       if (!id) {
@@ -18,14 +77,14 @@
   }
 
   function track(event, metadata = {}) {
+    if (privacyChoice() !== 'accept') return;
     const payload = JSON.stringify({ event_name: event, metadata });
     const send = () => {
-      if (navigator.sendBeacon) {
-        const body = new Blob([payload], { type: 'application/json' });
-        if (navigator.sendBeacon('/api/v1/analytics/events', body)) return;
-      }
+      // Re-read consent after the idle delay: withdrawal in another tab must
+      // stop a queued event. A beacon cannot carry the explicit consent header.
+      if (privacyChoice() !== 'accept') { clearOptionalIdentifiers(); return; }
       fetch('/api/v1/analytics/events', {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-wip-visitor': visitorId() },
+        method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json', 'x-wip-visitor': visitorId(), 'X-WIP-Analytics-Consent': 'v1' },
         body: payload, keepalive: true,
       }).catch(() => {});
     };
@@ -227,7 +286,7 @@
     });
   }
 
-  const initialise = () => { bindMobileMenu(); markActiveNavigation(); bindProductTabs(); bindImagePreview(); bindTrialForms(); };
+  const initialise = () => { bindPrivacyChoices(); bindMobileMenu(); markActiveNavigation(); bindProductTabs(); bindImagePreview(); bindTrialForms(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initialise, { once: true });
   else initialise();
   window.addEventListener('load', () => track('page_view', { path: location.pathname }), { once: true });
