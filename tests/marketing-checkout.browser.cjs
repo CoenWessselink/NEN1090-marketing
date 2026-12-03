@@ -67,6 +67,29 @@ function receipt(status = 'open', overrides = {}) {
     await page.locator('[name=legal_name]').fill('Fixture Company'); await page.locator('[name=street]').fill('Teststraat');
     await page.locator('[name=house_number]').fill('1'); await page.locator('[name=postal_code]').fill('1000AA'); await page.locator('[name=city]').fill('Teststad');
   }
+  await run('existing-account checkout preserves the selected subscription and language through login', async ({ page, handle, requests }) => {
+    handle(async (url) => url.pathname.endsWith('/public-checkout')
+      ? { status: 409, json: { detail: { code: 'ACCOUNT_EXISTS_SIGN_IN' } } }
+      : { json: quote(Number(url.searchParams.get('seats') || 3), 'monthly') });
+    await page.goto(`${origin}/nl/checkout?cycle=monthly&seats=3&lang=de`);
+    await page.waitForFunction(() => !document.querySelector('[data-checkout-fields]').disabled);
+    const header = new URL(await page.locator('.checkout-login').getAttribute('href'));
+    assert.equal(header.origin + header.pathname, 'https://app.weldinspectpro.com/login');
+    assert.equal(header.searchParams.get('lang'), 'de');
+    const next = new URL(header.searchParams.get('next'), header.origin);
+    assert.equal(next.pathname, '/billing');
+    assert.equal(next.searchParams.get('billing_cycle'), 'monthly');
+    assert.equal(next.searchParams.get('seats'), '3');
+    assert.equal(next.searchParams.get('lang'), 'de');
+    await fill(page);
+    await page.locator('[name=accepted_terms]').check();
+    await page.locator('[name=accepted_direct_debit]').check();
+    await page.locator('[type=submit]').click();
+    const resume = page.locator('[data-payment-status] a[href*="/login"]');
+    await resume.waitFor();
+    assert.equal(await resume.getAttribute('href'), header.href);
+    assert.equal(requests.filter(request => request.path.endsWith('/public-checkout')).length, 1);
+  });
   await run('checkout only shows verified method branding and distinguishes SEPA recurring', async ({ page, handle, requests }) => {
     handle(async (url) => {
       if (url.pathname.endsWith('/payment-methods')) return { json: { ok: true, available: true, provider_mode: 'live', methods: [
@@ -186,7 +209,9 @@ function receipt(status = 'open', overrides = {}) {
     await page.goto(`${origin}/nl/checkout?payment_id=${id}`); await page.getByText('Uw betaling is bevestigd. Uw abonnement wordt nog ingericht. Betaal niet opnieuw.').waitFor();
     assert.equal(await page.getByRole('button', { name: 'Betaling opnieuw starten' }).count(), 0);
     await page.getByText('Uw betaling is bevestigd en uw abonnement is ingericht. U kunt inloggen.').waitFor();
-    assert.equal(await page.getByRole('link', { name: 'Naar mijn account' }).getAttribute('href'), 'https://app.weldinspectpro.com/login');
+    const completedLogin = new URL(await page.getByRole('link', { name: 'Naar mijn account' }).getAttribute('href'));
+    assert.equal(completedLogin.origin + completedLogin.pathname, 'https://app.weldinspectpro.com/login');
+    assert.equal(completedLogin.searchParams.get('next'), '/dashboard?lang=nl');
     assert.equal(requests[0].method, 'POST'); assert.equal(requests[1].method, 'GET'); assert.equal(requests.every(r => r.headers['x-checkout-token'] === token), true);
   });
   await run('canceled payment retry requires fresh consents and uses the private receipt without signup', async ({ page, context, handle, requests }) => {

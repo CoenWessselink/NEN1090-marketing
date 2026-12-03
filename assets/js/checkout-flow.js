@@ -172,12 +172,24 @@
       return url.protocol === 'https:' && !url.username && !url.password && !url.port && ['mollie.com', 'www.mollie.com', 'checkout.mollie.com'].includes(url.hostname) ? url.href : null;
     } catch { return null; }
   }
-  function loginUrl(raw) {
-    try {
-      const url = new URL(raw);
-      if (url.protocol === 'https:' && url.hostname === 'app.weldinspectpro.com' && !url.port && !url.username && !url.password && url.pathname === '/login') return `${url.origin}/login`;
-    } catch { /* Use the owned, fixed login route. */ }
-    return 'https://app.weldinspectpro.com/login';
+  function loginUrl(_raw, destination = 'billing') {
+    // Login is always on our app host. A pre-existing account must continue in
+    // authenticated billing, not re-submit the anonymous account checkout.
+    const requestedLanguage = params.get('lang');
+    const language = ['nl', 'de', 'en'].includes(requestedLanguage) ? requestedLanguage : document.documentElement.lang.slice(0, 2);
+    const lang = ['nl', 'de', 'en'].includes(language) ? language : 'nl';
+    const target = new URL(destination === 'account' ? '/dashboard' : '/billing', 'https://app.weldinspectpro.com');
+    if (destination !== 'account') {
+      target.searchParams.set('billing_cycle', cycle);
+      target.searchParams.set('seats', String(seats));
+      const paymentId = receipt?.id || params.get('payment_id');
+      if (uuidPattern.test(paymentId || '')) target.searchParams.set('payment_id', paymentId);
+    }
+    target.searchParams.set('lang', lang);
+    const login = new URL('/login', target.origin);
+    login.searchParams.set('next', target.pathname + target.search);
+    login.searchParams.set('lang', lang);
+    return login.href;
   }
   function eligible() {
     return quote?.checkout_configured === true && ['live', 'test'].includes(quote.provider_mode) && (!production || quote.provider_mode === 'live');
@@ -199,6 +211,7 @@
       (wantedSeats === undefined || data.seats === wantedSeats) && (wantedCycle === undefined || data.billing_cycle === wantedCycle);
   }
   function renderPricing(pricing) {
+    document.querySelectorAll('a.checkout-login').forEach(anchor => { anchor.href = loginUrl(); });
     text('[data-plan-label]', pricing.billing_cycle === 'monthly' ? say('Maandelijks', 'Monthly') : say('Jaarlijks', 'Yearly'));
     text('[data-recurring-cycle]', pricing.billing_cycle === 'monthly' ? say('maand', 'month') : say('jaar', 'year'));
     text('[data-seat-label]', `${pricing.seats} ${say(pricing.seats === 1 ? 'gebruiker' : 'gebruikers', pricing.seats === 1 ? 'user' : 'users')}`);
@@ -422,7 +435,7 @@
       const note = document.createElement('p'); note.textContent = say('Testomgeving: dit is geen echte betaling.', 'Test environment: this is not a real payment.'); panel.append(note);
     }
     const reference = document.createElement('p'); reference.textContent = `${say('Betaalreferentie', 'Payment reference')}: ${data.payment_id} · ${money(data.amount_cents)}`; panel.append(reference);
-    if (ready || confirmed) link(say('Naar mijn account', 'Go to my account'), loginUrl(data.login_url));
+    if (ready || confirmed) link(say('Naar mijn account', 'Go to my account'), loginUrl(data.login_url, 'account'));
     if (!ready) action(say('Status opnieuw controleren', 'Check status again'), () => checkStatus(true));
     if (!confirmed && ['open', 'pending', 'prepared', 'authorized'].includes(data.status)) {
       const checkout = validMollieUrl(data.checkout_url);
@@ -518,6 +531,7 @@
     }
     lock();
   });
+  document.querySelectorAll('a.checkout-login').forEach(anchor => { anchor.href = loginUrl(); });
   lock(); unknownPricing();
   if (!fields || !field('accepted_terms') || !field('accepted_direct_debit')) {
     clearPanel(say('Deze betaalpagina is nog niet gereed. Neem contact op om uw abonnement te bespreken.', 'This checkout page is not ready yet. Contact us about your subscription.'), 'error'); supportLink(); return;
