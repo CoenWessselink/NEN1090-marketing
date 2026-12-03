@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
+import { currentCookieLanguageIntro, currentCookieLanguageNotice } from './current-cookie-language-notice.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const version = '2026-12-03.1';
@@ -64,7 +65,8 @@ for (const doc of documents) {
   save(downloadUrl, doc.markdown);
   manifestDocuments.push({ id: doc.id, title: doc.title, url: origin + url, sha256: digest(standalone), download_url: origin + downloadUrl, download_sha256: digest(doc.markdown) });
   const preferences = doc.id === 'cookies' ? '<section class="legal-preferences" data-privacy-controls aria-labelledby="privacy-choice-title"><h2 id="privacy-choice-title">Uw privacykeuze wijzigen</h2><p data-privacy-state role="status">Optionele analyse staat uit totdat u toestemt.</p><div class="legal-choice-actions"><button class="btn btn-outline" type="button" data-privacy-choice="reject">Optionele analyse weigeren</button><button class="btn btn-outline" type="button" data-privacy-choice="accept">Optionele analyse toestaan</button></div><noscript><p>JavaScript is uitgeschakeld. De website verstuurt dan geen optionele analyse. U kunt bestaande keuzes ook wissen via de sitegegevens in uw browser.</p></noscript></section>' : '';
-  const page = currentPage(doc.title, doc.route, doc.body, doc.id, preferences);
+  const currentExtra = doc.id === 'cookies' ? currentCookieLanguageIntro + preferences + currentCookieLanguageNotice : preferences;
+  const page = currentPage(doc.title, doc.route, doc.body, doc.id, currentExtra);
   save(doc.route + '.html', page); save(doc.route + '/index.html', page);
   if (doc.id === 'privacy') { save('nl/privacy.html', page); save('nl/privacy/index.html', page); }
   if (doc.id === 'terms') { save('nl/algemene-voorwaarden.html', page); save('nl/algemene-voorwaarden/index.html', page); }
