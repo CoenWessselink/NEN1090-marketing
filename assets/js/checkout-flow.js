@@ -313,7 +313,18 @@
     };
     return messages[error.code] || (error.httpStatus === 422 ? say('Controleer de ingevulde gegevens en de eisen aan het wachtwoord.', 'Check the entered details and password requirements.') : say('De aanvraag kon niet worden bevestigd. Probeer het opnieuw of neem contact op.', 'The request could not be confirmed. Try again or contact us.'));
   }
+  function syncSelectionUrl() {
+    if (disposed || receipt || attempt) return;
+    const url = new URL(location.href);
+    if (url.searchParams.has('payment_id')) return;
+    url.searchParams.set('cycle', cycle);
+    url.searchParams.set('seats', String(seats));
+    // Keep a single checkout history entry with the current choice. Reload,
+    // browser back and language changes can then restore the same selection.
+    if (url.href !== location.href) history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+  }
   async function loadQuote() {
+    syncSelectionUrl();
     const sequence = ++quoteSequence;
     quoteController?.abort();
     quoteController = new AbortController();
