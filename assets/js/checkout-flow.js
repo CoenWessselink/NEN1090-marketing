@@ -59,6 +59,83 @@
   let statusSequence = 0;
   const maxPolls = 8;
 
+  function checkoutStage(stage) {
+    document.querySelectorAll('[data-checkout-stage]').forEach((item) => {
+      const current = Number(item.dataset.checkoutStage) === stage;
+      item.classList.toggle('active', current);
+      item.classList.toggle('complete', Number(item.dataset.checkoutStage) < stage);
+      if (current) item.setAttribute('aria-current', 'step');
+      else item.removeAttribute('aria-current');
+    });
+  }
+  form.addEventListener('focusin', (event) => {
+    if (!receipt && !busy) checkoutStage(Number(event.target.closest('[data-form-stage]')?.dataset.formStage) || 1);
+  });
+  const methodsPanel = document.querySelector('[data-payment-panel]');
+  const mobileMethodsAnchor = document.querySelector('[data-methods-mobile-anchor]');
+  if (methodsPanel && mobileMethodsAnchor) {
+    const desktopParent = methodsPanel.parentElement;
+    const desktopNext = methodsPanel.nextElementSibling;
+    const mobile = matchMedia('(max-width: 820px)');
+    const placeMethods = () => {
+      if (mobile.matches) mobileMethodsAnchor.append(methodsPanel);
+      else desktopParent.insertBefore(methodsPanel, desktopNext);
+    };
+    mobile.addEventListener('change', placeMethods);
+    placeMethods();
+  }
+  function methodImage(raw, id) {
+    // Official Mollie assets are bundled locally; visibility still comes from
+    // the profile-specific live Methods API, never from this asset allowlist.
+    if (['ideal', 'directdebit', 'creditcard', 'paypal', 'wero'].includes(id)) return `/assets/payments/${id}.svg`;
+    try {
+      const url = new URL(typeof raw === 'string' ? raw : raw?.svg || raw?.size2x || '');
+      return url.protocol === 'https:' && !url.username && !url.password && !url.port && ['mollie.com', 'www.mollie.com', 'assets.mollie.com'].includes(url.hostname) ? url.href : null;
+    } catch { return null; }
+  }
+  function resetMethods() {
+    document.querySelector('[data-payment-methods]')?.replaceChildren();
+    const explainer = document.querySelector('[data-sepa-explainer]');
+    if (explainer) explainer.hidden = true;
+    text('[data-methods-status]', say('De beschikbare betaalmethoden worden in de beveiligde betaalomgeving van Mollie getoond.', 'Available payment methods are shown in Mollie’s secure payment environment.'));
+  }
+  async function loadMethods(pricing, sequence, signal) {
+    const target = document.querySelector('[data-payment-methods]');
+    if (!target || !eligible()) return;
+    try {
+      const data = await api(`payment-methods?amount_cents=${pricing.total_cents}&currency=EUR`, { signal });
+      if (disposed || sequence !== quoteSequence || quote !== pricing || data.available !== true || data.provider_mode !== pricing.provider_mode || !Array.isArray(data.methods)) return;
+      const seen = new Set();
+      for (const method of data.methods) {
+        if (!method || typeof method.id !== 'string' || !/^[a-z0-9_-]{1,40}$/.test(method.id) || seen.has(method.id) || typeof method.name !== 'string') continue;
+        seen.add(method.id);
+        const label = method.id === 'ideal' ? 'iDEAL | Wero' : method.name.slice(0, 100);
+        const badge = document.createElement('span');
+        badge.className = 'payment-method-badge';
+        badge.dataset.paymentMethod = method.id;
+        const image = methodImage(method.image, method.id);
+        if (image) {
+          const icon = document.createElement('img');
+          icon.src = image; icon.alt = ''; icon.width = 52; icon.height = 34; icon.decoding = 'async';
+          icon.addEventListener('error', () => icon.remove(), { once: true });
+          badge.append(icon);
+        }
+        const name = document.createElement('span'); name.textContent = label; badge.append(name); target.append(badge);
+      }
+      if (seen.size) text('[data-methods-status]', say('Kies uw betaalmethode in de volgende stap bij Mollie.', 'Choose your payment method in the next step at Mollie.'));
+      const sepa = Array.isArray(data.recurring_methods) ? data.recurring_methods.find(method => method?.id === 'directdebit') : null;
+      const hasBankFirstPayment = data.methods.some(method => method?.recurring_method === 'directdebit');
+      const explainer = document.querySelector('[data-sepa-explainer]');
+      if (sepa && hasBankFirstPayment && explainer) {
+        const logo = explainer.querySelector('[data-sepa-logo]');
+        const image = methodImage(sepa.image, sepa.id);
+        if (logo && image) { logo.src = image; logo.hidden = false; logo.onerror = () => { logo.hidden = true; }; }
+        explainer.hidden = false;
+        explainer.querySelector('p').textContent = say('Bij een eerste betaling via een ondersteunde bankmethode geeft u toestemming om volgende termijnen automatisch van dezelfde rekening af te schrijven.', 'With a first payment using a supported bank method, you authorise subsequent instalments to be collected automatically from the same account.');
+      }
+    } catch { /* Method discovery is informative; Mollie remains the authoritative selector. */ }
+  }
+
   function feedbackText(message, kind = '') {
     if (!feedback) return;
     feedback.textContent = message;
@@ -185,6 +262,7 @@
     quote = null;
     lock();
     unknownPricing();
+    resetMethods();
     feedbackText(say('Het actuele bedrag wordt opgehaald…', 'Retrieving the current amount…'));
     panel.hidden = true;
     resetConsent();
@@ -195,6 +273,7 @@
       quote = data;
       previousQuote = data;
       renderPricing(data);
+      void loadMethods(data, sequence, quoteController.signal);
       if (data.terms_url) {
         try {
           const url = new URL(data.terms_url, location.origin);
@@ -266,6 +345,7 @@
   async function sendAttempt() {
     if (busy || !attempt || disposed) return;
     busy = true;
+    checkoutStage(3);
     lock();
     panel.querySelectorAll('button').forEach((button) => { button.disabled = true; });
     feedbackText(say('Mollie checkout wordt aangemaakt…', 'Creating Mollie checkout…'));
@@ -444,6 +524,7 @@
   }
   const paymentId = params.get('payment_id');
   if (paymentId) {
+    checkoutStage(3);
     let token;
     try { token = sessionStorage.getItem(storageKey(paymentId)); } catch { /* Handled below. */ }
     fields.hidden = true;

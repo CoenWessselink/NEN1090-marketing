@@ -19,7 +19,7 @@ if (process.env.CHROMIUM_MODULE) {
   const { default: binary } = await import(pathToFileURL(resolve(process.env.CHROMIUM_MODULE)).href);
   launch.executablePath = await binary.executablePath(); launch.args = binary.args;
 } else if (process.env.BROWSER_EXECUTABLE) launch.executablePath = process.env.BROWSER_EXECUTABLE;
-const mime = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.webm': 'video/webm' };
+const mime = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.webm': 'video/webm', '.mp4': 'video/mp4', '.vtt': 'text/vtt' };
 const server = createServer(async (req, res) => {
   try {
     if (req.method !== 'GET' && req.method !== 'HEAD') { res.writeHead(405); res.end(); return; }
@@ -94,11 +94,14 @@ try {
     const video = videoPage.locator('.product-video video');
     await expect(video).toHaveAttribute('loading', 'lazy');
     await expect(video).toHaveAttribute('preload', 'none');
+    assert.equal(await video.evaluate(element => element.autoplay || element.muted), false, 'Product film starts only by user action and has sound enabled');
+    await expect(video.locator('track[srclang="nl"]')).toHaveAttribute('src', '/assets/product-demo.vtt');
+    await expect(videoPage.locator('.product-film-transcript')).toContainText(path === '/nl/' ? 'Grip op lasinspecties' : 'Keep control of weld inspections');
     const nativeLazy = await video.evaluate(element => 'loading' in element);
     // The dashboard tab shares this image URL. On an unthrottled fixture its
     // lazy <img> can win the parser/JS race, so inspect the media initiator.
     if (nativeLazy) assert.equal(await video.evaluate(element => performance.getEntriesByName(element.poster).filter(entry => entry.initiatorType === 'video').length), 0, 'Closed offscreen video must not initiate its poster download');
-    await videoPage.locator('.product-video summary').click();
+    await videoPage.locator('.product-video > summary').click();
     await expect(video).toBeVisible();
     await videoPage.waitForFunction(() => {
       const element = document.querySelector('.product-video video');
@@ -185,6 +188,9 @@ try {
       assert.equal(geometry.h1, 1, `One main heading on ${path}`);
       assert.equal(geometry.skipValid, true, `Skip link target on ${path}`);
       assert.deepEqual(geometry.broken, [], `Broken images on ${path}`);
+      if (['/nl/', '/nl/demo/', '/nl/lasinspectie-software/'].includes(path) && [390, 1440].includes(width)) {
+        await responsive.screenshot({ path: join(out, `${path.replaceAll('/', '_')}-${width}.png`), fullPage: true });
+      }
     }
   }
   await responsive.close();

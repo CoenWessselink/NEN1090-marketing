@@ -67,6 +67,39 @@ function receipt(status = 'open', overrides = {}) {
     await page.locator('[name=legal_name]').fill('Fixture Company'); await page.locator('[name=street]').fill('Teststraat');
     await page.locator('[name=house_number]').fill('1'); await page.locator('[name=postal_code]').fill('1000AA'); await page.locator('[name=city]').fill('Teststad');
   }
+  await run('checkout only shows verified method branding and distinguishes SEPA recurring', async ({ page, handle, requests }) => {
+    handle(async (url) => {
+      if (url.pathname.endsWith('/payment-methods')) return { json: { ok: true, available: true, provider_mode: 'live', methods: [
+        { id: 'ideal', name: 'iDEAL', image: 'https://mollie.com/external/icons/payment-methods/ideal.svg', recurring_method: 'directdebit' },
+        { id: 'creditcard', name: 'Creditcard', image: 'https://unrelated.invalid/tracker.svg', recurring_method: 'creditcard' }
+      ], recurring_methods: [{ id: 'directdebit', name: 'SEPA-incasso', image: 'https://mollie.com/external/icons/payment-methods/directdebit.svg' }] } };
+      return { json: quote(1, 'monthly') };
+    });
+    await page.goto(`${origin}/nl/checkout?cycle=monthly`);
+    await page.locator('[data-payment-method="ideal"]').waitFor();
+    assert.match(await page.locator('[data-payment-method="ideal"]').innerText(), /iDEAL \| Wero/);
+    assert.equal(await page.locator('[data-payment-method="creditcard"] img').getAttribute('src'), '/assets/payments/creditcard.svg', 'Known methods use bundled official assets instead of arbitrary supplied hosts');
+    assert.equal(await page.locator('[data-payment-method="wero"]').count(), 0, 'Standalone Wero is not invented from co-branding');
+    assert.equal(await page.locator('[data-sepa-explainer]').isVisible(), true);
+    assert.equal(requests.find(r => r.path.endsWith('/payment-methods')).url.searchParams.get('amount_cents'), '5900');
+    assert.equal(requests.some(r => r.method === 'POST'), false);
+    for (const width of [1440, 390, 320]) {
+      await page.setViewportSize({ width, height: 900 });
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `No horizontal overflow at ${width}px`);
+      const screenshot = path.join(root, 'test-results', `checkout-redesign-${width}.png`);
+      fs.mkdirSync(path.dirname(screenshot), { recursive: true });
+      await page.screenshot({ path: screenshot, fullPage: true });
+    }
+  });
+  await run('unavailable method discovery leaves checkout usable without unverified logos', async ({ page, handle }) => {
+    handle(async (url) => url.pathname.endsWith('/payment-methods') ? { status: 503, json: { ok: false } } : { json: quote(1, 'monthly') });
+    await page.goto(`${origin}/nl/checkout?cycle=monthly`);
+    await page.waitForFunction(() => !document.querySelector('[data-checkout-fields]').disabled);
+    assert.equal(await page.locator('[data-payment-method]').count(), 0);
+    assert.equal(await page.locator('[data-sepa-explainer]').isVisible(), false);
+    assert.match(await page.locator('[data-methods-status]').innerText(), /beveiligde betaalomgeving van Mollie/);
+    assert.equal(await page.locator('[type=submit]').isDisabled(), false);
+  });
   await run('unavailable checkout remains disabled with verified price and no account mutation', async ({ page, handle, requests }) => {
     handle(async url => ({ json: quote(Number(url.searchParams.get('seats')), 'monthly', false, 'test') }));
     await page.goto(`${origin}/nl/checkout?cycle=monthly&seats=100`);
