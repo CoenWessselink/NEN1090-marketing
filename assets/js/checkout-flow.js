@@ -172,12 +172,15 @@
       return url.protocol === 'https:' && !url.username && !url.password && !url.port && ['mollie.com', 'www.mollie.com', 'checkout.mollie.com'].includes(url.hostname) ? url.href : null;
     } catch { return null; }
   }
+  function checkoutLanguage() {
+    const requestedLanguage = params.get('lang');
+    const language = ['nl', 'de', 'en'].includes(requestedLanguage) ? requestedLanguage : document.documentElement.lang.slice(0, 2);
+    return ['nl', 'de', 'en'].includes(language) ? language : 'nl';
+  }
   function loginUrl(_raw, destination = 'billing') {
     // Login is always on our app host. A pre-existing account must continue in
     // authenticated billing, not re-submit the anonymous account checkout.
-    const requestedLanguage = params.get('lang');
-    const language = ['nl', 'de', 'en'].includes(requestedLanguage) ? requestedLanguage : document.documentElement.lang.slice(0, 2);
-    const lang = ['nl', 'de', 'en'].includes(language) ? language : 'nl';
+    const lang = checkoutLanguage();
     const target = new URL(destination === 'account' ? '/dashboard' : '/billing', 'https://app.weldinspectpro.com');
     if (destination !== 'account') {
       target.searchParams.set('billing_cycle', cycle);
@@ -353,7 +356,7 @@
     } catch { return false; }
     receipt = next;
     const url = new URL(location.href);
-    url.search = new URLSearchParams({ payment_id: next.id }).toString();
+    url.search = new URLSearchParams({ payment_id: next.id, lang: checkoutLanguage() }).toString();
     url.hash = '';
     history.replaceState(null, '', url.href);
     return true;
@@ -372,7 +375,7 @@
     return {
       account: { first_name: value('first_name'), last_name: value('last_name'), email, password: String(field('password')?.value || ''), phone: value('phone') || null },
       company: { legal_name: value('legal_name'), trade_name: value('trade_name') || null, street: value('street'), house_number: value('house_number'), address_extra: value('address_extra') || null, postal_code: value('postal_code'), city: value('city'), country: value('country', 'NL').toUpperCase(), billing_email: value('billing_email', email).toLowerCase(), kvk_number: value('kvk_number') || null, vat_number: value('vat_number') || null, po_reference: value('po_reference') || null },
-      billing_cycle: quote.billing_cycle, seats: quote.seats,
+      billing_cycle: quote.billing_cycle, seats: quote.seats, language: checkoutLanguage(),
       accepted_terms: field('accepted_terms')?.checked === true,
       accepted_direct_debit: field('accepted_direct_debit')?.checked === true,
       accepted_business_order: field('accepted_business_order')?.checked === true,
@@ -493,7 +496,7 @@
       const recurring = retryConsent('retry_accepted_recurring_payment', say(`Ik geef toestemming voor ${money(data.amount_cents)} per ${data.billing_cycle === 'monthly' ? 'maand' : 'jaar'} voor dit abonnement.`, `I authorise ${money(data.amount_cents)} per ${data.billing_cycle === 'monthly' ? 'month' : 'year'} for this subscription.`));
       action(say('Betaling opnieuw starten', 'Retry payment'), () => {
         if (busy || !business.reportValidity() || !terms.reportValidity() || !recurring.reportValidity()) return;
-        attempt = { path: `public-payment-status/${receipt.id}/retry`, headers: { 'X-Checkout-Token': receipt.token }, payload: { request_key: crypto.randomUUID(), expected_total_cents: data.amount_cents, accepted_terms: terms.checked, accepted_recurring_payment: recurring.checked, accepted_business_order: business.checked, ...legalEvidence(retryLegal) }, uncertain: false };
+        attempt = { path: `public-payment-status/${receipt.id}/retry`, headers: { 'X-Checkout-Token': receipt.token }, payload: { request_key: crypto.randomUUID(), language: checkoutLanguage(), expected_total_cents: data.amount_cents, accepted_terms: terms.checked, accepted_recurring_payment: recurring.checked, accepted_business_order: business.checked, ...legalEvidence(retryLegal) }, uncertain: false };
         sendAttempt();
       });
     }
