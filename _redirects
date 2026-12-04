@@ -1,3 +1,5 @@
+# Preserve the conventional browser icon URL.
+/favicon.ico /favicon.svg 301
 /platform.html /platform 301
 /inspections.html /inspections 301
 /reports.html /reports 301

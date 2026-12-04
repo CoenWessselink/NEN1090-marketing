@@ -1,0 +1,2 @@
+# Published contract files are hash-pinned; preserve their exact bytes on checkout.
+legal/versions/** -text
