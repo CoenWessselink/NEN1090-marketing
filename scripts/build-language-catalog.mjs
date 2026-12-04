@@ -37,6 +37,17 @@ const extra = {
   'SEPA direct debit': { nl: 'SEPA-incasso', en: 'SEPA direct debit', de: 'SEPA-Lastschrift' },
 };
 for (const values of Object.values(extra)) for (const alias of Object.values(values)) catalog[alias] = values;
+// SEO metadata also changes in place when visitors switch language. Register
+// these source-controlled values even if an older UI inventory omitted them.
+const metadataFile = path.join(root, 'scripts/seo-metadata.json');
+if (existsSync(metadataFile)) {
+  for (const page of JSON.parse(readFileSync(metadataFile, 'utf8'))) {
+    for (const index of [0, 1]) {
+      const values = Object.fromEntries(['nl', 'en', 'de'].map(language => [language, page[language][index]]));
+      for (const alias of Object.values(values)) catalog[alias] = values;
+    }
+  }
+}
 mkdirSync(path.join(root, 'assets/i18n'), { recursive: true });
 const routeFile = path.join(directory, 'route-map.json');
 const routes = existsSync(routeFile) ? JSON.parse(readFileSync(routeFile, 'utf8')) : {};
