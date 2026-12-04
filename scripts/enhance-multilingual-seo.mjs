@@ -25,7 +25,9 @@ for (const record of files) {
   // Published legal evidence and payment screens do not belong in this SEO pass.
   if (record.file.startsWith('legal/') || !record.canonical || isNoindex(record.html)) continue;
   const pathname = new URL(record.canonical).pathname;
-  let html = record.html;
+  // Use one newline convention before inserting head tags so Windows and CI
+  // produce identical whitespace around generated metadata.
+  let html = record.html.replaceAll('\r\n', '\n');
   const spec = metadataByRoute.get(pathname);
   if (spec) {
     const values = spec.item[record.lang];
