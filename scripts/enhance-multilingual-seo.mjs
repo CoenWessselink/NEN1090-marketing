@@ -18,6 +18,8 @@ const labels = { nl: 'Taal', en: 'Language', de: 'Sprache' };
 const names = { nl: 'Nederlands', en: 'English', de: 'Deutsch' };
 const locales = { nl: 'nl_NL', en: 'en_GB', de: 'de_DE' };
 const keyOf = pathname => pathname.replace(/\/index\.html$|\.html$/, '').replace(/\/$/, '') || '/';
+const siblingFile = join(root, 'scripts/seo-route-siblings.json');
+const generatedSiblings = new Set(existsSync(siblingFile) ? JSON.parse(readFileSync(siblingFile, 'utf8')) : []);
 const { files } = collectPages(root);
 let changed = 0, localisedLinks = 0, routeSiblings = 0;
 
@@ -77,11 +79,16 @@ for (const record of files) {
 // sibling HTML source keeps the existing clean canonical URL directly served,
 // matching original EN/NL pages without changing established language URLs.
 for (const record of files) {
-  if (!record.file.endsWith('/index.html') || !record.canonical || isNoindex(record.html) || record.file.startsWith('legal/')) continue;
+  if (!record.file.endsWith('/index.html') || !record.canonical || record.file.startsWith('legal/')) continue;
   const pathname = new URL(record.canonical).pathname;
   if (pathname.endsWith('/')) continue;
-  const sibling = join(root, pathname.slice(1) + '.html');
-  if (!existsSync(sibling)) { copyFileSync(join(root, record.file), sibling); routeSiblings++; }
+  const name = pathname.slice(1) + '.html';
+  const sibling = join(root, name);
+  if (generatedSiblings.has(name)) copyFileSync(join(root, record.file), sibling);
+  else if (!existsSync(sibling) && !isNoindex(record.html)) {
+    copyFileSync(join(root, record.file), sibling); generatedSiblings.add(name); routeSiblings++;
+  }
 }
+writeFileSync(siblingFile, JSON.stringify([...generatedSiblings].sort(), null, 2) + '\n');
 writeFileSync(translationsFile, JSON.stringify(Object.fromEntries(Object.entries(translations).sort(([a], [b]) => a.localeCompare(b))), null, 2) + '\n');
 console.log(`Multilingual SEO: updated ${changed} HTML files, localised ${localisedLinks} source links, created ${routeSiblings} direct canonical routes.`);
