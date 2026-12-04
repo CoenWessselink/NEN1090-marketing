@@ -113,7 +113,7 @@ function listFiles(dir) {
   for (const entry of entries) {
     if (entry === 'node_modules' || entry === '.git' || entry === 'dist') continue;
     const absolute = join(dir, entry);
-    const relative = normalize(absolute.slice(root.length + 1));
+    const relative = normalize(absolute.slice(root.length + 1)).replaceAll('\\', '/');
     const stat = statSync(absolute);
     if (stat.isDirectory()) files.push(...listFiles(absolute));
     else files.push(relative);
