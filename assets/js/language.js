@@ -13,7 +13,12 @@
   const pathLanguage = valid(location.pathname.match(/^\/(nl|de|en)(?:\/|$)/)?.[1]);
   const cookie = () => valid(document.cookie.split('; ').find(item => item.startsWith('wip_language='))?.split('=')[1]);
   const stored = () => { try { return valid(localStorage.getItem('wip_language')); } catch { return null; } };
-  let language = valid(params.get('lang')) || pathLanguage || cookie() || stored() || sourceLanguage;
+  // A published language URL wins over a remembered preference. In particular,
+  // the English root URL must not silently render Dutch under an English canonical.
+  const sourceRoute = location.pathname.replace(/\/index\.html$|\.html$/, '').replace(/\/$/, '') || '/';
+  const indexablePage = !/noindex/i.test(document.querySelector('meta[name="robots"]')?.content || '');
+  const publishedLanguage = indexablePage && window.WIP_LANGUAGE_ROUTES?.[sourceRoute] ? sourceLanguage : null;
+  let language = valid(params.get('lang')) || pathLanguage || publishedLanguage || cookie() || stored() || sourceLanguage;
   const catalog = window.WIP_TEXTS || {};
   const labels = new Map();
   const attributes = [];
@@ -127,6 +132,7 @@
   function updateLinks() {
     document.querySelectorAll('a[href]').forEach(link => {
       const href = link.getAttribute('href');
+      if (link.hasAttribute('data-wip-locale-link')) return;
       if (!href || href.startsWith('#') || (link.closest('[data-no-translate]') && !link.closest('[data-legal-ui]'))) return;
       link.href = url(href);
     });
@@ -169,6 +175,10 @@
     if (note) note.textContent = say('Dit document is in de oorspronkelijke taal gepubliceerd. De taalkeuze vertaalt de bediening; de juridische brontekst blijft ongewijzigd.', 'This document is published in its original language. The language setting translates the interface; the legal source text remains unchanged.', 'Dieses Dokument ist in seiner Originalsprache veröffentlicht. Die Sprachauswahl übersetzt die Bedienoberfläche; der rechtliche Originaltext bleibt unverändert.');
     document.querySelectorAll('video').forEach(video => {
       for (const track of Array.from(video.textTracks || [])) track.mode = track.language === language ? 'showing' : 'disabled';
+    });
+    document.querySelectorAll('[data-wip-locale-link]').forEach(link => {
+      if (link.getAttribute('data-wip-locale-link') === language) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
     });
     updateLinks();
   }

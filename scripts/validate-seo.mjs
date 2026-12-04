@@ -79,7 +79,7 @@ for (const [url, record] of pages) {
   }
 }
 
-const headers = readFileSync(join(root, '_headers'), 'utf8');
+const headers = readFileSync(join(root, '_headers'), 'utf8').replaceAll('\r\n', '\n');
 for (const route of policy.transactionRoutes) {
   for (const path of [route, `${route}/`, `${route}.html`, `${route}/index.html`]) {
     const block = headers.split(/\n\s*\n/).find((item) => item.trim().startsWith(`${path}\n`));

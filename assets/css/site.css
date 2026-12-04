@@ -96,3 +96,8 @@
 .article-depth,.article-review{width:min(1248px,calc(100% - 64px));margin-inline:auto}
 @media(max-width:820px){.article-depth,.article-review{width:calc(100% - 40px)}}
 @media(max-width:540px){.article-depth,.article-review{width:calc(100% - 36px)}}
+
+/* Crawlable language navigation also works without JavaScript. */
+.wip-language-links{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;padding-block:1.25rem;border-top:1px solid rgba(148,163,184,.22)}
+.wip-language-links a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.wip-language-links a[aria-current=page]{font-weight:700}

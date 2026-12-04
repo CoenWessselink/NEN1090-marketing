@@ -1,0 +1,182 @@
+[
+  {
+    "route": "/",
+    "en": [
+      "Weld inspection software & CE dossiers | WeldInspect Pro",
+      "Manage weld inspections, WPS records, photos, material traceability and CE dossiers in one project workflow. Explore WeldInspect Pro and its interactive demo."
+    ],
+    "nl": [
+      "Lasinspectiesoftware & CE-dossiers | WeldInspect Pro",
+      "Beheer lasinspecties, WPS-documenten, foto's, materiaaltraceerbaarheid en CE-dossiers in één projectomgeving. Bekijk de demo van WeldInspect Pro."
+    ],
+    "de": [
+      "Software für Schweißprüfungen & CE-Dossiers | WeldInspect Pro",
+      "Schweißprüfungen, WPS-Dokumente, Fotos, Materialrückverfolgbarkeit und CE-Dossiers in einem Projektablauf verwalten. WeldInspect Pro in der Demo ansehen."
+    ]
+  },
+  {
+    "route": "/platform",
+    "en": [
+      "Welding quality management platform | WeldInspect Pro",
+      "Connect projects, weld registers, inspections, documents and reporting. See how WeldInspect Pro supports welding quality management from preparation to handover."
+    ],
+    "nl": [
+      "Platform voor laskwaliteit en projectdossiers | WeldInspect Pro",
+      "Verbind projecten, lasregisters, inspecties, documenten en rapportage. Ontdek het werkproces van voorbereiding tot overdracht in WeldInspect Pro."
+    ],
+    "de": [
+      "Plattform für Schweißqualität und Projektdossiers | WeldInspect Pro",
+      "Projekte, Schweißnahtregister, Prüfungen, Dokumente und Berichte verbinden. Entdecken Sie den Arbeitsablauf von der Vorbereitung bis zur Übergabe."
+    ]
+  },
+  {
+    "route": "/inspections",
+    "en": [
+      "Digital weld inspections and findings | WeldInspect Pro",
+      "Record weld inspection results, photos and findings in the right project. Track open actions and keep supporting evidence together with WeldInspect Pro."
+    ],
+    "nl": [
+      "Digitale lasinspecties en bevindingen | WeldInspect Pro",
+      "Leg resultaten, foto's en bevindingen van lasinspecties vast bij het juiste project. Volg open punten op en houd inspectiebewijs samen in WeldInspect Pro."
+    ],
+    "de": [
+      "Digitale Schweißprüfungen und Befunde | WeldInspect Pro",
+      "Prüfergebnisse, Fotos und Befunde dem richtigen Projekt zuordnen. Offene Maßnahmen verfolgen und Nachweise für Schweißprüfungen in WeldInspect Pro bündeln."
+    ]
+  },
+  {
+    "route": "/reports",
+    "en": [
+      "Weld inspection reports and project records | WeldInspect Pro",
+      "Bring weld inspection results, photos and project evidence into clear reports. Prepare document handover from the records already held in WeldInspect Pro."
+    ],
+    "nl": [
+      "Lasinspectierapporten en projectdocumentatie | WeldInspect Pro",
+      "Breng inspectieresultaten, foto's en projectbewijs samen in overzichtelijke rapporten. Bereid de overdracht voor vanuit uw gegevens in WeldInspect Pro."
+    ],
+    "de": [
+      "Schweißprüfberichte und Projektdokumentation | WeldInspect Pro",
+      "Prüfergebnisse, Fotos und Projektnachweise in übersichtlichen Berichten zusammenführen. Bereiten Sie die Dokumentenübergabe mit WeldInspect Pro vor."
+    ]
+  },
+  {
+    "route": "/pricing",
+    "en": [
+      "Weld inspection software pricing | WeldInspect Pro",
+      "Compare WeldInspect Pro subscriptions, billing periods and user options. Review the price and plan details before starting your weld inspection workspace."
+    ],
+    "nl": [
+      "Prijzen voor lasinspectiesoftware | WeldInspect Pro",
+      "Vergelijk abonnementen, betaalperioden en gebruikersopties van WeldInspect Pro. Bekijk de prijs en pakketgegevens voor uw lasinspectieomgeving."
+    ],
+    "de": [
+      "Preise für Schweißprüfsoftware | WeldInspect Pro",
+      "Abonnements, Abrechnungszeiträume und Benutzeroptionen von WeldInspect Pro vergleichen. Prüfen Sie Preise und Paketdetails für Ihre Schweißprüfungen."
+    ]
+  },
+  {
+    "route": "/demo",
+    "en": [
+      "Weld inspection software demo | WeldInspect Pro",
+      "Explore the interactive WeldInspect Pro demo: projects, weld inspections and reporting. Try the workflow with demonstration data or request a guided demo."
+    ],
+    "nl": [
+      "Demo van lasinspectiesoftware | WeldInspect Pro",
+      "Bekijk de interactieve demo van WeldInspect Pro met projecten, lasinspecties en rapportage. Verken de werkwijze met demogegevens of vraag uitleg aan."
+    ],
+    "de": [
+      "Demo der Schweißprüfsoftware | WeldInspect Pro",
+      "Entdecken Sie Projekte, Schweißprüfungen und Berichte in der interaktiven WeldInspect-Pro-Demo. Testen Sie den Ablauf mit Beispieldaten oder fragen Sie eine Vorführung an."
+    ]
+  },
+  {
+    "route": "/contact",
+    "en": [
+      "Contact WeldInspect Pro | Welding software questions",
+      "Discuss weld inspection software, project documentation and your team's workflow. Contact WeldInspect Pro for product questions or a guided demonstration."
+    ],
+    "nl": [
+      "Contact met WeldInspect Pro | Lasinspectiesoftware",
+      "Bespreek lasinspectiesoftware, projectdocumentatie en de werkwijze van uw team. Neem contact op met WeldInspect Pro voor productvragen of een demonstratie."
+    ],
+    "de": [
+      "Kontakt zu WeldInspect Pro | Fragen zur Schweißprüfsoftware",
+      "Besprechen Sie Schweißprüfsoftware, Projektdokumentation und die Abläufe Ihres Teams. Kontaktieren Sie WeldInspect Pro für Produktfragen oder eine Vorführung."
+    ]
+  },
+  {
+    "route": "/security",
+    "en": [
+      "Security and data handling | WeldInspect Pro",
+      "Read how WeldInspect Pro approaches access, data handling and operational security. Find security information and contact details for questions about your records."
+    ],
+    "nl": [
+      "Beveiliging en gegevensverwerking | WeldInspect Pro",
+      "Lees hoe WeldInspect Pro omgaat met toegang, gegevensverwerking en operationele beveiliging. Vind informatie en contactgegevens voor vragen over uw data."
+    ],
+    "de": [
+      "Sicherheit und Datenverarbeitung | WeldInspect Pro",
+      "Informieren Sie sich über Zugriff, Datenverarbeitung und betriebliche Sicherheit bei WeldInspect Pro. Finden Sie Kontaktmöglichkeiten für Fragen zu Ihren Daten."
+    ]
+  },
+  {
+    "route": "/en-1090-software",
+    "en": [
+      "EN 1090 documentation software | WeldInspect Pro",
+      "Organise weld inspections, WPS references, material certificates and project evidence for EN 1090 documentation workflows with WeldInspect Pro."
+    ],
+    "nl": [
+      "EN 1090-documentatiesoftware | WeldInspect Pro",
+      "Organiseer lasinspecties, WPS-verwijzingen, materiaalcertificaten en projectbewijs voor documentatie rond EN 1090. Bekijk de werkwijze in WeldInspect Pro."
+    ],
+    "de": [
+      "Software für EN-1090-Dokumentation | WeldInspect Pro",
+      "Schweißprüfungen, WPS-Verweise, Werkstoffzeugnisse und Projektnachweise für die Dokumentation rund um EN 1090 mit WeldInspect Pro organisieren."
+    ]
+  },
+  {
+    "route": "/weld-inspection-software",
+    "en": [
+      "Weld inspection software for steel fabrication | WeldInspect Pro",
+      "Manage weld records, inspections, photos and follow-up for steel fabrication projects. Keep findings connected to their supporting evidence in WeldInspect Pro."
+    ],
+    "nl": [
+      "Lasinspectiesoftware voor de staalbouw | WeldInspect Pro",
+      "Beheer lassen, inspecties, foto's en opvolging voor staalbouwprojecten. Verbind bevindingen aan het juiste bewijs en project met WeldInspect Pro."
+    ],
+    "de": [
+      "Schweißprüfsoftware für den Stahlbau | WeldInspect Pro",
+      "Schweißnahtdaten, Prüfungen, Fotos und Folgeaufgaben in Stahlbauprojekten verwalten. Befunde und Nachweise im richtigen Projekt mit WeldInspect Pro verbinden."
+    ]
+  },
+  {
+    "route": "/material-traceability-software",
+    "en": [
+      "Material traceability software for welding | WeldInspect Pro",
+      "Link materials, heat numbers and certificates to welding project records. Keep traceability evidence accessible alongside inspections in WeldInspect Pro."
+    ],
+    "nl": [
+      "Materiaaltraceerbaarheid voor lasprojecten | WeldInspect Pro",
+      "Koppel materialen, heatnummers en certificaten aan uw lasprojecten. Houd traceerbaarheidsgegevens en inspectiebewijs bij elkaar in WeldInspect Pro."
+    ],
+    "de": [
+      "Materialrückverfolgbarkeit für Schweißprojekte | WeldInspect Pro",
+      "Werkstoffe, Schmelzennummern und Zeugnisse den Schweißprojekten zuordnen. Rückverfolgbarkeit und Prüfnachweise gemeinsam in WeldInspect Pro verwalten."
+    ]
+  },
+  {
+    "route": "/ce-dossier-software",
+    "en": [
+      "CE dossier software for steel projects | WeldInspect Pro",
+      "Build the project documentation for your CE dossier as work progresses. Connect weld records, inspections, certificates and open actions with WeldInspect Pro."
+    ],
+    "nl": [
+      "CE-dossiersoftware voor staalbouwprojecten | WeldInspect Pro",
+      "Bouw de projectdocumentatie voor uw CE-dossier op tijdens het werk. Verbind lasgegevens, inspecties, certificaten en open punten in WeldInspect Pro."
+    ],
+    "de": [
+      "CE-Dossier-Software für Stahlbauprojekte | WeldInspect Pro",
+      "Die Projektdokumentation für Ihr CE-Dossier während der Ausführung aufbauen. Schweißnahtdaten, Prüfungen, Zeugnisse und offene Maßnahmen verknüpfen."
+    ]
+  }
+]

@@ -196,10 +196,10 @@ test('generated variants preserve outbound URLs from their original source',()=>
   }
 });
 
-function languageApi(){
+function languageApi({route='/nl/checkout?lang=de',sourceLang='nl',storedLanguage=null}={}){
   const element=()=>({dataset:{},setAttribute(){},addEventListener(){},append(){},prepend(){}});
-  const document={documentElement:{lang:'nl'},title:'Fixture',cookie:'',body:element(),querySelectorAll:()=>[],querySelector:()=>null,createTreeWalker:()=>({nextNode:()=>null}),createElement:element};
-  const sandbox={document,location:new URL(origin+'/nl/checkout?lang=de'),URL,URLSearchParams,NodeFilter:{SHOW_TEXT:4},localStorage:{getItem:()=>null,setItem(){}},history:{replaceState(){}},addEventListener(){},dispatchEvent(){},CustomEvent:class{},WIP_LANGUAGE_ROUTES:routeMap};
+  const document={documentElement:{lang:sourceLang},title:'Fixture',cookie:'',body:element(),querySelectorAll:()=>[],querySelector:()=>null,createTreeWalker:()=>({nextNode:()=>null}),createElement:element};
+  const sandbox={document,location:new URL(origin+route),URL,URLSearchParams,NodeFilter:{SHOW_TEXT:4},localStorage:{getItem:()=>storedLanguage,setItem(){}}, history:{replaceState(){}},addEventListener(){},dispatchEvent(){},CustomEvent:class{},WIP_LANGUAGE_ROUTES:routeMap};
   sandbox.window=sandbox;vm.runInNewContext(readFileSync(path.join(root,'assets/js/language.js'),'utf8'),sandbox);
   return sandbox.WIPLanguage;
 }
@@ -236,4 +236,40 @@ test('interactive demo entries preserve locale and the separate guided enquiry f
     assert.equal(result.pathname,'/demo/');
     assert.equal(result.searchParams.get('lang'),language);
   }
+});
+
+
+test('indexable clean canonical routes have HTML siblings to prevent directory redirects',()=>{
+  const {pages}=collectPages(root);
+  for(const [url,record] of pages){
+    const pathname=new URL(url).pathname;
+    if(isNoindex(record.html)||redirectMap.has(pathname)||pathname.endsWith('/'))continue;
+    const route=localRouteFile(pathname,root);
+    assert.equal(route,pathname.slice(1)+'.html',`${pathname}: canonical would redirect to a directory URL`);
+  }
+});
+
+test('all indexable language families have native links usable without JavaScript',()=>{
+  const {pages}=collectPages(root);
+  for(const [url,record] of pages){
+    if(isNoindex(record.html)||redirectMap.has(new URL(url).pathname))continue;
+    const group=routeMap[clean(url)];if(!group)continue;
+    const links=[...record.html.matchAll(/<a\b[^>]*>/gi)].map(match=>attributes(match[0])).filter(link=>Object.hasOwn(link,'data-wip-locale-link'));
+    for(const language of supported){
+      const target=links.find(link=>link['data-wip-locale-link']===language);
+      assert.ok(target,`${url}: missing native ${language} language link`);
+      assert.equal(new URL(target.href,origin).href,origin+group[language],`${url}: wrong native ${language} destination`);
+      assert.equal(target.hreflang,language);
+      assert.equal(target.lang,language);
+    }
+  }
+});
+
+
+test('canonical language URLs take precedence over a stale saved language',()=>{
+  assert.equal(languageApi({route:'/',sourceLang:'en',storedLanguage:'nl'}).get(),'en');
+  assert.equal(languageApi({route:'/pricing',sourceLang:'en',storedLanguage:'de'}).get(),'en');
+  assert.equal(languageApi({route:'/nl/',sourceLang:'nl',storedLanguage:'de'}).get(),'nl');
+  assert.equal(languageApi({route:'/de/',sourceLang:'de',storedLanguage:'nl'}).get(),'de');
+  assert.equal(languageApi({route:'/?lang=de',sourceLang:'en',storedLanguage:'nl'}).get(),'de');
 });
