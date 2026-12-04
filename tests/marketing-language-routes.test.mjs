@@ -273,3 +273,13 @@ test('canonical language URLs take precedence over a stale saved language',()=>{
   assert.equal(languageApi({route:'/de/',sourceLang:'de',storedLanguage:'nl'}).get(),'de');
   assert.equal(languageApi({route:'/?lang=de',sourceLang:'en',storedLanguage:'nl'}).get(),'de');
 });
+
+
+test('core page metadata stays aligned when switching between every language',()=>{
+  const sandbox={window:{}};vm.runInNewContext(readFileSync(path.join(root,'assets/i18n/catalog.js'),'utf8'),sandbox);
+  for(const page of JSON.parse(readFileSync(path.join(root,'scripts/seo-metadata.json'),'utf8'))){
+    for(const source of supported)for(const target of supported)for(const index of [0,1]){
+      assert.equal(sandbox.window.WIP_TEXTS[page[source][index]]?.[target],page[target][index],`${page.route}: ${source} to ${target} metadata ${index}`);
+    }
+  }
+});
