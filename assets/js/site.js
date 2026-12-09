@@ -191,11 +191,27 @@
         const title = document.createElement('h2'); title.id = 'image-dialog-title';
         const close = document.createElement('button'); close.type = 'button'; close.className = 'image-dialog-close'; close.autofocus = true;
         label(close, text('Sluiten', 'Close')); close.addEventListener('click', () => dialog.close());
-        heading.append(title, close);
+        const zoom = document.createElement('button');
+        zoom.type = 'button';
+        zoom.className = 'image-dialog-close';
+        zoom.setAttribute('aria-pressed', 'false');
+        label(zoom, text('Ware grootte', 'Actual size', 'Originalgröße'));
+        zoom.addEventListener('click', () => {
+          const expanded = zoom.getAttribute('aria-pressed') !== 'true';
+          zoom.setAttribute('aria-pressed', String(expanded));
+          dialog.classList.toggle('actual-size', expanded);
+        });
+        heading.append(title, zoom, close);
         const image = document.createElement('img');
         const caption = document.createElement('p'); caption.className = 'image-dialog-caption';
         label(caption, text('Productvoorbeeld uit de demo-omgeving. Druk op Escape om te sluiten.', 'Product example from the demo environment. Press Escape to close.'));
-        dialog.append(heading, image, caption); document.body.append(dialog);
+        const viewport = document.createElement('div');
+        viewport.className = 'image-dialog-viewport';
+        viewport.tabIndex = 0;
+        viewport.setAttribute('role', 'region');
+        viewport.setAttribute('aria-labelledby', 'image-dialog-title');
+        viewport.append(image);
+        dialog.append(heading, viewport, caption); document.body.append(dialog);
         dialog.addEventListener('close', () => { if (trigger?.isConnected) trigger.focus(); });
         dialog.addEventListener('click', (click) => {
           if (click.target !== dialog) return;
@@ -206,7 +222,10 @@
       const description = link.querySelector('img')?.alt || link.closest('figure')?.querySelector('img')?.alt || 'WeldInspect Pro';
       dialog.querySelector('h2').textContent = description;
       const image = dialog.querySelector('img'); image.src = url.href; image.alt = description;
+      dialog.classList.remove('actual-size');
+      dialog.querySelector('[aria-pressed]').setAttribute('aria-pressed','false');
       dialog.showModal();
+      dialog.querySelector('.image-dialog-viewport').scrollTo(0,0);
       track('product_screen_opened', { screen: url.pathname, source: location.pathname });
     });
   }

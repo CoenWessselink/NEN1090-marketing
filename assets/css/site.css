@@ -101,3 +101,10 @@
 .wip-language-links{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;padding-block:1.25rem;border-top:1px solid rgba(148,163,184,.22)}
 .wip-language-links a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:.2em}
 .wip-language-links a[aria-current=page]{font-weight:700}
+
+.image-dialog-heading { flex-wrap: wrap; }
+.image-dialog-heading h2 { flex: 1 1 12rem; }
+.image-dialog-viewport { max-height: 65vh; max-height: 65dvh; overflow: auto; overscroll-behavior: contain; }
+.image-dialog-viewport img { display: block; max-height: 65vh; max-height: 65dvh; }
+.image-dialog.actual-size .image-dialog-viewport img { width: auto; max-width: none; max-height: none; }
+.image-dialog button[aria-pressed="true"] { background: var(--navy); color: white; }
