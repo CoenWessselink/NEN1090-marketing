@@ -108,3 +108,8 @@
 .image-dialog-viewport img { display: block; max-height: 65vh; max-height: 65dvh; }
 .image-dialog.actual-size .image-dialog-viewport img { width: auto; max-width: none; max-height: none; }
 .image-dialog button[aria-pressed="true"] { background: var(--navy); color: white; }
+
+/* Keep the compact header stable while its menu controller starts. */
+@media (max-width:1080px) and (scripting:enabled) {
+  html:not(.menu-enhanced) .site-header .mobile-menu { display:none; }
+}
