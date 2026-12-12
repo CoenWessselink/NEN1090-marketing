@@ -283,3 +283,26 @@ test('core page metadata stays aligned when switching between every language',()
     }
   }
 });
+
+test('localized product pages show real demo assets, trial and prices in each language',()=>{
+  const texts = JSON.parse(readFileSync(path.join(root,'scripts/i18n/home.json'),'utf8'));
+  for (const language of supported) {
+    const route = language === 'en' ? '/' : '/'+language+'/';
+    const {html} = readRoute(route);
+    const hero = html.match(/<section class="home-hero">([\s\S]*?)<\/section>/)[1];
+    const workflow = html.match(/<div class="container workflow-links">([\s\S]*?)<section/)[1];
+    for (const entry of texts) assert.ok((hero+workflow).includes(entry[language]),entry[language]);
+    const links = [...(hero+workflow).matchAll(/<a\b[^>]*href="(\/[^"]*)"/g)]
+      .map(match=>match[1]).filter(href=>!href.startsWith('/assets/'));
+    assert.equal(links.length,5,'trial, prices and three real product links');
+    for (const href of links) assert.equal(languageOf(readRoute(href).html),language,href);
+    assert.ok(html.includes('CWS Projectmanagement &amp; Engineering'));
+    assert.ok(html.includes('mailto:info@weldinspectpro.com'));
+    assert.ok(html.includes('name="twitter:image:alt" content="'+texts.at(-1)[language]+'"'));
+    const schema = [...html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].flatMap(match=>JSON.parse(match[1]));
+    const software = schema.find(item=>item['@type']==='SoftwareApplication');
+    assert.equal(software.url,origin+route);
+    assert.equal(software.publisher['@id'],schema.find(item=>item['@type']==='Organization')['@id']);
+    assert.ok(hero.includes('href="'+new URL(software.screenshot).pathname+'"'));
+  }
+});

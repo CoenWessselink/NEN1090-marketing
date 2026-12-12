@@ -36,6 +36,11 @@ const extra = {
   'Card': { nl: 'Creditcard', en: 'Card', de: 'Kreditkarte' },
   'SEPA direct debit': { nl: 'SEPA-incasso', en: 'SEPA direct debit', de: 'SEPA-Lastschrift' },
 };
+const home = JSON.parse(readFileSync(path.join(directory, 'home.json'), 'utf8'));
+for (const values of home) {
+  if (!values.nl || !values.de || !values.en) throw new Error('Missing homepage translation');
+  for (const alias of Object.values(values)) catalog[alias] = values;
+}
 for (const values of Object.values(extra)) for (const alias of Object.values(values)) catalog[alias] = values;
 // SEO metadata also changes in place when visitors switch language. Register
 // these source-controlled values even if an older UI inventory omitted them.

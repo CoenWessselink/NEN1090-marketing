@@ -97,7 +97,7 @@
         if (key) attributes.push({ element, name, key, current: element.getAttribute(name) });
       }
     });
-    document.querySelectorAll('meta[name="description"],meta[property="og:title"],meta[property="og:description"],meta[name="twitter:title"],meta[name="twitter:description"]').forEach(element => {
+    document.querySelectorAll('meta[name="description"],meta[property="og:title"],meta[property="og:description"],meta[name="twitter:title"],meta[name="twitter:description"],meta[property="og:image:alt"],meta[name="twitter:image:alt"]').forEach(element => {
       const source = element.getAttribute('content') || '';
       metadataNodes.push({ element, source, current: source });
     });
@@ -110,7 +110,10 @@
     if (!value || typeof value !== 'object') return value;
     const result = Object.fromEntries(Object.entries(value).map(([key, item]) => [key, localiseSchema(item)]));
     for (const key of ['name', 'headline', 'description', 'text', 'about']) if (typeof result[key] === 'string') result[key] = t(result[key]);
-    if (Object.hasOwn(result, 'inLanguage')) result.inLanguage = legalPage ? sourceLanguage : language;
+    if (result['@type'] === 'SoftwareApplication' && result['@id'] === 'https://weldinspectpro.com/#software') {
+      result.url = document.querySelector('link[rel="canonical"]')?.href || result.url;
+    }
+    if (Object.hasOwn(result, 'inLanguage') && !Array.isArray(result.inLanguage)) result.inLanguage = legalPage ? sourceLanguage : language;
     if (result['@type'] === 'WebPage') {
       result.inLanguage = legalPage ? sourceLanguage : language;
       result.name = document.title;

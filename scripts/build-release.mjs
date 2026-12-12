@@ -1,4 +1,4 @@
-import { cp, mkdir, readdir, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, extname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
@@ -27,7 +27,17 @@ for (const name of ['index.html', 'nl/index.html', '404.html', '_headers', '_red
 }
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
-for (const name of files.sort()) await cp(join(root, name), join(output, name), { recursive: false });
+// The common footer is added once in the static release. Keep versioned legal
+// evidence and every other page without the commercial footer byte-for-byte.
+for (const name of files.sort()) {
+  const target = join(output, name);
+  await cp(join(root, name), target, { recursive: false });
+  if (!name.endsWith('.html') || /(^|\/)(?:legal|privacy|terms|dpa|algemene-voorwaarden|login|inloggen)(?:[./]|$)/.test(name)) continue;
+  const html = await readFile(target, 'utf8');
+  const published = html.replace('<div class="container copyright"><span>© 2026 WeldInspect Pro</span>',
+    '<div class="container copyright"><span>© 2026 WeldInspect Pro · <span translate="no">CWS Projectmanagement &amp; Engineering</span></span>');
+  if (published !== html) await writeFile(target, published, 'utf8');
+}
 const performanceAssets = await preparePerformanceAssets(output, files);
 const imageAssets = performanceAssets.filter(asset => asset.target.endsWith('.webp'));
 console.log(`Prepared ${performanceAssets.length} content-addressed assets; lossless screenshots ${imageAssets.reduce((sum, asset) => sum + asset.originalBytes, 0)} → ${imageAssets.reduce((sum, asset) => sum + asset.optimizedBytes, 0)} bytes.`);

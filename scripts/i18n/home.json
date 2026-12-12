@@ -1,0 +1,52 @@
+[
+  {
+    "nl": "Van lasnummer",
+    "en": "From weld ID",
+    "de": "Von der Nahtnummer"
+  },
+  {
+    "nl": "tot inspectierapport.",
+    "en": "to inspection report.",
+    "de": "zum Prüfbericht."
+  },
+  {
+    "nl": "Bekijk de prijzen",
+    "en": "View pricing",
+    "de": "Preise ansehen"
+  },
+  {
+    "nl": "Inspecteren",
+    "en": "Inspect",
+    "de": "Prüfen"
+  },
+  {
+    "nl": "Leg per las de bevindingen vast.",
+    "en": "Record the findings for each weld.",
+    "de": "Befunde je Schweißnaht erfassen."
+  },
+  {
+    "nl": "Documenteren",
+    "en": "Document",
+    "de": "Dokumentieren"
+  },
+  {
+    "nl": "Koppel bewijs aan het CE-dossier.",
+    "en": "Link evidence to the CE dossier.",
+    "de": "Nachweise der CE-Akte zuordnen."
+  },
+  {
+    "nl": "Rapporteren",
+    "en": "Report",
+    "de": "Berichten"
+  },
+  {
+    "nl": "Deel het inspectierapport als PDF.",
+    "en": "Share the inspection report as a PDF.",
+    "de": "Prüfbericht als PDF weitergeben."
+  },
+  {
+    "nl": "Lasser aan het werk in een staalwerkplaats",
+    "en": "Welder at work in a steel fabrication workshop",
+    "de": "Schweißer bei der Arbeit in einer Stahlbauwerkstatt"
+  }
+]
