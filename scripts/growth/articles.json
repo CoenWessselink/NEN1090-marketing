@@ -1,0 +1,682 @@
+[
+  {
+    "slug": "weldinspect-pro-weldeye",
+    "source": "https://www.weldeye.com/solutions/quality-management",
+    "nl": {
+      "title": "WeldInspect Pro of WeldEye voor de werkplaats?",
+      "description": "Volg één werkorder van lasinstructie tot foto en rapport. Vergelijk wat lasser en inspecteur bij de overdracht nodig hebben.",
+      "sections": [
+        [
+          "Dezelfde las, twee gebruikers",
+          "Bij een serie kozijnen werkt de lasser aan K12. De inspecteur krijgt na de dienst twaalf bijna identieke onderdelen. Geef beide medewerkers het nummer K12 en vraag ze onafhankelijk de actuele instructie en de inspectiefoto te vinden."
+        ],
+        [
+          "Werkorders in WeldEye",
+          "Met de mobiele app van WeldEye kunnen lassers werkorders ontvangen, lasmethodebeschrijvingen raadplegen en voortgang melden. Laat de leverancier op jullie apparatuur tonen welke gegevens via de verbindingsmodule binnenkomen en welk abonnement daarbij hoort."
+        ],
+        [
+          "Inspecties in WeldInspect Pro",
+          "Open de las van K12 in WeldInspect Pro. Koppel de foto en de open actie aan de bevinding en controleer de WPS-verwijzing. Laat de volgende dienst vanuit het project achterhalen welk bewijs nog ontbreekt."
+        ],
+        [
+          "Wat kost de overdracht?",
+          "Leg de tijd voor opzoeken en opnieuw invoeren apart vast. Drie minuten dubbel werk per onderdeel kosten bij twaalf stuks al 36 minuten. Neem apparatuur, gebruikers en begeleiding mee in beide offertes."
+        ]
+      ],
+      "steps": [
+        "Maak een proeforder voor K12 met een WPS-referentie.",
+        "Laat de tweede dienst één open actie terugzoeken.",
+        "Noteer de zoektijd en het aantal dubbele invoeren."
+      ]
+    },
+    "en": {
+      "title": "WeldInspect Pro or WeldEye on the shop floor?",
+      "description": "Follow a work order from welding instructions to photos and reporting. Compare what welders and inspectors need at handover.",
+      "sections": [
+        [
+          "One weld, two users",
+          "A welder is working on frame K12. After the shift, an inspector receives twelve almost identical frames. Give both people the ID K12 and ask them to find the current instruction and inspection photo independently."
+        ],
+        [
+          "Work orders in WeldEye",
+          "The WeldEye mobile app lets welders receive work orders, consult welding procedure specifications and report progress. Ask the supplier to demonstrate which data the connectivity module captures on your equipment and which subscription applies."
+        ],
+        [
+          "Inspections in WeldInspect Pro",
+          "Open the weld on K12 in WeldInspect Pro. Record the photo and open action with the finding and check the WPS reference. Ask the next shift to identify outstanding evidence from the project record."
+        ],
+        [
+          "What does handover cost?",
+          "Time retrieval and re-entry separately. Three minutes of duplicate entry on each of twelve frames adds up to 36 minutes. Include hardware, users and training in both quotes."
+        ]
+      ],
+      "steps": [
+        "Create a trial order for K12 with a WPS reference.",
+        "Ask the second shift to find one open action.",
+        "Record lookup time and duplicate entries."
+      ]
+    },
+    "de": {
+      "title": "WeldInspect Pro oder WeldEye in der Werkstatt?",
+      "description": "Verfolgen Sie einen Auftrag von der Schweißanweisung bis zum Fotobericht. Was brauchen Schweißer und Prüfer bei der Übergabe?",
+      "sections": [
+        [
+          "Eine Naht, zwei Nutzer",
+          "Ein Schweißer arbeitet an Rahmen K12. Nach Schichtende erhält der Prüfer zwölf fast identische Rahmen. Geben Sie beiden die Kennung K12 und lassen Sie sie unabhängig voneinander die aktuelle Anweisung und das Prüffoto suchen."
+        ],
+        [
+          "Aufträge in WeldEye",
+          "Mit der mobilen App von WeldEye können Schweißer Aufträge empfangen, Schweißanweisungen einsehen und Fortschritte melden. Lassen Sie sich zeigen, welche Daten das Verbindungsmodul an Ihren Geräten erfasst und welches Abo dafür erforderlich ist."
+        ],
+        [
+          "Prüfungen in WeldInspect Pro",
+          "Öffnen Sie die Naht von K12 in WeldInspect Pro. Erfassen Sie Foto und offene Maßnahme zum Befund und prüfen Sie die WPS-Referenz. Lassen Sie die nächste Schicht im Projekt nach fehlenden Nachweisen suchen."
+        ],
+        [
+          "Was kostet die Übergabe?",
+          "Messen Sie Suchzeit und erneute Eingabe getrennt. Drei Minuten Doppelerfassung pro Rahmen ergeben bei zwölf Stück 36 Minuten. Berücksichtigen Sie Geräte, Nutzer und Schulung in beiden Angeboten."
+        ]
+      ],
+      "steps": [
+        "Legen Sie einen Testauftrag für K12 mit WPS-Referenz an.",
+        "Lassen Sie die zweite Schicht eine offene Maßnahme suchen.",
+        "Notieren Sie Suchzeit und Anzahl der Doppelerfassungen."
+      ]
+    }
+  },
+  {
+    "slug": "weldinspect-pro-weldcube",
+    "source": "https://www.fronius.com/-/media/microsites/sus-23---products/downloads/pw_bro_weldcube_en.pdf#page=13",
+    "nl": {
+      "title": "WeldInspect Pro en WeldCube Premium vergelijken",
+      "description": "Test hoe gegevens uit de lasmachine en een visuele inspectie bij dezelfde las terechtkomen. Gebruik één proefstuk en twee afzonderlijke rapporten.",
+      "sections": [
+        [
+          "Een console met twee lassen",
+          "Op console C08 zitten twee vergelijkbare lassen. Een machinebestand bevat twee tijdstippen, de inspecteur heeft een foto van de linkerzijde. Kan een collega vaststellen welke registratie bij die foto hoort als de productievolgorde verandert?"
+        ],
+        [
+          "Wat WeldCube vastlegt",
+          "Fronius vermeldt voor WeldCube Premium onder meer gemiddelden per lasnaad, lastijd en export van lasgegevens naar CSV en PDF. Laat bij de demonstratie de identificatievelden in de export aanwijzen. Controleer of de eigen machineversie die gegevens levert."
+        ],
+        [
+          "Van foto naar rapport",
+          "Gebruik in WeldInspect Pro twee lasrecords, C08-L en C08-R. Voeg de overzichtsfoto toe bij C08-L en leg de documentreferentie vast. Laat een tweede persoon de koppeling controleren aan de hand van de tekening."
+        ],
+        [
+          "Een koppeling aantonen",
+          "Meet hoeveel handelingen nodig zijn om beide stukken terug te vinden. Als automatische uitwisseling belangrijk is, laat die met eigen voorbeeldbestanden demonstreren. Een geslaagde CSV-export bewijst alleen dat het bestand beschikbaar is."
+        ]
+      ],
+      "steps": [
+        "Geef beide lassen een eigen code op de proefschets.",
+        "Verwissel de volgorde van de twee exportregels.",
+        "Vraag een collega de juiste regel voor de foto aan te wijzen."
+      ]
+    },
+    "en": {
+      "title": "Compare WeldInspect Pro with WeldCube Premium",
+      "description": "Test how machine data and a visual inspection can be traced to the same weld. Use one sample part and two separate reports.",
+      "sections": [
+        [
+          "One bracket, two welds",
+          "Bracket C08 has two similar welds. A machine file contains two timestamps and the inspector has a photo of the left side. Can a colleague link the correct record to the photo if production order changes?"
+        ],
+        [
+          "What WeldCube records",
+          "Fronius lists per-weld averages, welding time and CSV and PDF exports for WeldCube Premium. Ask to see the identifiers in an exported file and check whether your machine version supplies those fields."
+        ],
+        [
+          "From photo to report",
+          "In WeldInspect Pro, use two weld records, C08-L and C08-R. Attach the overview photo to C08-L and record the document reference. Ask a second person to check the association against the drawing."
+        ],
+        [
+          "Demonstrating a link",
+          "Count the steps needed to retrieve both records. If automated exchange matters, request a demonstration with your own sample files. A successful CSV export only establishes that the file is available."
+        ]
+      ],
+      "steps": [
+        "Give both welds separate IDs on a trial sketch.",
+        "Reverse the order of the two exported rows.",
+        "Ask a colleague to identify the row matching the photo."
+      ]
+    },
+    "de": {
+      "title": "WeldInspect Pro und WeldCube Premium im Vergleich",
+      "description": "Prüfen Sie, wie Maschinendaten und Sichtprüfung derselben Naht zugeordnet werden. Nutzen Sie ein Musterteil und zwei getrennte Berichte.",
+      "sections": [
+        [
+          "Eine Konsole mit zwei Nähten",
+          "Konsole C08 hat zwei ähnliche Nähte. Eine Maschinendatei enthält zwei Zeitstempel, der Prüfer hat ein Foto der linken Seite. Kann ein Kollege bei geänderter Fertigungsfolge den passenden Eintrag zuordnen?"
+        ],
+        [
+          "Was WeldCube erfasst",
+          "Fronius nennt für WeldCube Premium unter anderem Nahtmittelwerte, Schweißzeit und Datenexport als CSV und PDF. Lassen Sie sich die Kennungen im Export zeigen und prüfen Sie die Unterstützung Ihrer Geräteversion."
+        ],
+        [
+          "Vom Foto zum Bericht",
+          "Verwenden Sie in WeldInspect Pro die Nahtdatensätze C08-L und C08-R. Hinterlegen Sie das Übersichtsfoto bei C08-L und erfassen Sie den Dokumentverweis. Lassen Sie die Zuordnung anhand der Zeichnung gegenprüfen."
+        ],
+        [
+          "Eine Zuordnung nachweisen",
+          "Zählen Sie die Schritte bis zum Auffinden beider Belege. Wenn automatischer Austausch wichtig ist, verlangen Sie eine Vorführung mit eigenen Beispieldateien. Ein erfolgreicher CSV-Export belegt zunächst die Verfügbarkeit der Datei."
+        ]
+      ],
+      "steps": [
+        "Vergeben Sie zwei Nahtnummern auf der Testskizze.",
+        "Vertauschen Sie die Reihenfolge der beiden Exportzeilen.",
+        "Lassen Sie einen Kollegen die zum Foto passende Zeile zeigen."
+      ]
+    }
+  },
+  {
+    "slug": "weldinspect-pro-weldtrace",
+    "source": "https://support.weldtrace.com/portal/en/kb/articles/nde-compliance-reports",
+    "nl": {
+      "title": "WeldInspect Pro of WeldTrace voor inspectierapporten?",
+      "description": "Vergelijk rapportage over onderzoeksaanvragen en de opvolging van individuele bevindingen met een voorbeeld van twintig lassen.",
+      "sections": [
+        [
+          "Een vraag over aantallen",
+          "In een oefenproject staan twintig voltooide lassen. Voor vijf is onderzoek aangevraagd en bij vier is een uitslag ontvangen. Eén daarvan vraagt opvolging. De vijfde aanvraag en de open vervolgactie horen op verschillende werklijsten."
+        ],
+        [
+          "Rapportage in WeldTrace",
+          "WeldTrace beschrijft een projectrapport per onderzoeksmethode met aanvragen en resultaten. Vraag welke lassen meetellen wanneer een heronderzoek wordt toegevoegd en hoe de onderliggende lijst vanuit het overzicht bereikbaar is."
+        ],
+        [
+          "Opvolging in WeldInspect Pro",
+          "Zoek de las met de bevinding in WeldInspect Pro. Controleer de inspectiefoto, de opmerking en de open actie in het project. Laat zien welk rapport erbij hoort en hoe het team later de uitkomst van de vervolgactie terugvindt."
+        ],
+        [
+          "Vergelijk dezelfde telling",
+          "Vier uitslagen op vijf aanvragen is 80 procent. Vier unieke lassen met een uitslag op twintig voltooide lassen is 20 procent. Schrijf bij elk getal de teller en noemer op. Deze oefencijfers geven geen normgrens aan."
+        ]
+      ],
+      "steps": [
+        "Registreer vijf aanvragen met verschillende lasnummers.",
+        "Voeg een tweede rapport voor één las toe.",
+        "Tel de unieke lassen, rapporten en open acties afzonderlijk."
+      ]
+    },
+    "en": {
+      "title": "WeldInspect Pro or WeldTrace for inspection reports?",
+      "description": "Compare reporting on examination requests with follow-up on individual findings using a sample of twenty welds.",
+      "sections": [
+        [
+          "A question of counts",
+          "A sample project has twenty completed welds. Five examinations have been requested and four results have arrived. One requires follow-up. The fifth request and the open follow-up action belong on different worklists."
+        ],
+        [
+          "Reporting in WeldTrace",
+          "WeldTrace describes a project report that groups requests and results by examination method. Ask which welds count when a repeat examination is added and how to reach the underlying list from the summary."
+        ],
+        [
+          "Follow-up in WeldInspect Pro",
+          "Find the weld with the finding in WeldInspect Pro. Review the photo, comment and open action in the project. Identify the related report and demonstrate how the team can retrieve the outcome later."
+        ],
+        [
+          "Compare like counts",
+          "Four results from five requests gives 80 percent. Four distinct welds with results out of twenty completed welds gives 20 percent. Label the numerator and denominator for each figure. These example figures set no inspection requirement."
+        ]
+      ],
+      "steps": [
+        "Record five requests with different weld IDs.",
+        "Add a second report for one weld.",
+        "Count distinct welds, reports and open actions separately."
+      ]
+    },
+    "de": {
+      "title": "WeldInspect Pro oder WeldTrace für Prüfberichte?",
+      "description": "Vergleichen Sie die Auswertung von Prüfanforderungen und die Verfolgung einzelner Befunde anhand von zwanzig Nähten.",
+      "sections": [
+        [
+          "Eine Frage der Zählweise",
+          "In einem Musterprojekt sind zwanzig Nähte fertig. Fünf Prüfungen wurden angefordert, vier Ergebnisse liegen vor. Eines erfordert eine Folgemaßnahme. Die fünfte Anforderung und die offene Maßnahme gehören auf getrennte Arbeitslisten."
+        ],
+        [
+          "Berichte in WeldTrace",
+          "WeldTrace beschreibt einen Projektbericht mit Anforderungen und Ergebnissen je Prüfverfahren. Fragen Sie, welche Nähte bei einer Nachprüfung zählen und wie Sie aus der Übersicht zur Einzelliste gelangen."
+        ],
+        [
+          "Nachverfolgung in WeldInspect Pro",
+          "Suchen Sie die Naht mit dem Befund in WeldInspect Pro. Prüfen Sie Foto, Kommentar und offene Maßnahme im Projekt. Zeigen Sie den zugehörigen Bericht und wie das Team später das Ergebnis wiederfindet."
+        ],
+        [
+          "Gleiche Bezugsgrößen vergleichen",
+          "Vier Ergebnisse bei fünf Anforderungen ergeben 80 Prozent. Vier verschiedene Nähte mit Ergebnis bei zwanzig fertigen Nähten ergeben 20 Prozent. Halten Sie Zähler und Nenner fest. Die Beispielwerte sind keine Prüfvorgabe."
+        ]
+      ],
+      "steps": [
+        "Erfassen Sie fünf Anforderungen mit verschiedenen Nahtnummern.",
+        "Ergänzen Sie einen zweiten Bericht zu einer Naht.",
+        "Zählen Sie Nähte, Berichte und offene Maßnahmen getrennt."
+      ]
+    }
+  },
+  {
+    "slug": "weldinspect-pro-weldcloud",
+    "source": "https://esab.com/gb/eur_en/products-solutions/product/welding-equipment/software/weldcloud-productivity/",
+    "nl": {
+      "title": "WeldInspect Pro en WeldCloud Productivity per ploeg",
+      "description": "Vergelijk boogtijd, verbruik en de overdracht van open inspecties. Bepaal welke informatie de productieleider en kwaliteitsmedewerker nodig hebben.",
+      "sections": [
+        [
+          "De dagstart",
+          "Twee ploegen schrijven elk acht uur op project P30. De eerste ploeg heeft meer boogtijd, de tweede heeft drie inspecties afgehandeld. Vraag beide leveranciers hoe je de cijfers afbakent per ploeg, project en periode."
+        ],
+        [
+          "Verbruik in WeldCloud Productivity",
+          "ESAB noemt boogtijd, het aantal lassessies en draad- en gasverbruik als meetwaarden. Vraag voor een toestel dat beide ploegen gebruiken hoe een sessie aan de juiste ploeg wordt toegerekend."
+        ],
+        [
+          "Wat staat nog open?",
+          "Gebruik WeldInspect Pro om bij P30 de bevindingen met foto’s en opmerkingen te bekijken. Laat een collega bepalen welke actie nog nodig is. Meet hoeveel tijd het kost om de bijbehorende las en het rapport terug te vinden."
+        ],
+        [
+          "Kosten per ploeg",
+          "ESAB vermeldt een jaarlijkse machinelicentie voor Productivity. Laat bij vier machines en zes medewerkers beide offertes uitsplitsen naar licenties, uitrusting en invoering. Deel de jaarkosten door het verwachte aantal ploegdiensten."
+        ]
+      ],
+      "steps": [
+        "Kies één gedeelde machine en één project.",
+        "Leg een ploegwissel en een open inspectie vast.",
+        "Vergelijk zoektijd en kosten bij hetzelfde aantal diensten."
+      ]
+    },
+    "en": {
+      "title": "WeldInspect Pro and WeldCloud Productivity by shift",
+      "description": "Compare arc time, consumption and open inspection handovers. Identify what the production lead and quality inspector each need.",
+      "sections": [
+        [
+          "The shift meeting",
+          "Two crews each log eight hours on project P30. The first records more arc time, the second completes three inspections. Ask each supplier how you can isolate data for a crew, project and period."
+        ],
+        [
+          "Consumption in WeldCloud Productivity",
+          "ESAB lists arc time, welding sessions and wire and gas consumption as metrics. For equipment shared between crews, ask how each session is attributed to the appropriate shift."
+        ],
+        [
+          "What is outstanding?",
+          "Use WeldInspect Pro to review findings with photos and notes for P30. Ask a colleague to identify the outstanding action. Time how long it takes to locate the corresponding weld and report."
+        ],
+        [
+          "Cost per shift",
+          "ESAB lists an annual machine licence for Productivity. For four machines and six employees, request both quotes split into licensing, equipment and setup. Divide annual costs by the expected number of shifts."
+        ]
+      ],
+      "steps": [
+        "Choose one shared machine and one project.",
+        "Record a shift change and a pending inspection.",
+        "Compare retrieval time and cost for the same number of shifts."
+      ]
+    },
+    "de": {
+      "title": "WeldInspect Pro und WeldCloud Productivity je Schicht",
+      "description": "Vergleichen Sie Lichtbogenzeit, Verbrauch und Übergabe offener Prüfungen. Welche Daten brauchen Fertigungsleitung und Qualitätssicherung?",
+      "sections": [
+        [
+          "Die Schichtbesprechung",
+          "Zwei Teams buchen jeweils acht Stunden auf P30. Das erste hat mehr Lichtbogenzeit, das zweite erledigt drei Prüfungen. Fragen Sie beide Anbieter, wie sich Daten nach Team, Projekt und Zeitraum abgrenzen lassen."
+        ],
+        [
+          "Verbrauch in WeldCloud Productivity",
+          "ESAB nennt Lichtbogenzeit, Anzahl der Schweißvorgänge sowie Draht- und Gasverbrauch. Fragen Sie bei gemeinsam genutzten Geräten nach der Zuordnung jedes Vorgangs zur jeweiligen Schicht."
+        ],
+        [
+          "Was ist noch offen?",
+          "Sehen Sie in WeldInspect Pro die Befunde mit Fotos und Anmerkungen zu P30 durch. Lassen Sie einen Kollegen die offene Maßnahme bestimmen und messen Sie die Suchzeit für Naht und Bericht."
+        ],
+        [
+          "Kosten je Schicht",
+          "ESAB nennt für Productivity eine jährliche Maschinenlizenz. Lassen Sie für vier Geräte und sechs Personen Lizenzen, Ausstattung und Einführung getrennt ausweisen. Teilen Sie die Jahreskosten durch die erwartete Schichtzahl."
+        ]
+      ],
+      "steps": [
+        "Wählen Sie ein gemeinsam genutztes Gerät und ein Projekt.",
+        "Erfassen Sie einen Schichtwechsel und eine offene Prüfung.",
+        "Vergleichen Sie Suchzeit und Kosten bei gleicher Schichtzahl."
+      ]
+    }
+  },
+  {
+    "slug": "weldinspect-pro-excel",
+    "source": "https://support.microsoft.com/en-us/excel/use-autofilter-to-filter-your-data",
+    "nl": {
+      "title": "Lasregistratie in Excel of WeldInspect Pro?",
+      "description": "Test met een herinspectie of foto’s, rapporten en eerdere bevindingen terug te vinden zijn. Vergelijk ook de tijd die de dossiercontrole vraagt.",
+      "sections": [
+        [
+          "Zet een klein register op",
+          "Maak in Excel een tabel met project, lasnummer, inspectiedatum, resultaat, rapportnummer en fotolink. Neem voor een herinspectie een nieuwe regel op. Zo blijven twee inspecties van las W17 herkenbaar aan hun eigen rapportnummer."
+        ],
+        [
+          "Controleer de filters",
+          "Met AutoFilter kun je rijen selecteren op de waarden in meerdere kolommen. Filter eerst op W17 en controleer beide rapporten. Voeg daarna de statusfilter toe. Controleer vóór export of verborgen regels in de overdracht moeten komen."
+        ],
+        [
+          "Dezelfde casus in WeldInspect Pro",
+          "Zoek de las op in het project en open de inspectiegegevens. Controleer of een collega de betrokken foto, opmerking en vervolgactie vanuit de las kan reconstrueren. Leg ook vast welke documenten apart moeten worden meegestuurd."
+        ],
+        [
+          "Wanneer loont overstappen?",
+          "Bij twintig controles per week levert drie minuten minder zoekwerk per controle één uur per week op. Reken met de gemeten tijd en trek de uren voor inrichting en training af. Test ook of de ontvanger de links met eigen rechten kan openen."
+        ]
+      ],
+      "steps": [
+        "Gebruik hetzelfde rapport en dezelfde foto in beide proeven.",
+        "Laat een collega zonder uitleg beide inspecties opzoeken.",
+        "Noteer ontbrekende bijlagen en de tijd tot een volledig dossier."
+      ]
+    },
+    "en": {
+      "title": "Weld logging in Excel or WeldInspect Pro?",
+      "description": "Use a reinspection to test whether photos, reports and earlier findings remain accessible. Compare the time spent checking the file.",
+      "sections": [
+        [
+          "Start with a small register",
+          "Create an Excel table with project, weld ID, inspection date, result, report ID and photo link. Add a row for each reinspection. This keeps two inspections on weld W17 identifiable by their separate report IDs."
+        ],
+        [
+          "Check the filters",
+          "AutoFilter can select rows using values in several columns. Filter by W17 and confirm both reports are present. Then apply the status filter. Before exporting, check whether the handover should include hidden rows."
+        ],
+        [
+          "The same case in WeldInspect Pro",
+          "Locate the weld within the project and open its inspection details. Check whether a colleague can reconstruct the photo, comment and follow-up action from the weld record. List documents that need separate delivery."
+        ],
+        [
+          "When is a switch worthwhile?",
+          "At twenty reviews per week, saving three minutes per review frees up one hour a week. Use measured times and deduct setup and training hours. Check whether recipients can open links with their own permissions."
+        ]
+      ],
+      "steps": [
+        "Use the same report and photo in both trials.",
+        "Ask a colleague to find both inspections without guidance.",
+        "Note missing attachments and the time to complete the file."
+      ]
+    },
+    "de": {
+      "title": "Nahtdokumentation in Excel oder WeldInspect Pro?",
+      "description": "Prüfen Sie anhand einer Nachprüfung, ob Fotos, Berichte und frühere Befunde auffindbar bleiben. Vergleichen Sie den Zeitaufwand der Aktenprüfung.",
+      "sections": [
+        [
+          "Eine kleine Liste anlegen",
+          "Erstellen Sie eine Excel-Tabelle mit Projekt, Nahtnummer, Prüfdatum, Ergebnis, Bericht und Fotolink. Legen Sie für die Nachprüfung eine neue Zeile an. Beide Prüfungen von W17 bleiben über ihre Berichtsnummern erkennbar."
+        ],
+        [
+          "Filter prüfen",
+          "Mit AutoFilter lassen sich Zeilen nach Werten in mehreren Spalten auswählen. Filtern Sie nach W17 und prüfen Sie beide Berichte. Ergänzen Sie den Statusfilter. Klären Sie vor dem Export, ob ausgeblendete Zeilen zur Übergabe gehören."
+        ],
+        [
+          "Derselbe Fall in WeldInspect Pro",
+          "Öffnen Sie die Prüfdaten der Naht im Projekt. Prüfen Sie, ob ein Kollege Foto, Kommentar und Folgemaßnahme vom Nahteintrag aus zuordnen kann. Erfassen Sie separat zu übergebende Dokumente."
+        ],
+        [
+          "Wann lohnt sich ein Wechsel?",
+          "Bei zwanzig Kontrollen pro Woche spart eine um drei Minuten kürzere Suche eine Stunde pro Woche. Verwenden Sie gemessene Zeiten und ziehen Sie Einrichtung und Schulung ab. Prüfen Sie die Links mit den Rechten des Empfängers."
+        ]
+      ],
+      "steps": [
+        "Verwenden Sie denselben Bericht und dasselbe Foto in beiden Tests.",
+        "Lassen Sie beide Prüfungen ohne Hilfestellung suchen.",
+        "Notieren Sie fehlende Anlagen und die Zeit bis zur vollständigen Akte."
+      ]
+    }
+  },
+  {
+    "slug": "weld-id",
+    "source": "",
+    "nl": {
+      "title": "Lasnummers beheren bij een tekeningrevisie",
+      "description": "Voorkom verwarring wanneer dezelfde las op meerdere tekeningen staat. Gebruik een vaste code en registreer wijzigingen per revisie.",
+      "sections": [
+        [
+          "Bepaal wat uniek is",
+          "Op tekening 301 en 302 staat allebei een las 07. Een zoekopdracht op 07 levert twee resultaten. Combineer voor dit project het projectnummer, onderdeelmerk en lasnummer tot P18-B24-07. Voeg bij identieke exemplaren een stuknummer toe."
+        ],
+        [
+          "Bewaar de revisie apart",
+          "Op revisie B is alleen het aanzicht verplaatst. De fysieke las blijft dezelfde. Behoud de lascode en registreer bij elk rapport welke tekeningsversie de inspecteur gebruikte. Zo blijft het eerste rapport bij revisie A vindbaar."
+        ],
+        [
+          "Als een las vervalt",
+          "Een wijziging kan één oude verbinding vervangen door twee nieuwe. Markeer de oude registratie als vervallen en leg de relatie met beide opvolgers vast. Laat de verantwoordelijke bepalen welke eerdere stukken nog van toepassing zijn."
+        ],
+        [
+          "Test de zoekroute",
+          "Begin bij een rapport uit revisie A en zoek de huidige positie op tekening B. Herhaal de controle in omgekeerde volgorde vanaf de tekening. Leg vast bij welke stap meerdere mogelijke lassen overblijven en verfijn de code."
+        ]
+      ],
+      "steps": [
+        "Kies twee tekeningen met hetzelfde lokale lasnummer.",
+        "Noteer de code en de tekeningsversie in aparte velden.",
+        "Controleer de relatie van rapport naar tekening en terug."
+      ]
+    },
+    "en": {
+      "title": "Managing weld IDs across drawing revisions",
+      "description": "Keep welds identifiable across drawings. Use a stable reference and document changes for each revision.",
+      "sections": [
+        [
+          "Define uniqueness",
+          "Drawings 301 and 302 both show a weld numbered 07. Searching for 07 returns two matches. Combine the project, piece mark and weld number as P18-B24-07. Add an instance number for identical physical pieces."
+        ],
+        [
+          "Keep the revision separate",
+          "Revision B only moves the view on the page. The physical weld is unchanged. Retain the weld ID and record the drawing version used for each inspection. The first report can still be found under revision A."
+        ],
+        [
+          "When a weld is removed",
+          "A change may replace one joint with two new ones. Mark the old entry as superseded and link it to both successors. Ask the responsible person to establish which earlier records still apply."
+        ],
+        [
+          "Test retrieval",
+          "Start with a report from revision A and locate the current position on drawing B. Repeat the check in reverse from the drawing. Record any step yielding several possible welds and refine the reference."
+        ]
+      ],
+      "steps": [
+        "Select two drawings with the same local weld number.",
+        "Record the ID and drawing revision in separate fields.",
+        "Check the relationship from report to drawing and back."
+      ]
+    },
+    "de": {
+      "title": "Nahtnummern bei Zeichnungsänderungen verwalten",
+      "description": "Halten Sie Nähte über mehrere Zeichnungen hinweg eindeutig. Verwenden Sie feste Kennungen und dokumentieren Sie Änderungen je Revision.",
+      "sections": [
+        [
+          "Eindeutigkeit festlegen",
+          "Auf den Zeichnungen 301 und 302 steht jeweils eine Naht 07. Die Suche liefert zwei Treffer. Kombinieren Sie Projekt, Bauteilposition und Nahtnummer zu P18-B24-07. Ergänzen Sie bei gleichen Teilen eine Stücknummer."
+        ],
+        [
+          "Revision getrennt führen",
+          "In Revision B wurde nur die Ansicht verschoben. Die Naht bleibt gleich. Behalten Sie die Kennung und erfassen Sie je Bericht den verwendeten Zeichnungsstand. Der erste Bericht bleibt unter Revision A auffindbar."
+        ],
+        [
+          "Wenn eine Naht entfällt",
+          "Eine Änderung kann eine Verbindung durch zwei neue ersetzen. Kennzeichnen Sie den alten Eintrag als entfallen und verweisen Sie auf beide Nachfolger. Lassen Sie die weitere Gültigkeit früherer Belege durch die zuständige Person klären."
+        ],
+        [
+          "Suchweg testen",
+          "Gehen Sie von einem Bericht aus Revision A zur aktuellen Position in B. Wiederholen Sie die Suche von der Zeichnung aus. Halten Sie mehrdeutige Treffer fest und präzisieren Sie die Kennung."
+        ]
+      ],
+      "steps": [
+        "Wählen Sie zwei Zeichnungen mit gleicher lokaler Nahtnummer.",
+        "Erfassen Sie Kennung und Zeichnungsstand getrennt.",
+        "Prüfen Sie die Zuordnung in beide Richtungen."
+      ]
+    }
+  },
+  {
+    "slug": "photo-log",
+    "source": "",
+    "nl": {
+      "title": "Fotobewijs bij een lasinspectie ordenen",
+      "description": "Maak een detailfoto terugvindbaar met een overzichtsfoto, een vaste bestandsnaam en een verwijzing naar de juiste inspectieronde.",
+      "sections": [
+        [
+          "Begin met de locatie",
+          "Een detailopname van een kolomvoet laat zelden zien om welke kolom het gaat. Maak eerst een overzicht waarop as, onderdeelmerk of tijdelijke identificatie herkenbaar is. Noteer vanaf welke zijde de foto is genomen."
+        ],
+        [
+          "Koppel het detail",
+          "Gebruik voor de overzichtsfoto P6-K9-W03-R1-01 en voor het detail P6-K9-W03-R1-02. Hier staat R1 voor de inspectieronde. Geef de codes een korte legenda zodat een collega R1 kan onderscheiden van een tekeningrevisie."
+        ],
+        [
+          "Bewaar het origineel",
+          "Als je met een pijl een plek wilt aanwijzen, bewaar de gemarkeerde versie als aparte kopie. Verwijs in de bevinding naar het origineel en de markering. Bewaar bij een volgende ronde de nieuwe beelden onder R2."
+        ],
+        [
+          "Controleer de overdracht",
+          "Open de gedeelde map met de rechten van de ontvanger. Zoek uitsluitend vanuit het rapport de twee beelden terug. Controleer ook of de bestanden geen overbodige persoonsgegevens of gegevens van andere projecten bevatten."
+        ]
+      ],
+      "steps": [
+        "Maak één overzicht en één detail per voorbeeldlocatie.",
+        "Noteer de kijkrichting bij het lasnummer.",
+        "Test de fotolinks vanuit het gedeelde rapport."
+      ]
+    },
+    "en": {
+      "title": "Organising photographs for a weld inspection",
+      "description": "Make a detail photo easy to locate with an overview, a consistent file name and a reference to the correct inspection round.",
+      "sections": [
+        [
+          "Start with the location",
+          "A close-up of a column base rarely identifies the column. Take a wider view showing a grid reference, piece mark or temporary ID first. Note which side you photographed."
+        ],
+        [
+          "Link the detail",
+          "Use P6-K9-W03-R1-01 for the overview and P6-K9-W03-R1-02 for the detail. Here R1 means inspection round. Supply a short key so colleagues can distinguish it from a drawing revision."
+        ],
+        [
+          "Keep the original",
+          "If an arrow helps locate an area, save the annotated image separately. Reference the original and the annotated copy in the finding. Store images from the next inspection under R2."
+        ],
+        [
+          "Check the handover",
+          "Open the shared folder with recipient permissions. Use only the report to find both images. Check for unnecessary personal details or information from unrelated projects."
+        ]
+      ],
+      "steps": [
+        "Capture one overview and one detail for each sample location.",
+        "Record the viewing direction alongside the weld ID.",
+        "Test photo links from the shared report."
+      ]
+    },
+    "de": {
+      "title": "Prüffotos einer Schweißnaht zuordnen",
+      "description": "Ordnen Sie Detailfotos durch eine Übersicht, einheitliche Dateinamen und Verweise auf den richtigen Prüfdurchgang zu.",
+      "sections": [
+        [
+          "Mit dem Ort beginnen",
+          "Auf einer Nahaufnahme eines Stützenfußes ist die Stütze oft nicht erkennbar. Erfassen Sie zuerst eine Übersicht mit Achse, Positionsnummer oder vorläufiger Kennung. Vermerken Sie die Aufnahmerichtung."
+        ],
+        [
+          "Detail verknüpfen",
+          "Verwenden Sie P6-K9-W03-R1-01 für die Übersicht und P6-K9-W03-R1-02 für das Detail. R1 bezeichnet hier den Prüfdurchgang. Eine kurze Legende vermeidet Verwechslungen mit dem Zeichnungsstand."
+        ],
+        [
+          "Original aufbewahren",
+          "Speichern Sie ein Bild mit Markierungspfeil als eigene Kopie. Verweisen Sie im Befund auf Original und Markierung. Legen Sie die Bilder des nächsten Durchgangs unter R2 ab."
+        ],
+        [
+          "Übergabe prüfen",
+          "Öffnen Sie den freigegebenen Ordner mit Empfängerrechten. Suchen Sie beide Bilder allein anhand des Berichts. Prüfen Sie die Dateien auf unnötige personenbezogene Angaben oder Inhalte anderer Projekte."
+        ]
+      ],
+      "steps": [
+        "Erstellen Sie je Beispielstelle eine Übersicht und ein Detail.",
+        "Notieren Sie die Blickrichtung zur Nahtnummer.",
+        "Testen Sie die Fotolinks im übergebenen Bericht."
+      ]
+    }
+  },
+  {
+    "slug": "dossier-index",
+    "source": "",
+    "nl": {
+      "title": "Een lasdossier controleren vóór overdracht",
+      "description": "Vind ontbrekende documenten, dubbele meldingen en verlopen links met een dossierindex en een korte controle door een collega.",
+      "sections": [
+        [
+          "Maak een lijst per bouwdeel",
+          "Start met de afgesproken opleverlijst. Neem voor elk verwacht document bouwdeel, referentie, revisie, verantwoordelijke en vindplaats op. Vul bij een ontbrekend stuk alvast de referentie in zodat de leemte zichtbaar blijft."
+        ],
+        [
+          "Tel unieke rapporten",
+          "Een rapport kan vier lassen behandelen en daardoor vier keer in het lasregister staan. Tel unieke rapportnummers per revisie en vergelijk die lijst met de bestanden. Controleer daarna of alle vier de lassen in het document terugkomen."
+        ],
+        [
+          "Geef open punten een eigenaar",
+          "Bij rapport R52 ontbreekt de bijlage met foto’s. Noteer wie de bijlage opvraagt en wanneer die wordt verwacht. Houd de ontvangst van het bestand en de inhoudelijke beoordeling als afzonderlijke stappen bij."
+        ],
+        [
+          "Controleer het pakket zoals het aankomt",
+          "Laat een collega de definitieve kopie in een andere map openen. Zo vallen verwijzingen naar lokale schijven op. Geef de overdracht een eigen versienummer en leg bij een aanvulling vast welke bestanden zijn vervangen."
+        ]
+      ],
+      "steps": [
+        "Vergelijk het dossier met de afgesproken documentenlijst.",
+        "Zoek één rapport op dat meerdere lassen omvat.",
+        "Open de eindversie met de rechten van de ontvanger."
+      ]
+    },
+    "en": {
+      "title": "Checking a weld dossier before handover",
+      "description": "Find missing documents, duplicate entries and expired links with a file index and a short peer review.",
+      "sections": [
+        [
+          "List records by assembly",
+          "Start with the agreed deliverables. List assembly, reference, revision, owner and location for every expected document. Add the expected reference for a missing file so the gap remains visible."
+        ],
+        [
+          "Count unique reports",
+          "One report covering four welds may appear four times in the weld log. Count distinct report numbers by revision and compare them with the files. Then confirm that all four welds appear in the report."
+        ],
+        [
+          "Assign outstanding items",
+          "Report R52 lacks its photo attachment. Record who will request it and when it is expected. Track receipt and technical review as two separate steps."
+        ],
+        [
+          "Test the delivered package",
+          "Ask a colleague to open the final copy in a different folder to reveal links to local drives. Assign a version to the handover and document which files change in a later supplement."
+        ]
+      ],
+      "steps": [
+        "Compare the dossier with the agreed document list.",
+        "Find one report covering multiple welds.",
+        "Open the final version with recipient permissions."
+      ]
+    },
+    "de": {
+      "title": "Schweißakte vor der Übergabe prüfen",
+      "description": "Finden Sie fehlende Unterlagen, doppelte Einträge und abgelaufene Links mit einem Verzeichnis und einer Gegenprüfung.",
+      "sections": [
+        [
+          "Verzeichnis je Baugruppe",
+          "Beginnen Sie mit dem vereinbarten Lieferumfang. Erfassen Sie Baugruppe, Referenz, Revision, Zuständigkeit und Ablageort je Dokument. Tragen Sie auch die Referenz fehlender Unterlagen ein, damit die Lücke sichtbar bleibt."
+        ],
+        [
+          "Eindeutige Berichte zählen",
+          "Ein Bericht über vier Nähte kann viermal in der Nahtliste stehen. Zählen Sie eindeutige Berichtsnummern je Revision und gleichen Sie sie mit den Dateien ab. Prüfen Sie danach alle vier Nähte im Bericht."
+        ],
+        [
+          "Offene Punkte zuordnen",
+          "Bei Bericht R52 fehlt die Fotoanlage. Vermerken Sie, wer sie anfordert und wann sie erwartet wird. Dokumentieren Sie Eingang und fachliche Prüfung getrennt."
+        ],
+        [
+          "Das Übergabepaket testen",
+          "Lassen Sie die Endfassung in einem anderen Ordner öffnen. So werden Verweise auf lokale Laufwerke sichtbar. Vergeben Sie einen Versionsstand für die Übergabe und vermerken Sie bei Nachlieferungen die ersetzten Dateien."
+        ]
+      ],
+      "steps": [
+        "Vergleichen Sie die Akte mit der vereinbarten Dokumentenliste.",
+        "Suchen Sie einen Bericht über mehrere Nähte.",
+        "Öffnen Sie die Endfassung mit Empfängerrechten."
+      ]
+    }
+  }
+]
