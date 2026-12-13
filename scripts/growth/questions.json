@@ -1,0 +1,101 @@
+{
+  "nl": {
+    "items": [
+      [
+        "Welke gegevens leg ik vast met een lasinspectie-app?",
+        "Selecteer eerst het project, het lasnummer en de tekeningrevisie. Voeg daarna de datum, inspecteur, waarneming en eventuele foto toe. Een foto van drie naast elkaar liggende lassen blijft bruikbaar als je de juiste naad op het overzicht markeert.",
+        "Lasinspecties digitaal vastleggen",
+        "/nl/las-controle-app"
+      ],
+      [
+        "Hoe maak ik een lasrapport voor één levering?",
+        "Filter het lasregister op de onderdelen van de levering. Controleer of elke vermelde las naar het juiste rapport verwijst. Geef open bevindingen een eigen regel met een verantwoordelijke en een vervolgdatum.",
+        "Rapportage van lasinspecties",
+        "/nl/lasinspectie-rapportage"
+      ],
+      [
+        "Wat koppel ik aan een WPS-register?",
+        "Leg per las de gebruikte instructie en de revisie vast. Verwijs apart naar de uitvoerende lasser en diens kwalificatiedocument. Zo kan een beoordelaar beide documenten terugvinden als een instructie later wijzigt.",
+        "WPS en lasserskwalificaties",
+        "/nl/wps-wpq-documentatie"
+      ],
+      [
+        "Hoe orden ik EN 1090-documentatie per bouwdeel?",
+        "Maak een index met onderdeelnummer, documentsoort, revisie en status. Gebruik de afgesproken dossierlijst als uitgangspunt. Als één rapport meerdere onderdelen dekt, verwijs dan vanuit elke regel naar datzelfde bestand.",
+        "Documentatie voor EN 1090",
+        "/nl/en-1090-documentatie"
+      ]
+    ],
+    "sample": [
+      "Documentenindex per las",
+      "Onderdeel;Lasnummer;Tekening;Revisie;Rapport;Open actie\nL01;W-01;T-100;B;R-08;\nL01;W-02;T-100;B;R-08;Foto koppelen\nL02;W-03;T-101;A;;Rapport opvragen",
+      "Twee lassen verwijzen naar rapport R-08. Bij W-03 ontbreekt de rapportverwijzing. Een ingevulde regel zegt op zichzelf niets over de technische vrijgave."
+    ]
+  },
+  "en": {
+    "items": [
+      [
+        "What should I record in a weld inspection app?",
+        "Start with the project, weld ID and drawing revision. Add the date, inspector, observation and any photos. When a photo shows three adjacent welds, mark the relevant joint on the overview.",
+        "Record weld inspections digitally",
+        "/weld-inspection-app"
+      ],
+      [
+        "How do I prepare a weld report for a single delivery?",
+        "Filter the weld log by the parts in the shipment. Check that each weld points to the correct report. Give outstanding findings a separate line with an owner and follow-up date.",
+        "Weld inspection reporting",
+        "/weld-inspection-report-software"
+      ],
+      [
+        "What should I link to a WPS register?",
+        "Record which procedure and revision were used for each weld. Reference the welder and the qualification record separately. A reviewer can then locate both documents even if the procedure changes later.",
+        "WPS and welder qualifications",
+        "/wps-wpq-documentation-software"
+      ],
+      [
+        "How do I organise EN 1090 documentation by assembly?",
+        "Index the part number, document type, revision and status against the agreed handover list. If one report covers several components, link each row to the same file.",
+        "EN 1090 documentation",
+        "/en/en-1090-documentatie"
+      ]
+    ],
+    "sample": [
+      "Document index by weld",
+      "Part;Weld ID;Drawing;Revision;Report;Open action\nL01;W-01;T-100;B;R-08;\nL01;W-02;T-100;B;R-08;Link photo\nL02;W-03;T-101;A;;Request report",
+      "Two welds point to report R-08. W-03 has no report reference yet. A completed entry alone does not establish technical acceptance."
+    ]
+  },
+  "de": {
+    "items": [
+      [
+        "Was erfasse ich in einer App zur Schweißnahtprüfung?",
+        "Wählen Sie Projekt, Nahtnummer und Zeichnungsstand. Ergänzen Sie Datum, Prüfer, Beobachtung und gegebenenfalls ein Foto. Sind drei benachbarte Nähte zu sehen, markieren Sie die betreffende Naht auf dem Übersichtsbild.",
+        "Schweißnahtprüfungen digital erfassen",
+        "/de/weld-inspection-app"
+      ],
+      [
+        "Wie erstelle ich einen Prüfbericht für eine Lieferung?",
+        "Filtern Sie die Nahtliste nach den Teilen der Lieferung. Prüfen Sie die Berichtsverweise für jede Naht. Erfassen Sie offene Befunde in eigenen Zeilen mit Zuständigkeit und Folgetermin.",
+        "Berichte zur Schweißnahtprüfung",
+        "/de/weld-inspection-report-software"
+      ],
+      [
+        "Was verknüpfe ich mit dem WPS-Verzeichnis?",
+        "Erfassen Sie je Naht die verwendete Schweißanweisung und ihren Revisionsstand. Verweisen Sie gesondert auf den Schweißer und seinen Qualifikationsnachweis. So bleiben beide Dokumente auch nach einer Änderung der Anweisung auffindbar.",
+        "WPS und Schweißerqualifikationen",
+        "/de/wps-wpq-documentation-software"
+      ],
+      [
+        "Wie ordne ich die EN-1090-Dokumentation nach Baugruppen?",
+        "Führen Sie Bauteilnummer, Dokumentart, Revision und Status in einem Verzeichnis. Gehen Sie von der vereinbarten Übergabeliste aus. Deckt ein Bericht mehrere Bauteile ab, verweisen Sie in den betreffenden Zeilen auf dieselbe Datei.",
+        "Dokumentation nach EN 1090",
+        "/de/en-1090-documentatie"
+      ]
+    ],
+    "sample": [
+      "Dokumentenverzeichnis je Naht",
+      "Bauteil;Nahtnummer;Zeichnung;Revision;Bericht;Offene Aufgabe\nL01;W-01;T-100;B;R-08;\nL01;W-02;T-100;B;R-08;Foto zuordnen\nL02;W-03;T-101;A;;Bericht anfordern",
+      "Zwei Nähte verweisen auf Bericht R-08. Bei W-03 fehlt der Berichtsverweis. Ein ausgefüllter Eintrag allein belegt keine technische Freigabe."
+    ]
+  }
+}

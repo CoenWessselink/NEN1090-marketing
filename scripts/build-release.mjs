@@ -52,5 +52,9 @@ if (!/^[a-f\d]{40}$/i.test(revision)) throw new Error('Invalid release revision'
 await writeFile(join(output, 'release.json'), JSON.stringify({ application: 'weldinspect-marketing', revision, files: files.length }, null, 2) + '\n');
 console.log(`Prepared ${files.length} public files in dist for ${revision}. Source, documentation and dependencies are excluded.`);
 
+import { rewrite } from './knowledge.mjs';
+import { discover } from './discovery.mjs';
 import {growth} from './growth/growth.mjs';
 growth(output,2);
+rewrite(output);
+discover(output);

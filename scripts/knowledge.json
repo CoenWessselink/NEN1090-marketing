@@ -1,0 +1,986 @@
+[
+  {
+    "slug": "dossierstress-voorkomen-bij-oplevering",
+    "source": "",
+    "nl": {
+      "intro": "Een week voor oplevering ontbreken er nog drie rapporten. Twee liggen al bij de klant, het derde wacht op een handtekening. Hoe voorkom je dat je daar pas op de laatste dag achter komt? Begin bij de inhoudsopgave die de klant uiteindelijk krijgt.",
+      "sections": [
+        [
+          "Spreek af wat de klant ontvangt",
+          "Neem een fictieve order voor 12 bordessen. De klant wil per bordes één pdf en daarnaast een gezamenlijke certificatenlijst. Maak bij de start 12 regels aan voor de deelpakketten en één voor de lijst. Spreek ook de bestandsnamen af."
+        ],
+        [
+          "Maak duidelijk wie aan zet is",
+          "Geef ieder ontbrekend stuk een eigenaar en een datum. Bij ‘rapport B07 in behandeling’ blijft iedereen wachten. ‘Werkvoorbereiding vraagt de ondertekende versie op vóór donderdag’ maakt de volgende stap concreet."
+        ],
+        [
+          "Lever één bordes op proef op",
+          "Stel het pakket voor B01 samen zodra de stukken er zijn. Laat een collega vanuit de inhoudsopgave de juiste tekening, het inspectierapport en het bijbehorende certificaat vinden. Pas de indeling aan voordat je die voor de overige 11 bordessen gebruikt."
+        ],
+        [
+          "Bewaar de verzonden versie",
+          "Bewaar een kopie van het verzonden pakket met datum en ontvanger. Komt er later een correctie voor B07, vermeld dan welk bestand vervalt en stuur een aangepaste inhoudsopgave mee. Zo kan de klant de juiste versie vervangen."
+        ]
+      ],
+      "check": [
+        "Zijn de 13 onderdelen van de levering benoemd?",
+        "Weet iedereen wie de ontbrekende handtekening opvraagt?",
+        "Is de inhoudsopgave gelijk aan de verzonden bestanden?"
+      ]
+    },
+    "en": {
+      "intro": "A week before handover, three reports appear to be missing. The customer already has two and the third is waiting for a signature. To catch this earlier, start with the index the customer will use to navigate the finished handover pack.",
+      "sections": [
+        [
+          "Agree on the deliverables",
+          "Imagine an order for 12 access platforms. The customer wants one PDF per platform and a single certificate register for the entire order. Set up 12 entries for the individual packs and one for the register. Agree on file names at the same time."
+        ],
+        [
+          "Give each open item an owner",
+          "Record who will take the next step and when. If the entry for B07 just says ‘pending’, both teams may wait for each other. ‘Project coordinator to request signed copy by Thursday’ gives someone a clear task."
+        ],
+        [
+          "Try one pack first",
+          "Assemble the B01 pack as soon as the documents arrive. Ask a colleague to start with the index and find the relevant drawing, inspection report and material certificate. Adjust the layout before using it for the other 11 platforms."
+        ],
+        [
+          "Keep the copy you issued",
+          "Save the pack as sent, together with the date and recipient. If you later correct B07, identify the file it replaces and send a revised index. That gives the customer a simple way to update their records."
+        ]
+      ],
+      "check": [
+        "Does the index list all 13 deliverables?",
+        "Who will follow up on the signature?",
+        "Does the index match the files you sent?"
+      ]
+    },
+    "de": {
+      "intro": "Eine Woche vor der Übergabe fehlen laut Übersicht noch drei Berichte. Zwei liegen dem Kunden bereits vor, beim dritten fehlt eine Unterschrift. Damit solche Lücken früher auffallen, lohnt es sich, gleich zu Beginn das spätere Inhaltsverzeichnis anzulegen.",
+      "sections": [
+        [
+          "Lieferumfang abstimmen",
+          "Ein Beispiel aus der Fertigung von 12 Arbeitsbühnen. Der Kunde möchte für jede Bühne eine PDF-Datei und für den gesamten Auftrag eine gemeinsame Zeugnisliste. Legen Sie 12 Einträge für die einzelnen Bühnen und einen für die Liste an. Stimmen Sie auch die Dateinamen ab."
+        ],
+        [
+          "Zuständigkeiten festlegen",
+          "Vermerken Sie bei jedem offenen Punkt, wer bis wann tätig wird. Der Hinweis „Bericht B07 in Bearbeitung“ lässt Raum für Missverständnisse. Mit „Arbeitsvorbereitung fordert bis Donnerstag die unterschriebene Fassung an“ steht der nächste Schritt fest."
+        ],
+        [
+          "Eine Übergabe durchspielen",
+          "Stellen Sie die Unterlagen für B01 zusammen, sobald sie vorliegen. Bitten Sie einen Kollegen, über das Inhaltsverzeichnis die zugehörige Zeichnung, den Prüfbericht und das Werkstoffzeugnis zu finden. Verbessern Sie die Gliederung, bevor Sie sie für die übrigen 11 Bühnen übernehmen."
+        ],
+        [
+          "Versandstand sichern",
+          "Bewahren Sie das versandte Paket mit Datum und Empfänger auf. Wenn sich der Bericht für B07 später ändert, nennen Sie die zu ersetzende Datei und schicken Sie das aktualisierte Inhaltsverzeichnis mit. So kann der Kunde seine Unterlagen gezielt austauschen."
+        ]
+      ],
+      "check": [
+        "Sind alle 13 Positionen aufgeführt?",
+        "Wer kümmert sich um die fehlende Unterschrift?",
+        "Stimmt das Verzeichnis mit den versandten Dateien überein?"
+      ]
+    }
+  },
+  {
+    "slug": "documenten-bij-lasinspectie",
+    "source": "https://www.iso.org/standard/67259.html",
+    "nl": {
+      "intro": "Welke documenten leg je klaar voor een lasinspectie? Kies één las op de tekening en loop de vragen van de inspecteur langs. Waar zit de las, welke afspraken gelden ervoor en waar komt de uitslag terecht? Het inspectieplan van het project bepaalt welke stukken je daarbij nodig hebt.",
+      "sections": [
+        [
+          "Begin met de locatie",
+          "Stel dat een frame twee spiegelbeeldige steunen heeft. Op tekening T42 revisie C staat las L18 aan de linker steun. Geef de kijkrichting op de lasnaadtekening aan. Zo kan een inspecteur de juiste verbinding aanwijzen, ook als het frame intussen is gedraaid."
+        ],
+        [
+          "Leg de afspraken ernaast",
+          "Zoek de regel voor L18 in het inspectieplan. Noteer de afgesproken onderzoeksmethode en de verwijzing naar de beoordelingscriteria. ISO 17637 beschrijft visueel onderzoek van smeltlasverbindingen in metalen. Controleer afzonderlijk welke acceptatiecriteria het project noemt."
+        ],
+        [
+          "Verzamel de achtergrondstukken",
+          "Vraagt het project om een lasmethodebeschrijving (WPS), een lasserskwalificatie of materiaalcertificaten? Zet dan de bijbehorende nummers bij L18. Controleer of de inspecteur de genoemde versies kan openen, ook als die op een andere locatie werkt."
+        ],
+        [
+          "Reserveer een plek voor het resultaat",
+          "Rapport R31 gaat in dit voorbeeld over L18 en L19. Leg bij beide lassen het rapportnummer vast en geef per las aan waar de bevinding staat. Zo blijft een open vraag over L19 zichtbaar."
+        ]
+      ],
+      "check": [
+        "Is links op de tekening eenduidig?",
+        "Zijn de beoordelingscriteria terug te vinden?",
+        "Kun je vanuit elke las de juiste rapportregel aanwijzen?"
+      ]
+    },
+    "en": {
+      "intro": "Which documents should you have ready for a weld inspection? Pick one weld on the drawing and follow the questions an inspector will ask. Where is the joint, what was agreed for it and where will the result go? Use the project inspection plan to select the records.",
+      "sections": [
+        [
+          "Start with the location",
+          "Imagine a frame with two brackets that mirror each other. Drawing T42 revision C places weld L18 on the left bracket. Mark the viewing direction on the weld map so the inspector can identify the joint even if the frame has been turned around."
+        ],
+        [
+          "Find the inspection requirements",
+          "Look up L18 in the inspection plan. Record the specified test method and the reference for the acceptance criteria. ISO 17637 describes visual testing of fusion welds in metallic materials. Check the project documents separately for the applicable acceptance criteria."
+        ],
+        [
+          "Collect supporting records",
+          "Does the project call for a welding procedure specification (WPS), a welder qualification record or material certificates? List the relevant identifiers against L18. Check that the inspector can open the referenced versions, especially when working off site."
+        ],
+        [
+          "Plan where the result will go",
+          "In this example, report R31 covers both L18 and L19. Link the report to both welds and identify the row containing each finding. This keeps an outstanding query about L19 visible."
+        ]
+      ],
+      "check": [
+        "Is the left bracket unambiguous on the drawing?",
+        "Can the inspector locate the acceptance criteria?",
+        "Can you get from each weld to its report entry?"
+      ]
+    },
+    "de": {
+      "intro": "Welche Unterlagen sollten für eine Schweißnahtprüfung bereitliegen? Wählen Sie eine Naht auf der Zeichnung und gehen Sie die Fragen des Prüfers durch. Wo liegt die Naht, welche Vereinbarungen gelten und wo wird das Ergebnis festgehalten? Die Auswahl der Unterlagen richtet sich nach dem Prüfplan des Projekts.",
+      "sections": [
+        [
+          "Lage der Naht bestimmen",
+          "Ein Rahmen hat in diesem Beispiel zwei spiegelbildliche Konsolen. Zeichnung T42, Revision C, zeigt Naht L18 an der linken Konsole. Tragen Sie die Blickrichtung in den Schweißnahtplan ein. Damit lässt sich die Naht auch dann zuordnen, wenn der Rahmen inzwischen gedreht wurde."
+        ],
+        [
+          "Prüfvorgaben nachschlagen",
+          "Suchen Sie L18 im Prüfplan. Halten Sie das vorgesehene Prüfverfahren und den Verweis auf die Bewertungskriterien fest. ISO 17637 beschreibt die Sichtprüfung von Schmelzschweißverbindungen an metallischen Werkstoffen. Prüfen Sie gesondert, welche Annahmekriterien im Projekt vereinbart wurden."
+        ],
+        [
+          "Begleitunterlagen zusammenstellen",
+          "Sind eine Schweißanweisung (WPS), eine Schweißerprüfungsbescheinigung oder Werkstoffzeugnisse vorgesehen? Ordnen Sie die jeweiligen Nummern L18 zu. Prüfen Sie auch, ob der Prüfer die genannten Fassungen von einem anderen Standort aus öffnen kann."
+        ],
+        [
+          "Ergebnisse zuordnen",
+          "Im Beispiel umfasst Prüfbericht R31 die Nähte L18 und L19. Hinterlegen Sie bei jeder Naht die Berichtsnummer und die zugehörige Zeile. Eine offene Rückfrage zu L19 bleibt so erkennbar."
+        ]
+      ],
+      "check": [
+        "Ist die linke Konsole eindeutig gekennzeichnet?",
+        "Wo stehen die Annahmekriterien?",
+        "Lässt sich jeder Naht die richtige Berichtszeile zuordnen?"
+      ]
+    }
+  },
+  {
+    "slug": "en-1090-documentatie-checklist",
+    "source": "https://www.nen.nl/nen-en-1090-2-2018-a1-2024-nl-326680",
+    "nl": {
+      "intro": "Een bruikbare checklist voor EN 1090 begint met de opdracht. EN 1090-2 gaat over de technische eisen voor de uitvoering van staalconstructies. Onderstaande werkwijze helpt je de afgesproken bewijsstukken te ordenen. Welke documenten voor jouw werk nodig zijn, bepaal je aan de hand van de toepasselijke normtekst en de projectspecificatie.",
+      "sections": [
+        [
+          "Leg de uitgangspunten vast",
+          "Neem als voorbeeld een staalconstructie met acht kolommen en vier liggers. Noteer de overeengekomen normeditie, de opgegeven uitvoeringsklasse per onderdeel en de geldende tekeningrevisies. Verwijs telkens naar de plaats waar die informatie staat."
+        ],
+        [
+          "Maak van elke afspraak een controlepunt",
+          "Gebruik per regel een omschrijving, de bron van de afspraak, het betrokken onderdeel, het verwachte document en de verantwoordelijke. Vraagt de opdrachtgever een maatrapport per ligger, maak dan vier afzonderlijke regels aan. Zo zie je direct voor welke ligger het rapport ontbreekt."
+        ],
+        [
+          "Controleer de onderlinge verwijzingen",
+          "Volg voor kolom K03 de verwijzingen van de stuklijst naar de materiaalgegevens en van de lasnaadtekening naar de afgesproken lasdocumenten en inspectierapporten. Noteer een ontbrekende koppeling apart. Een document kan aanwezig zijn terwijl de relatie met K03 onduidelijk blijft."
+        ],
+        [
+          "Behandel wijzigingen afzonderlijk",
+          "Krijgt ligger L04 een gewijzigde detailtekening, laat dan de verantwoordelijke bepalen welke documenten opnieuw beoordeeld moeten worden. Noteer de beslissing, de datum en eventuele nieuwe revisies voordat je de regel sluit."
+        ]
+      ],
+      "check": [
+        "Heeft ieder controlepunt een aanwijsbare bron?",
+        "Zijn alle vier de maatrapporten terug te vinden?",
+        "Is het besluit over L04 vastgelegd?"
+      ]
+    },
+    "en": {
+      "intro": "A useful EN 1090 documentation checklist starts with the order. EN 1090-2 covers technical requirements for the execution of steel structures. The approach below helps organise the evidence agreed for a project. Use the applicable standard and project specification to determine which records your work requires.",
+      "sections": [
+        [
+          "Record the starting information",
+          "Consider a steel structure with eight columns and four beams. Record the agreed edition of the standard, the execution class specified for each component and the applicable drawing revisions. Include a reference showing where you found each detail."
+        ],
+        [
+          "Turn each agreement into a check",
+          "Give each row a description, a source reference, a component ID, the expected record and a person responsible. If the customer requests a dimensional report for each beam, create four separate entries. You can then see exactly which beam is missing a report."
+        ],
+        [
+          "Follow the references",
+          "For column K03, follow the parts list to the material records and the weld map to the specified welding documents and inspection reports. Record any missing link separately. A certificate may be on file while its connection to K03 remains unclear."
+        ],
+        [
+          "Review changes separately",
+          "If the detail drawing for beam L04 changes, ask the person responsible to determine which records need another review. Record the decision, date and any new revisions before closing the entry."
+        ]
+      ],
+      "check": [
+        "Can you identify the source of each check?",
+        "Can you locate all four dimensional reports?",
+        "Is the decision about L04 on record?"
+      ]
+    },
+    "de": {
+      "intro": "Eine praktische Checkliste für die Dokumentation nach EN 1090 beginnt mit dem Auftrag. EN 1090-2 behandelt technische Anforderungen an die Ausführung von Stahltragwerken. Die folgende Gliederung hilft, die vereinbarten Nachweise zu ordnen. Welche Unterlagen im Einzelfall erforderlich sind, ergibt sich aus der geltenden Normfassung und der Projektspezifikation.",
+      "sections": [
+        [
+          "Ausgangsdaten erfassen",
+          "Betrachten wir ein Stahltragwerk mit acht Stützen und vier Trägern. Erfassen Sie die vereinbarte Normausgabe, die jeweils vorgegebene Ausführungsklasse der Bauteile und die gültigen Zeichnungsstände. Geben Sie zu jeder Angabe die Fundstelle an."
+        ],
+        [
+          "Vereinbarungen einzeln aufführen",
+          "Jede Zeile enthält eine Beschreibung, die Fundstelle, das Bauteil, den erwarteten Nachweis und die zuständige Person. Wünscht der Auftraggeber für jeden Träger ein Maßprotokoll, legen Sie vier Zeilen an. So sehen Sie auf einen Blick, für welchen Träger noch ein Protokoll fehlt."
+        ],
+        [
+          "Verweise nachvollziehen",
+          "Folgen Sie bei Stütze K03 den Verweisen von der Stückliste zu den Werkstoffunterlagen und vom Schweißnahtplan zu den vereinbarten Schweißunterlagen und Prüfberichten. Halten Sie fehlende Zuordnungen gesondert fest. Manchmal liegt ein Zeugnis vor, dessen Bezug zu K03 noch unklar ist."
+        ],
+        [
+          "Änderungen einzeln bewerten",
+          "Ändert sich die Detailzeichnung für Träger L04, klärt die zuständige Person, welche Nachweise erneut zu prüfen sind. Erfassen Sie vor Abschluss des Eintrags die Entscheidung, das Datum und gegebenenfalls die neuen Revisionsstände."
+        ]
+      ],
+      "check": [
+        "Hat jeder Prüfpunkt eine Fundstelle?",
+        "Sind alle vier Maßprotokolle auffindbar?",
+        "Ist die Entscheidung zu L04 dokumentiert?"
+      ]
+    }
+  },
+  {
+    "slug": "inspectiefotos-koppelen-aan-lasrecords",
+    "source": "",
+    "nl": {
+      "intro": "Een scherpe detailfoto van een las kan maanden later lastig te plaatsen zijn. Bij zes gelijke aansluitingen op één leidingdeel lijkt elk beeld op het vorige. Met een overzichtsfoto, een vaste kijkrichting en een verwijzing naar het lasnummer maak je de locatie ook voor een collega herkenbaar.",
+      "sections": [
+        [
+          "Begin met het overzicht",
+          "Neem een fictief leidingdeel S14 met aansluitingen A01 tot en met A06. Laat op de overzichtsfoto zien waar A04 ligt ten opzichte van een herkenbare flens. Geef in het fotobijschrift aan vanaf welke kant de fotograaf keek."
+        ],
+        [
+          "Koppel het detail aan de juiste las",
+          "Bij A04 horen in dit voorbeeld de lassen W26 en W27. Selecteer W27 in het lasregister voordat je de detailfoto toevoegt. Geef de foto een uniek nummer, bijvoorbeeld F83, en vermeld in het bijschrift welke zijde van W27 in beeld is."
+        ],
+        [
+          "Maak de volgorde zichtbaar",
+          "Bij een vervolginspectie ontstaat foto F91 van dezelfde plek. Bewaar F83 met de oorspronkelijke datum en koppel F91 aan het nieuwe inspectiemoment. Verwijs vanuit beide registraties naar de overzichtsfoto. Zo hoeft niemand de volgorde te raden op basis van bestandsnamen."
+        ],
+        [
+          "Test het dossier buiten de app",
+          "Exporteer de fotobijlage en open die op een andere computer. Vraag een collega W27 te vinden, de opnames op volgorde te zetten en het bijbehorende rapport aan te wijzen. Ontbreekt een bijschrift in de export, pas dan de bijlage aan."
+        ]
+      ],
+      "check": [
+        "Is A04 op het overzicht herkenbaar?",
+        "Is F83 gekoppeld aan W27?",
+        "Blijven de bijschriften zichtbaar in de export?"
+      ]
+    },
+    "en": {
+      "intro": "A close-up can show a weld clearly and still leave a reader wondering where it was taken. On a pipe spool with six identical branches the photos can look remarkably similar. An overview, a viewing direction and a weld ID help a colleague locate the joint months later.",
+      "sections": [
+        [
+          "Start with a wider view",
+          "Imagine pipe spool S14 with branches A01 to A06. Frame the overview so a reader can see where A04 sits in relation to a distinctive flange. Include the direction the photographer was facing in the caption."
+        ],
+        [
+          "Link the close-up to the joint",
+          "In this example A04 has two welds, W26 and W27. Select W27 in the weld register before attaching the close-up. Assign a unique photo reference such as F83 and describe which side of W27 appears in the image."
+        ],
+        [
+          "Preserve the sequence",
+          "A follow-up inspection produces photo F91 of the same location. Keep F83 with its original date and attach F91 to the new inspection entry. Link both entries to the overview so readers can follow the sequence without guessing from file names."
+        ],
+        [
+          "Check the exported pack",
+          "Export the photo appendix and open it on another computer. Ask a colleague to locate W27, put the photographs in order and find the corresponding report. If the export drops a caption, correct the appendix before issue."
+        ]
+      ],
+      "check": [
+        "Can you identify A04 in the overview?",
+        "Is F83 linked to W27?",
+        "Do the captions appear in the export?"
+      ]
+    },
+    "de": {
+      "intro": "Auch bei einer scharfen Detailaufnahme ist Monate später manchmal unklar, wo das Foto entstanden ist. An einem Rohrstück mit sechs baugleichen Abzweigen sehen die Bilder fast gleich aus. Eine Übersicht, die Blickrichtung und die Nahtnummer helfen Kollegen, die Stelle wiederzufinden.",
+      "sections": [
+        [
+          "Mit der Übersicht beginnen",
+          "Nehmen wir ein Rohrstück S14 mit den Abzweigen A01 bis A06. Wählen Sie den Bildausschnitt so, dass die Lage von A04 zu einem markanten Flansch erkennbar ist. Geben Sie in der Bildunterschrift die Blickrichtung an."
+        ],
+        [
+          "Detailaufnahme der Naht zuordnen",
+          "Zu A04 gehören im Beispiel die Nähte W26 und W27. Wählen Sie W27 in der Schweißnahtliste aus, bevor Sie die Detailaufnahme hinzufügen. Vergeben Sie eine eindeutige Bildnummer wie F83 und beschreiben Sie, welche Seite von W27 zu sehen ist."
+        ],
+        [
+          "Reihenfolge festhalten",
+          "Bei einer Nachprüfung entsteht Bild F91 von derselben Stelle. Bewahren Sie F83 mit dem ursprünglichen Aufnahmedatum auf und ordnen Sie F91 dem neuen Prüftermin zu. Verweisen Sie bei beiden Einträgen auf die Übersicht. So lässt sich die Reihenfolge unabhängig von den Dateinamen nachvollziehen."
+        ],
+        [
+          "Exportierte Unterlagen prüfen",
+          "Öffnen Sie die exportierte Fotodokumentation auf einem anderen Rechner. Bitten Sie einen Kollegen, W27 zu finden, die Aufnahmen zeitlich zu ordnen und den passenden Bericht aufzurufen. Ergänzen Sie vor der Übergabe fehlende Bildunterschriften."
+        ]
+      ],
+      "check": [
+        "Ist A04 auf der Übersicht erkennbar?",
+        "Gehört F83 zu W27?",
+        "Enthält der Export alle Bildunterschriften?"
+      ]
+    }
+  },
+  {
+    "slug": "lasinspecties-digitaal-vastleggen",
+    "source": "",
+    "nl": {
+      "intro": "Hoeveel lassen wachten nog op inspectie? Die vraag is lastig te beantwoorden als een leeg veld zowel ‘nog niet bekeken’ als ‘rapport volgt’ kan betekenen. Maak in het digitale register afzonderlijk zichtbaar wat er op de werkvloer is gebeurd en welke administratie nog openstaat.",
+      "sections": [
+        [
+          "Kies twee aparte velden",
+          "Een fictieve order heeft 30 lassen. Voor 24 is de inspectie uitgevoerd en voor 21 daarvan is het rapport beschikbaar. Door de inspectiedatum en het rapportnummer apart op te slaan, zie je dat er zes inspecties te plannen zijn en drie rapporten ontbreken."
+        ],
+        [
+          "Leg de waarneming ter plaatse vast",
+          "Selecteer het lasnummer en controleer de tekeningrevisie. Noteer wie de inspectie heeft uitgevoerd, wanneer en volgens welke afspraak. Geef de waarneming een eigen veld naast de beoordeling. Bij een latere vraag kan de beoordelaar dan teruglezen wat de inspecteur heeft gezien."
+        ],
+        [
+          "Registreer een vervolg als nieuw moment",
+          "Stel dat voor las W12 een tweede inspectie wordt afgesproken. Voeg een nieuwe regel toe met de geplande datum en een verwijzing naar de eerste inspectie. Bewaar beide resultaten zodra het tweede rapport binnenkomt."
+        ],
+        [
+          "Tel unieke lassen",
+          "Na de tweede inspectie van W12 staan er 25 uitgevoerde inspecties in het register, verdeeld over 24 lassen. Gebruik voor de projectvoortgang het aantal verschillende lasnummers. Gebruik het aantal inspecties om de inzet van de inspecteurs te volgen."
+        ]
+      ],
+      "check": [
+        "Welke zes lassen wachten op inspectie?",
+        "Bij welke drie ontbreekt het rapport?",
+        "Blijven beide inspecties van W12 zichtbaar?"
+      ]
+    },
+    "en": {
+      "intro": "How many welds are waiting for inspection? A blank cell could mean that nobody has inspected the joint yet or that a report is due. Keep the work carried out on the shop floor and the paperwork still outstanding in separate fields in the digital register.",
+      "sections": [
+        [
+          "Use two separate fields",
+          "Consider an order for 30 welds. Inspectors have examined 24 and reports are available for 21 of those. Recording the inspection date separately from the report reference shows that six inspections need scheduling and three reports are outstanding."
+        ],
+        [
+          "Capture observations on site",
+          "Select the weld ID and check the drawing revision. Record who performed the inspection, when it took place and which instruction applied. Give the observation its own field alongside the assessment. If a question arises later, the reviewer can read what the inspector saw."
+        ],
+        [
+          "Add a follow-up entry",
+          "Suppose the team arranges a second inspection of W12. Create another entry with the planned date and a reference to the first inspection. Keep both results when the second report arrives."
+        ],
+        [
+          "Count distinct welds",
+          "After the second visit to W12 the register shows 25 completed inspections across 24 welds. Use distinct weld IDs to track project progress. Count individual inspections when reviewing the inspection team's workload."
+        ]
+      ],
+      "check": [
+        "Which six welds still need inspection?",
+        "Which three are awaiting reports?",
+        "Can you see both inspections of W12?"
+      ]
+    },
+    "de": {
+      "intro": "Wie viele Nähte müssen noch geprüft werden? Ein leeres Feld kann bedeuten, dass die Prüfung aussteht oder der Bericht noch fehlt. Erfassen Sie im digitalen Verzeichnis getrennt, was in der Werkstatt bereits erledigt wurde und welche Unterlagen noch fehlen.",
+      "sections": [
+        [
+          "Zwei Felder verwenden",
+          "Ein Beispielauftrag umfasst 30 Schweißnähte. Davon wurden 24 geprüft, für 21 dieser Nähte liegen Berichte vor. Wenn Sie Prüfdatum und Berichtsnummer getrennt erfassen, erkennen Sie sofort, dass noch sechs Prüfungen zu planen und drei Berichte einzuholen sind."
+        ],
+        [
+          "Beobachtungen vor Ort festhalten",
+          "Wählen Sie die Nahtnummer und prüfen Sie den Zeichnungsstand. Erfassen Sie, wer die Prüfung wann und nach welcher Vorgabe durchgeführt hat. Sehen Sie für die Beobachtung ein eigenes Feld neben der Bewertung vor. Bei Rückfragen lässt sich so nachlesen, was der Prüfer gesehen hat."
+        ],
+        [
+          "Nachprüfung separat eintragen",
+          "Angenommen, für die Naht W12 wird eine zweite Prüfung vereinbart. Erstellen Sie einen neuen Eintrag mit dem geplanten Termin und einem Verweis auf die erste Prüfung. Bewahren Sie nach Eingang des zweiten Berichts beide Ergebnisse auf."
+        ],
+        [
+          "Jede Naht einmal zählen",
+          "Nach der zweiten Prüfung von W12 enthält das Verzeichnis 25 abgeschlossene Prüfungen an 24 Nähten. Für den Projektfortschritt zählt die Zahl der unterschiedlichen Nahtnummern. Für die Einsatzplanung des Prüfteams ist die Zahl der einzelnen Prüfungen interessant."
+        ]
+      ],
+      "check": [
+        "Welche sechs Nähte warten auf die Prüfung?",
+        "Bei welchen drei fehlt der Bericht?",
+        "Sind beide Prüfungen von W12 sichtbar?"
+      ]
+    }
+  },
+  {
+    "slug": "materiaaltraceerbaarheid-uitgelegd",
+    "source": "https://www.nen.nl/nen-en-10204-2004-nl-98117",
+    "nl": {
+      "intro": "Uit welke plaat is steun S08 gemaakt? En waar zijn de andere delen van die plaat terechtgekomen? Met een goede materiaalregistratie kun je beide vragen beantwoorden. Vooral bij het opdelen van een plaat en het hergebruiken van reststukken kan de koppeling met de oorspronkelijke levering verloren gaan.",
+      "sections": [
+        [
+          "Begin bij de ontvangst",
+          "In dit voorbeeld ontvangt een bedrijf twee platen met dezelfde afmetingen. Plaat P01 hoort bij chargenummer H71 en plaat P02 bij H82. Leg per plaat het leveringsnummer, het chargenummer en de verwijzing naar het keuringsdocument vast. EN 10204 beschrijft verschillende soorten keuringsdocumenten voor metalen producten."
+        ],
+        [
+          "Volg de plaat bij het opdelen",
+          "Uit P01 komen zes steunen, S04 tot en met S09. Leg op de snijlijst bij elke steun het plaatnummer P01 vast. Geef het reststuk een eigen nummer R01 met een verwijzing naar P01. Zo blijft de herkomst beschikbaar voor een volgende order."
+        ],
+        [
+          "Koppel de onderdelen aan het eindproduct",
+          "Steun S08 komt op frame F03 terecht. Neem het steunnummer op in de stuklijst van dat frame. Wie vanuit F03 terugzoekt, kan via S08 en P01 het document voor H71 vinden."
+        ],
+        [
+          "Probeer ook de omgekeerde route",
+          "Stel dat de leverancier een bijgewerkt document voor H71 stuurt. Zoek alle bijbehorende delen op, inclusief het reststuk en eventuele latere toepassingen daarvan. Controleer of de lijst ook F03 vermeldt."
+        ]
+      ],
+      "check": [
+        "Kun je P01 en P02 onderscheiden?",
+        "Verwijst R01 naar de oorspronkelijke plaat?",
+        "Vind je vanuit H71 alle betrokken frames?"
+      ]
+    },
+    "en": {
+      "intro": "Which plate did bracket S08 come from? Where did the other pieces of that plate end up? A material register should help you answer both questions. The link to the original delivery is particularly easy to lose when a plate is cut into smaller parts or an offcut goes into another order.",
+      "sections": [
+        [
+          "Start at goods receipt",
+          "In this example two plates arrive with identical dimensions. Plate P01 comes from heat H71 and plate P02 from H82. Record the delivery reference, heat number and inspection document reference against each plate. EN 10204 describes different types of inspection documents for metallic products."
+        ],
+        [
+          "Follow the pieces",
+          "Plate P01 yields six brackets, S04 through S09. Enter P01 against each bracket on the cutting list. Give the remaining offcut its own ID, R01, and link it back to P01. The origin is then available for the next order."
+        ],
+        [
+          "Connect parts to assemblies",
+          "Bracket S08 goes into frame F03. Include the bracket ID in the frame's bill of materials. Someone starting with F03 can follow S08 back to P01 and find the document for H71."
+        ],
+        [
+          "Try the reverse direction",
+          "Suppose the supplier sends an updated document for H71. Look up all the associated parts, including the offcut and any subsequent uses of it. Check that the results include frame F03."
+        ]
+      ],
+      "check": [
+        "Can you tell P01 and P02 apart?",
+        "Does R01 point back to its original plate?",
+        "Can you find every affected frame from H71?"
+      ]
+    },
+    "de": {
+      "intro": "Aus welchem Blech stammt die Konsole S08? Wo sind die übrigen Teile dieses Blechs verbaut? Eine nachvollziehbare Werkstoffdokumentation beantwortet beide Fragen. Besonders beim Zuschnitt und bei der späteren Verwendung von Reststücken geht der Bezug zur ursprünglichen Lieferung leicht verloren.",
+      "sections": [
+        [
+          "Im Wareneingang beginnen",
+          "Im Beispiel treffen zwei Bleche mit identischen Abmessungen ein. Blech P01 stammt aus der Schmelze H71, Blech P02 aus der Schmelze H82. Erfassen Sie für jedes Blech die Lieferscheinnummer, die Schmelzennummer und den Verweis auf die Prüfbescheinigung. EN 10204 beschreibt verschiedene Arten von Prüfbescheinigungen für metallische Erzeugnisse."
+        ],
+        [
+          "Zuschnitte einzeln zuordnen",
+          "Aus P01 entstehen sechs Konsolen mit den Nummern S04 bis S09. Tragen Sie in der Zuschnittliste bei jeder Konsole P01 ein. Geben Sie dem Reststück die eigene Nummer R01 mit einem Verweis auf P01. Damit bleibt die Herkunft für den nächsten Auftrag nachvollziehbar."
+        ],
+        [
+          "Bauteile mit Baugruppen verknüpfen",
+          "Konsole S08 wird am Rahmen F03 verbaut. Nehmen Sie die Nummer der Konsole in die Stückliste des Rahmens auf. Ausgehend von F03 führt der Weg über S08 und P01 zur Prüfbescheinigung für H71."
+        ],
+        [
+          "In umgekehrter Richtung suchen",
+          "Angenommen, der Lieferant schickt eine aktualisierte Bescheinigung für H71. Suchen Sie alle zugehörigen Teile einschließlich des Reststücks und seiner späteren Verwendung. Kontrollieren Sie, ob auch Rahmen F03 in der Liste auftaucht."
+        ]
+      ],
+      "check": [
+        "Sind P01 und P02 unterscheidbar?",
+        "Verweist R01 auf das ursprüngliche Blech?",
+        "Finden Sie über H71 alle betroffenen Rahmen?"
+      ]
+    }
+  },
+  {
+    "slug": "open-punten-in-kwaliteitscontrole",
+    "source": "",
+    "nl": {
+      "intro": "Op de actielijst van een fictieve werkplaats staan vrijdag drie regels met ‘las controleren’. Maandag weet de nieuwe ploeg niet meer welke controle ontbreekt. Een bruikbaar open punt vertelt de volgende ploeg waar ze moet kijken, wat er ontbreekt en wie het resultaat beoordeelt.",
+      "sections": [
+        [
+          "Omschrijf wat je hebt gezien",
+          "Bij ligger B17 staat op het rapport van las L04 een foto van L05. Schrijf precies dat op onder nummer P-032. Zo blijft het verschil duidelijk tussen een fout in de registratie en een mogelijke afwijking aan de las zelf."
+        ],
+        [
+          "Spreek af wie wat aanlevert",
+          "De inspecteur zoekt vóór maandag 10.00 uur het originele beeld van L04 op. De kwaliteitscoördinator vergelijkt daarna het lasnummer met de overzichtstekening. Zet beide namen en het verwachte bewijs bij de actie."
+        ],
+        [
+          "Maak wachten zichtbaar",
+          "Staat de foto nog op een camera op de bouwplaats? Noteer wie hem ophaalt en wanneer je weer contact opneemt. Laat de status op ‘wacht op foto’ staan. Een verstuurd verzoek is nog geen resultaat."
+        ],
+        [
+          "Sluit het punt met een verwijzing",
+          "Na ontvangst controleert de coördinator de koppeling en noteert de uitkomst bij P-032. Bewaar ook het oorspronkelijke rapport en verwijs naar de gecorrigeerde uitgave. Zo kan een collega later reconstrueren waarom de actie is gesloten."
+        ]
+      ],
+      "check": [
+        "Kun je de exacte las aanwijzen?",
+        "Is er een eigenaar en een volgend controlemoment?",
+        "Welk bewijs onderbouwt de afsluiting?"
+      ]
+    },
+    "en": {
+      "intro": "Three entries on a workshop’s Friday action list say ‘check weld’. By Monday the next shift has no way of knowing what to check. In this example, a short description of the observation and a named reviewer turn a vague reminder into a task someone can finish.",
+      "sections": [
+        [
+          "Describe what you found",
+          "The report for weld L04 on beam B17 contains a photo labelled L05. Record that observation under action P-032. It establishes a mismatch in the records and leaves the condition of the weld itself open for separate assessment."
+        ],
+        [
+          "Agree on the evidence",
+          "The inspector will locate the original image of L04 by 10 am on Monday. The quality coordinator will then compare the weld number with the general arrangement drawing. Record both names and the expected evidence alongside the action."
+        ],
+        [
+          "Record the reason for a delay",
+          "What if the image is still on a camera on site? Identify who can retrieve it and agree when to follow up. Keep the status at ‘awaiting photo’ until the image arrives, even if someone has already sent a reminder."
+        ],
+        [
+          "Link the closure decision to the report",
+          "After checking the image, the coordinator records the outcome against P-032. Retain the original report and link to the corrected issue. A colleague reviewing the file later can see exactly what changed and who checked it."
+        ]
+      ],
+      "check": [
+        "Can the next shift locate the weld?",
+        "Who owns the action and when is the next review?",
+        "Which record supports closure?"
+      ]
+    },
+    "de": {
+      "intro": "Auf der Freitagsliste einer fiktiven Werkstatt steht dreimal „Schweißnaht prüfen“. Am Montag weiß die nächste Schicht kaum noch, welche Prüfung gemeint war. Ein brauchbarer Eintrag nennt den Fundort, die konkrete Beobachtung und die Person, die das Ergebnis bewertet.",
+      "sections": [
+        [
+          "Die Beobachtung genau beschreiben",
+          "Im Bericht zu Naht L04 an Träger B17 ist ein Foto mit der Kennzeichnung L05 hinterlegt. Halten Sie genau diesen Befund unter P-032 fest. Ob die Naht selbst eine Abweichung aufweist, ist eine gesonderte Frage."
+        ],
+        [
+          "Die Zuständigkeiten klären",
+          "Der Prüfer sucht bis Montag um 10 Uhr die Originalaufnahme von L04 heraus. Anschließend gleicht die Qualitätsbeauftragte die Nahtnummer mit der Übersichtszeichnung ab. Tragen Sie beide Namen und den erwarteten Nachweis in die Liste ein."
+        ],
+        [
+          "Den Grund für eine Verzögerung festhalten",
+          "Liegt das Bild noch auf einer Kamera auf der Baustelle? Vermerken Sie, wer es beschafft und wann die nächste Rückfrage ansteht. Bis die Aufnahme vorliegt, bleibt der Status auch nach einer Erinnerung auf „Foto ausstehend“."
+        ],
+        [
+          "Den Abschluss begründen",
+          "Nach dem Abgleich hält die Qualitätsbeauftragte das Ergebnis unter P-032 fest. Bewahren Sie den ursprünglichen Bericht auf und verweisen Sie auf die korrigierte Ausgabe. So lässt sich später nachvollziehen, wer die Zuordnung geprüft und den Punkt geschlossen hat."
+        ]
+      ],
+      "check": [
+        "Kann die nächste Schicht die Naht finden?",
+        "Wer ist zuständig und wann wird nachgefragt?",
+        "Welcher Nachweis begründet den Abschluss?"
+      ]
+    }
+  },
+  {
+    "slug": "rapportage-tijdens-uitvoering",
+    "source": "",
+    "nl": {
+      "intro": "Een uitvoerder vraagt om 15.30 uur hoeveel lassen van de eerste vracht zijn gecontroleerd. De inspecteur heeft 21 rapportregels ingevuld voor 24 geplande lassen. Mag je dan 21 van de 24 melden? In dit rekenvoorbeeld blijken twee regels hercontroles te zijn.",
+      "sections": [
+        [
+          "Bepaal welke lassen meetellen",
+          "Leg de lijst voor vracht 1 vast met een datum en een tekeningrevisie. Geef elke las een eigen nummer binnen het project. Laswerk voor vracht 2 valt buiten dit dagrapport, ook als het op dezelfde werkbank ligt."
+        ],
+        [
+          "Tel unieke lasnummers",
+          "De 21 regels verwijzen naar 19 verschillende lassen. Vijf van de 24 wachten dus nog op een eerste inspectie. Bewaar de twee hercontroles als afzonderlijke gebeurtenissen bij de oorspronkelijke las. Ze geven inzicht in de werklast van de inspecteur."
+        ],
+        [
+          "Vermeld het resultaat apart",
+          "Van de 19 geïnspecteerde lassen zijn er in dit voorbeeld 17 geaccepteerd. Bij twee staat de beoordeling nog open. Vermeld naast beide aantallen de betreffende lasnummers, zodat de werkvoorbereider direct ziet welke acties overblijven."
+        ],
+        [
+          "Bewaar de stand van 15.30 uur",
+          "Komt er om 16.00 uur een uitslag binnen, verwerk die dan in de volgende uitgave. Laat in de verzonden versie de peiltijd en het revisienummer staan. Zo blijven verschillen tussen het dagrapport en het actuele register verklaarbaar."
+        ]
+      ],
+      "check": [
+        "Is de selectie van 24 lassen terug te vinden?",
+        "Staan hercontroles apart van de voortgang?",
+        "Tellen 17 geaccepteerd, 2 in beoordeling en 5 te inspecteren op tot 24?"
+      ]
+    },
+    "en": {
+      "intro": "At 3.30 pm the site manager asks how many welds on the first load have been inspected. The inspector has entered 21 report lines for 24 planned welds. Can you report 21 out of 24? In this worked example, two entries are repeat inspections.",
+      "sections": [
+        [
+          "Define the scope of the daily report",
+          "Save the list for load 1 with its date and drawing revision. Assign each weld a unique identifier within the project. Welds for the second load fall outside this report even if they happen to be on the same bench."
+        ],
+        [
+          "Count distinct welds",
+          "The 21 entries cover 19 different welds. That leaves five of the original 24 awaiting their first inspection. Keep the two repeat inspections as separate events against their original weld numbers. They still count towards the inspector’s workload."
+        ],
+        [
+          "Show the outcome separately",
+          "Of the 19 inspected welds, 17 have been accepted and two are awaiting a decision. List the weld numbers for those two alongside the outstanding first inspections. The production planner can now identify which items need attention."
+        ],
+        [
+          "Keep the 3.30 pm snapshot",
+          "If another result arrives at 4 pm, include it in the next issue. Retain the reporting time and revision on the copy already sent. That way, anyone comparing the daily report with the current register can account for the difference."
+        ]
+      ],
+      "check": [
+        "Can you retrieve the original list of 24 welds?",
+        "Are repeat inspections counted separately?",
+        "Do 17 accepted, 2 pending and 5 awaiting inspection add up to 24?"
+      ]
+    },
+    "de": {
+      "intro": "Um 15.30 Uhr fragt die Bauleitung nach dem Prüfstand der ersten Lkw-Ladung. Für 24 geplante Schweißnähte hat der Prüfer 21 Einträge erfasst. Sind damit 21 von 24 Nähten geprüft? In diesem Rechenbeispiel entfallen zwei Einträge auf Nachprüfungen.",
+      "sections": [
+        [
+          "Den Umfang des Tagesberichts festlegen",
+          "Speichern Sie die Liste für die erste Ladung mit Datum und Zeichnungsstand. Vergeben Sie je Naht eine eindeutige Nummer im Projekt. Nähte der zweiten Ladung gehören auch dann nicht in den Bericht, wenn sie auf derselben Werkbank liegen."
+        ],
+        [
+          "Jede Naht einmal zählen",
+          "Die 21 Einträge betreffen 19 verschiedene Nähte. Für fünf der 24 Nähte steht damit die erste Prüfung noch aus. Erfassen Sie die beiden Nachprüfungen als eigene Vorgänge unter der jeweiligen Nahtnummer. Sie zählen zum Arbeitsaufwand des Prüfers."
+        ],
+        [
+          "Das Ergebnis getrennt ausweisen",
+          "Von den 19 geprüften Nähten sind im Beispiel 17 abgenommen. Bei zwei Nähten steht die Bewertung aus. Nennen Sie deren Nummern zusammen mit den fünf noch zu prüfenden Nähten, damit die Arbeitsvorbereitung die nächsten Schritte planen kann."
+        ],
+        [
+          "Den Stand von 15.30 Uhr bewahren",
+          "Geht um 16 Uhr ein weiteres Ergebnis ein, übernehmen Sie es in die nächste Ausgabe. Uhrzeit und Revisionsnummer auf dem versandten Bericht erklären später die Differenz zum aktuellen Register."
+        ]
+      ],
+      "check": [
+        "Ist die Ausgangsliste mit 24 Nähten abrufbar?",
+        "Sind Nachprüfungen getrennt gezählt?",
+        "Ergeben 17 abgenommene, 2 offene und 5 ungeprüfte Nähte zusammen 24?"
+      ]
+    }
+  },
+  {
+    "slug": "verschil-tussen-wps-en-wpq",
+    "source": "https://www.asme.org/codes-standards/publications-information/asme-data-report-forms",
+    "nl": {
+      "intro": "Een WPS beschrijft hoe een las moet worden uitgevoerd. Een WPQ legt in de hier gebruikte ASME-terminologie de kwalificatie van de lasser vast. Voor een lasregister heb je dus twee verschillende zoekingangen nodig. De ene begint bij de werkinstructie, de andere bij de persoon.",
+      "sections": [
+        [
+          "Wat staat er in een WPS?",
+          "WPS staat voor Welding Procedure Specification, in het Nederlands een lasmethodebeschrijving. Daarin vind je bijvoorbeeld het lasproces en de voorgeschreven parameters. Registreer het documentnummer én de revisie, zodat de gebruikte instructie later terug te vinden is."
+        ],
+        [
+          "Wat zegt een WPQ over de lasser?",
+          "WPQ staat hier voor Welder Performance Qualification. Het document koppelt een lasser aan een proef en het bijbehorende kwalificatiebereik. Gebruik bij de beoordeling de terminologie en de eisen van de norm die voor jouw project geldt."
+        ],
+        [
+          "Twee lassers, één instructie",
+          "Neem twee fictieve lassen L31 en L32. Beide verwijzen naar WPS-07 revisie 3. Lasser A12 maakte L31 en collega B19 maakte L32. Hun kwalificatiebewijzen staan afzonderlijk geregistreerd onder Q-41 en Q-68."
+        ],
+        [
+          "Waar controleer je de koppeling?",
+          "Open L32 en volg de verwijzingen naar revisie 3 en naar Q-68. Laat de verantwoordelijke beoordelen of het bereik en de geldigheid passen bij de werkzaamheden op de uitvoeringsdatum. De aanwezigheid van beide bestanden beantwoordt die vraag nog niet."
+        ]
+      ],
+      "check": [
+        "Welke WPS-revisie is gebruikt?",
+        "Hoort het bewijs bij de uitvoerende lasser?",
+        "Wie heeft bereik en geldigheid beoordeeld?"
+      ]
+    },
+    "en": {
+      "intro": "A WPS describes how a weld is to be made. In the ASME terminology used here, a WPQ records the welder’s qualification. A weld register therefore needs two distinct references. One leads to the instructions for the work, the other to the person who performed it.",
+      "sections": [
+        [
+          "What does a WPS contain?",
+          "WPS stands for Welding Procedure Specification. It sets out information such as the welding process and the specified parameters. Record both the document number and the revision so a reviewer can retrieve the instructions used at the time."
+        ],
+        [
+          "What does a WPQ tell you?",
+          "WPQ here stands for Welder Performance Qualification. It links an individual welder to a test and the resulting qualification limits. Check the terminology and criteria in the code or standard that applies to your particular project."
+        ],
+        [
+          "Two welders working to one procedure",
+          "Consider two fictional welds, L31 and L32. Both refer to WPS-07 revision 3. Welder A12 made L31 and colleague B19 made L32. Their respective qualification records are filed under Q-41 and Q-68."
+        ],
+        [
+          "How do you check the references?",
+          "Open L32 and follow the links to revision 3 and Q-68. Ask the responsible reviewer to check the scope and validity of the qualification against the work on the date it took place. Finding both files is only the first step."
+        ]
+      ],
+      "check": [
+        "Which WPS revision was used?",
+        "Does the qualification belong to the welder who did the work?",
+        "Who checked its scope and validity?"
+      ]
+    },
+    "de": {
+      "intro": "Eine WPS beschreibt, wie eine Schweißnaht auszuführen ist. Eine WPQ dokumentiert in der hier verwendeten ASME-Terminologie die Qualifikation des Schweißers. Im Nahtregister brauchen Sie daher zwei getrennte Verweise. Einer führt zur Arbeitsanweisung, der andere zur ausführenden Person.",
+      "sections": [
+        [
+          "Was steht in einer WPS?",
+          "WPS steht für Welding Procedure Specification, auf Deutsch Schweißanweisung. Sie enthält beispielsweise das Schweißverfahren und die vorgegebenen Parameter. Erfassen Sie Dokumentnummer und Revisionsstand, damit sich die zum Ausführungszeitpunkt verwendete Anweisung später wiederfinden lässt."
+        ],
+        [
+          "Was sagt eine WPQ aus?",
+          "WPQ steht hier für Welder Performance Qualification. Der Nachweis ordnet einem Schweißer eine Prüfung und den daraus abgeleiteten Geltungsbereich zu. Orientieren Sie sich bei der Bewertung an den Begriffen und Anforderungen des für Ihr Projekt geltenden Regelwerks."
+        ],
+        [
+          "Zwei Schweißer, eine Anweisung",
+          "Im fiktiven Beispiel verweisen die Nähte L31 und L32 auf WPS-07, Revision 3. Schweißer A12 stellte L31 her, sein Kollege B19 die Naht L32. Ihre jeweiligen Nachweise sind unter Q-41 und Q-68 abgelegt."
+        ],
+        [
+          "Wie lässt sich die Zuordnung prüfen?",
+          "Öffnen Sie L32 und folgen Sie den Verweisen auf Revision 3 und Q-68. Die zuständige Person prüft anschließend, ob der Nachweis am Ausführungstag gültig war und die Tätigkeit abdeckte. Das lässt sich allein aus den Dateinamen kaum ablesen."
+        ]
+      ],
+      "check": [
+        "Welche WPS-Revision wurde verwendet?",
+        "Gehört der Nachweis zum ausführenden Schweißer?",
+        "Wer hat Geltungsbereich und Gültigkeit geprüft?"
+      ]
+    }
+  },
+  {
+    "slug": "waarom-spreadsheets-tekortschieten-bij-lasdocumentatie",
+    "source": "",
+    "nl": {
+      "intro": "Voor een kleine opdracht met één beheerder kan een spreadsheet prima werken als lasregister. De eerste lastige vraag ontstaat vaak bij een herinspectie. Waar laat je het tweede resultaat als de rij voor die las al een datum, een foto en een uitslag bevat?",
+      "sections": [
+        [
+          "Probeer het met acht lassen",
+          "Maak een proeflijst met acht lassen en voeg bij L06 twee herinspecties toe. Wie de bestaande uitslag overschrijft, verliest de volgorde. Wie de hele rij kopieert, krijgt tien regels voor acht lassen. Een eenvoudige telling geeft dan een verkeerd beeld van de voortgang."
+        ],
+        [
+          "Splits de gegevens over twee tabbladen",
+          "Zet elke las één keer op het eerste blad. Gebruik het tweede voor de inspecties, met per gebeurtenis een eigen volgnummer, lasnummer, datum en resultaat. Kijk of je met een filter alle drie de momenten voor L06 terugvindt."
+        ],
+        [
+          "Test een overdracht tussen collega’s",
+          "Laat een collega met normale toegangsrechten de foto van de tweede inspectie openen. Een koppeling naar een map op jouw laptop kan bij jou prima werken en bij de ontvanger vastlopen. Herhaal de proef met een opgeslagen rapport."
+        ],
+        [
+          "Wanneer loont een ander systeem?",
+          "Noteer een week lang hoeveel tijd je kwijt bent aan het vergelijken van kopieën, herstellen van koppelingen en terugzoeken van wijzigingen. Gebruik die handelingen als praktijktest bij het vergelijken van een verbeterd werkblad met gespecialiseerde software."
+        ]
+      ],
+      "check": [
+        "Blijven acht lassen en tien inspecties afzonderlijk telbaar?",
+        "Kan een collega de juiste bijlage openen?",
+        "Is te zien wie de uitslag wijzigde en waarom?"
+      ]
+    },
+    "en": {
+      "intro": "For a small job with one editor, a spreadsheet can work well as a weld register. The awkward question often comes with the first repeat inspection. Where does the second result go when the row for that weld already contains a date, a photograph and an outcome?",
+      "sections": [
+        [
+          "Try a test with eight welds",
+          "Create a sample list of eight welds and add two repeat inspections for L06. Replacing the existing result loses the sequence of events. Copying the whole row leaves you with ten rows for eight welds, so a simple row count overstates progress."
+        ],
+        [
+          "Use separate sheets for welds and inspections",
+          "Enter each weld once on the first sheet. On the second, give every inspection its own event number, weld ID, date and result. Filter for L06 and check that all three inspections appear in the right order."
+        ],
+        [
+          "Test a handover to a colleague",
+          "Ask someone with ordinary access rights to open the photograph from the second inspection. A link pointing to a folder on your laptop can work perfectly for you and fail for the recipient. Repeat the test with an exported report."
+        ],
+        [
+          "Decide when a change is worthwhile",
+          "For one week, record the time spent comparing copies, repairing links and tracing edits. Use those same tasks to compare an improved workbook with dedicated weld documentation software."
+        ]
+      ],
+      "check": [
+        "Can you count eight welds and ten inspections separately?",
+        "Can a colleague retrieve the right attachment?",
+        "Can you tell who changed a result and why?"
+      ]
+    },
+    "de": {
+      "intro": "Für einen kleinen Auftrag mit nur einem Bearbeiter kann eine Tabelle als Nahtregister gut funktionieren. Die erste Nachprüfung wirft oft eine praktische Frage auf. Wohin mit dem zweiten Ergebnis, wenn die Zeile für diese Naht schon ein Datum, ein Foto und einen Befund enthält?",
+      "sections": [
+        [
+          "Ein Versuch mit acht Nähten",
+          "Legen Sie acht Beispielnähte an und ergänzen Sie zwei Nachprüfungen für L06. Beim Überschreiben des ersten Ergebnisses geht die Reihenfolge verloren. Beim Kopieren der ganzen Zeile entstehen zehn Zeilen für acht Nähte. Die Zeilenzahl täuscht dann einen zu hohen Fortschritt vor."
+        ],
+        [
+          "Zwei Tabellenblätter verwenden",
+          "Tragen Sie jede Naht einmal auf dem ersten Blatt ein. Auf dem zweiten erhält jede Prüfung eine eigene laufende Nummer, die Nahtnummer, ein Datum und ein Ergebnis. Filtern Sie nach L06 und prüfen Sie die Reihenfolge der drei Einträge."
+        ],
+        [
+          "Die Übergabe an einen Kollegen testen",
+          "Bitten Sie einen Kollegen mit üblichen Zugriffsrechten, das Foto der zweiten Prüfung zu öffnen. Ein Verweis auf einen Ordner Ihres Laptops funktioniert womöglich nur bei Ihnen. Wiederholen Sie den Versuch mit einem exportierten Bericht."
+        ],
+        [
+          "Wann lohnt sich ein Wechsel?",
+          "Erfassen Sie eine Woche lang, wie viel Zeit der Vergleich von Kopien, die Reparatur von Verweisen und die Suche nach Änderungen kosten. Testen Sie anschließend dieselben Aufgaben mit einer verbesserten Arbeitsmappe und mit einer speziellen Software für Schweißdokumentation."
+        ]
+      ],
+      "check": [
+        "Lassen sich acht Nähte und zehn Prüfungen getrennt zählen?",
+        "Findet der Kollege den richtigen Anhang?",
+        "Ist nachvollziehbar, wer einen Befund warum geändert hat?"
+      ]
+    }
+  },
+  {
+    "slug": "wat-is-een-ce-dossier",
+    "source": "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/preparing-technical-documentation/index_en.htm",
+    "nl": {
+      "intro": "Met een CE-dossier bedoelen we hier de technische documentatie waarmee de fabrikant onderbouwt dat een product aan de toepasselijke eisen voldoet. Welke stukken daarbij horen, hangt af van het product en de geldende regels. Hoe orden je die informatie als één order meerdere uitvoeringen bevat?",
+      "sections": [
+        [
+          "Begin met de productidentificatie",
+          "Neem een fictieve levering van twaalf frames. Acht zijn van type F10 en vier van type F10-B. De tweede uitvoering heeft een andere aansluitplaat. Geef beide typen een eigen regel in de inhoudsopgave en vermeld op welke tekening het verschil zichtbaar is."
+        ],
+        [
+          "Leg vast welke eisen zijn beoordeeld",
+          "Laat de verantwoordelijke voor elk type het beoogde gebruik en de toepasselijke productregels vastleggen. Noteer vervolgens per relevante eis waar de beoordeling en onderbouwing staan. Zo krijgt elk opgenomen document een duidelijke functie."
+        ],
+        [
+          "Maak gedeeld bewijs herkenbaar",
+          "Een materiaalrapport kan op beide uitvoeringen betrekking hebben. Verwijs dan vanuit beide regels naar hetzelfde rapport en vermeld welke onderdelen het betreft. Laat bij een gewijzigde aansluiting beoordelen of de eerdere onderbouwing ook die uitvoering dekt."
+        ],
+        [
+          "Maak een gerichte selectie voor de klant",
+          "Houd bij welke documenten de fabrikant bewaart en welke stukken bij de levering horen. Controleer de selectie voor F10-B aan de hand van de productcode, de toepasselijke regels en de afspraken met de klant. Een volle projectmap zegt weinig over de dekking per type."
+        ]
+      ],
+      "check": [
+        "Zijn de twee uitvoeringen herkenbaar?",
+        "Is elke beoordeling terug te vinden bij het juiste type?",
+        "Welke uitgave is bij de levering verstrekt?"
+      ]
+    },
+    "en": {
+      "intro": "Here, a CE technical file means the documentation the manufacturer uses to show how a product meets the applicable requirements. Its contents depend on the product and the rules that apply. How do you organise that evidence when a single order covers several variants?",
+      "sections": [
+        [
+          "Start with product identification",
+          "Consider a fictional delivery of twelve frames. Eight are type F10 and four are type F10-B. The second variant has a different connection plate. Give each type a separate entry in the index and identify the drawing that shows the difference."
+        ],
+        [
+          "Record which requirements were assessed",
+          "Ask the person responsible to document the intended use and applicable product rules for each type. Then record where to find the assessment and supporting evidence for each relevant requirement. This gives every document in the file a clear purpose."
+        ],
+        [
+          "Make shared evidence easy to recognise",
+          "A material report may cover parts in both variants. In that case, link both entries to the same report and identify the parts it covers. Where a connection has changed, arrange a review of whether the earlier evidence also covers that variant."
+        ],
+        [
+          "Select the documents for delivery",
+          "Identify which records the manufacturer retains and which documents should accompany the product. Check the selection for F10-B against the product code, applicable rules and customer agreement. Even a large project folder can leave gaps for an individual variant."
+        ]
+      ],
+      "check": [
+        "Can a reviewer distinguish the two variants?",
+        "Can each assessment be traced to the right type?",
+        "Which document versions went out with the delivery?"
+      ]
+    },
+    "de": {
+      "intro": "Mit einer CE-Dokumentation meinen wir hier die technischen Unterlagen, mit denen der Hersteller die Erfüllung der geltenden Produktanforderungen belegt. Welche Unterlagen dazugehören, hängt vom Produkt und den einschlägigen Vorschriften ab. Wie ordnet man die Nachweise, wenn ein Auftrag mehrere Ausführungen umfasst?",
+      "sections": [
+        [
+          "Mit der Produktkennzeichnung beginnen",
+          "Eine fiktive Lieferung umfasst zwölf Rahmen. Acht gehören zum Typ F10, vier zum Typ F10-B. Die zweite Ausführung hat eine andere Anschlussplatte. Geben Sie jedem Typ einen eigenen Eintrag im Verzeichnis und verweisen Sie auf die Zeichnung, die den Unterschied zeigt."
+        ],
+        [
+          "Die bewerteten Anforderungen festhalten",
+          "Lassen Sie für jeden Typ den Verwendungszweck und die einschlägigen Produktvorschriften dokumentieren. Vermerken Sie anschließend zu jeder relevanten Anforderung, wo die Bewertung und die zugehörigen Nachweise zu finden sind. So erhält jedes Dokument eine klare Funktion."
+        ],
+        [
+          "Gemeinsame Nachweise kennzeichnen",
+          "Ein Werkstoffbericht kann Teile beider Ausführungen abdecken. Verweisen Sie dann bei beiden Einträgen auf denselben Bericht und benennen Sie die betroffenen Teile. Lassen Sie bei einem geänderten Anschluss prüfen, ob der bisherige Nachweis auch diese Ausführung erfasst."
+        ],
+        [
+          "Die Unterlagen für die Lieferung auswählen",
+          "Halten Sie fest, welche Unterlagen der Hersteller aufbewahrt und welche das Produkt begleiten sollen. Gleichen Sie die Auswahl für F10-B mit der Typenbezeichnung, den geltenden Vorschriften und der Kundenvereinbarung ab. Auch in einem umfangreichen Projektordner können einzelne Nachweise fehlen."
+        ]
+      ],
+      "check": [
+        "Sind beide Ausführungen eindeutig erkennbar?",
+        "Ist jede Bewertung dem richtigen Typ zugeordnet?",
+        "Welche Ausgaben gingen mit der Lieferung an den Kunden?"
+      ]
+    }
+  },
+  {
+    "slug": "wps-inspecties-en-ce-dossier-combineren",
+    "source": "",
+    "nl": {
+      "intro": "Een klant vraagt drie maanden na levering welke lasinstructie is gebruikt bij de aansluiting van kolom K09. In de projectmap staan twee WPS-revisies en vier inspectierapporten. Met een register per las kun je gericht terugzoeken. Dit fictieve voorbeeld laat zien hoe de verwijzingen op elkaar aansluiten.",
+      "sections": [
+        [
+          "Gebruik het onderdeel als vertrekpunt",
+          "Zoek K09 op in de leverlijst van project 482. Op tekening T14 revisie B heeft de aansluiting twee lassen, L11 en L12. Neem projectnummer, onderdeel en lasnummer samen op in het register, zodat L11 van een andere kolom buiten beeld blijft."
+        ],
+        [
+          "Bewaar de instructie van de uitvoeringsdag",
+          "Bij L11 staat WPS-04 revisie 2, bij L12 revisie 3. Tussen beide uitvoeringsdata verscheen een nieuwe uitgave. Bewaar bij elke las de vastgelegde versie en de datum. Een algemene koppeling naar de nieuwste WPS zou het verschil verbergen."
+        ],
+        [
+          "Koppel de juiste rapportregel",
+          "Rapport I-65 behandelt beide lassen. Noteer bij L11 regel 7 en bij L12 regel 8. De herinspectie van L12 staat in I-72. Voeg die verwijzing toe en behoud ook de eerste beoordeling."
+        ],
+        [
+          "Test de route vanuit het CE-dossier",
+          "Als deze registraties deel uitmaken van de technische onderbouwing, verwijs dan vanuit de dossierindex naar de betreffende uitgave van het lasregister. Laat een collega de vraag van de klant beantwoorden met alleen de leverlijst en die index."
+        ]
+      ],
+      "check": [
+        "Is L11 op K09 uniek herkenbaar?",
+        "Kun je beide WPS-revisies nog openen?",
+        "Vind je vanuit L12 ook de eerste inspectie terug?"
+      ]
+    },
+    "en": {
+      "intro": "Three months after delivery, a customer asks which welding instructions were used for the connection on column K09. The project folder contains two WPS revisions and four inspection reports. A weld register can narrow the search. This fictional example follows the references from delivery to inspection.",
+      "sections": [
+        [
+          "Start with the component",
+          "Find K09 on the delivery list for project 482. Drawing T14 revision B shows two welds at the connection, L11 and L12. Use the project number, component mark and weld number together so you can distinguish L11 on K09 from L11 on another column."
+        ],
+        [
+          "Keep the instructions used on the day",
+          "L11 refers to WPS-04 revision 2 and L12 to revision 3. A new revision came out between the two work dates. Keep the recorded revision and date for each weld. A generic link to the latest WPS would hide that difference."
+        ],
+        [
+          "Link to the exact report entry",
+          "Report I-65 covers both welds. Record line 7 for L11 and line 8 for L12. The repeat inspection of L12 appears in I-72. Add that reference alongside the original assessment so the history stays intact."
+        ],
+        [
+          "Test the route from the CE technical file",
+          "If these records support the technical documentation, link the file index to the relevant issue of the weld register. Ask a colleague to answer the customer’s question using only the delivery list and that index as starting points."
+        ]
+      ],
+      "check": [
+        "Can you identify L11 on K09 uniquely?",
+        "Can you still open both WPS revisions?",
+        "Does L12 lead back to the original inspection as well?"
+      ]
+    },
+    "de": {
+      "intro": "Drei Monate nach der Lieferung fragt ein Kunde, welche Schweißanweisung für den Anschluss an Stütze K09 galt. Im Projektordner liegen zwei WPS-Revisionen und vier Prüfberichte. Mit einem Nahtregister lässt sich die Suche eingrenzen. Ein fiktives Beispiel zeigt den Weg vom Lieferschein bis zum Prüfeintrag.",
+      "sections": [
+        [
+          "Beim Bauteil anfangen",
+          "Suchen Sie K09 in der Lieferliste von Projekt 482. Zeichnung T14, Revision B, zeigt am Anschluss zwei Nähte, L11 und L12. Erfassen Sie Projektnummer, Bauteilkennzeichen und Nahtnummer gemeinsam. So lässt sich L11 an K09 von L11 an einer anderen Stütze unterscheiden."
+        ],
+        [
+          "Die verwendete Schweißanweisung bewahren",
+          "Für L11 ist WPS-04 in Revision 2 eingetragen, für L12 Revision 3. Zwischen den beiden Ausführungstagen erschien eine neue Ausgabe. Bewahren Sie zu jeder Naht Datum und verwendete Fassung auf. Ein allgemeiner Verweis auf die neueste WPS würde den Unterschied verdecken."
+        ],
+        [
+          "Die genaue Berichtszeile angeben",
+          "Prüfbericht I-65 behandelt beide Nähte. Vermerken Sie für L11 die Zeile 7 und für L12 die Zeile 8. Die Nachprüfung von L12 steht in I-72. Ergänzen Sie diesen Verweis und erhalten Sie die ursprüngliche Bewertung."
+        ],
+        [
+          "Den Weg aus der CE-Dokumentation testen",
+          "Gehören diese Aufzeichnungen zu den technischen Nachweisen, verweisen Sie im Verzeichnis auf die entsprechende Ausgabe des Nahtregisters. Lassen Sie einen Kollegen die Kundenfrage ausgehend von der Lieferliste und diesem Verzeichnis beantworten."
+        ]
+      ],
+      "check": [
+        "Ist L11 an K09 eindeutig erkennbar?",
+        "Sind beide WPS-Revisionen noch abrufbar?",
+        "Führt der Eintrag zu L12 auch zur ersten Prüfung?"
+      ]
+    }
+  }
+]
