@@ -1,3 +1,4 @@
+import { previewLinks } from './preview-links.mjs';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, extname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -32,6 +33,11 @@ await mkdir(output, { recursive: true });
 for (const name of files.sort()) {
   const target = join(output, name);
   await cp(join(root, name), target, { recursive: false });
+  if (process.env.CF_PAGES_BRANCH === 'qa-910-1312' && name.endsWith('.html')) {
+    const source = await readFile(target, 'utf8');
+    const qa = previewLinks(source, name, process.env.CF_PAGES_BRANCH);
+    if (source !== qa) await writeFile(target, qa, 'utf8');
+  }
   if (!name.endsWith('.html') || /(^|\/)(?:legal|privacy|terms|dpa|algemene-voorwaarden|login|inloggen)(?:[./]|$)/.test(name)) continue;
   const html = await readFile(target, 'utf8');
   const published = html.replace('<div class="container copyright"><span>© 2026 WeldInspect Pro</span>',

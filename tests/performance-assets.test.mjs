@@ -61,3 +61,15 @@ test('release assets preserve pixels, scripts, zoom links and private cache rule
     assert.ok((await readFile(join(output, 'index.html'), 'utf8')).includes('/' + changed));
   } finally { await rm(output, { recursive: true, force: true }); }
 });
+
+test('raw preview HTML pairs the two QA hosts even before JavaScript, and leaves regular links alone', async () => {
+  const { previewLinks } = await import('../scripts/preview-links.mjs');
+  const html = '<html lang="de"><link rel="canonical" href="https://weldinspectpro.com/de/"><a href="https://app.weldinspectpro.com/login">Login</a><a href="https://app.weldinspectpro.com/demo/?lang=en">Demo</a><a href="https://app.weldinspectpro.com.example.org/login">Outside</a>';
+  for (const branch of [undefined, 'main', 'other']) assert.equal(previewLinks(html, 'de/index.html', branch), html);
+  assert.equal(previewLinks(html, 'legal/versions/terms.html', 'qa-910-1312'), html);
+  const qa = previewLinks(html, 'de/index.html', 'qa-910-1312');
+  assert.match(qa, /https:\/\/qa-910-1312\.nen-1090-app\.pages\.dev\/login\?lang=de"/);
+  assert.match(qa, /https:\/\/qa-910-1312\.nen-1090-app\.pages\.dev\/demo\/\?lang=en"/);
+  assert.ok(qa.includes('https://weldinspectpro.com/de/'));
+  assert.ok(qa.includes('https://app.weldinspectpro.com.example.org/login'));
+});
