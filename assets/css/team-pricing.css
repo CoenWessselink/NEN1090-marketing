@@ -1,0 +1,80 @@
+/* Keep the team comparison beside the introduction, above the individual rates. */
+.pricing-intro + .section { padding-top: clamp(26px, 3vw, 44px); }
+.pricing-intro + .section .section-head { margin-bottom: 22px; }
+.team-prices {
+  padding: clamp(18px, 2.2vw, 28px);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  margin-top: 20px;
+}
+@media (min-width: 860px) and (scripting: enabled) {
+  .pricing-intro .container {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(345px, 1fr);
+    column-gap: clamp(24px, 5vw, 66px);
+    align-content: center;
+  }
+  .pricing-intro .container > :not(.team-prices) { grid-column: 1; }
+  .pricing-intro .kicker { align-self: end; }
+  .pricing-intro h1 { font-size: clamp(2.2rem, 3.6vw, 3.4rem); margin-block: 0 16px; }
+  .pricing-intro .lead { margin: 0; }
+  .team-prices { grid-column: 2; grid-row: 1 / 4; margin-top: 0; align-self: center; }
+}
+.team-count { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.team-count label { font-size: 1rem; color: var(--navy); font-weight: 700; }
+.team-count > div {
+  display: flex;
+  align-items: center;
+  border-radius: 9px;
+  border: 1px solid #9faec2;
+  background: #fff;
+}
+.team-count button, .team-count input {
+  background: transparent;
+  border-radius: 8px;
+  border: 0;
+  color: var(--navy);
+  min-height: 44px;
+  padding: 0;
+  font-weight: 650;
+  text-align: center;
+}
+.team-count input { width: 4.25rem; appearance: textfield; }
+.team-count input::-webkit-inner-spin-button,
+.team-count input::-webkit-outer-spin-button { appearance: none; }
+.team-count button { min-width: 44px; font-size: 1.25rem; color: var(--brand-hover); cursor: pointer; }
+.team-count button:enabled:hover { background: var(--blue-light); }
+.team-count button:disabled { color: #78889a; cursor: default; }
+.team-prices dl { margin: 16px 0 8px; }
+.team-prices dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  column-gap: 8px;
+  border-top: 1px solid var(--line);
+  padding-block: 6px;
+}
+.team-prices dt { font-weight: 650; color: var(--muted); font-size: .92rem; }
+.team-prices dd {
+  margin: 0 0 0 auto;
+  font-size: clamp(1.12rem, 1.6vw, 1.34rem);
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.025em;
+  color: var(--navy);
+}
+.team-prices [data-saving] { color: #116851; }
+.team-prices p { margin: 0; color: var(--muted); font-size: .84rem; }
+.team-prices:has(input:invalid) p { color: #a4261f; font-weight: 600; }
+.pricing-card .team-summary:not([hidden]) {
+  display: block;
+  margin: auto 0 10px;
+  font-weight: 650;
+  color: var(--navy);
+  font-size: .92rem;
+}
+.pricing-card .team-summary:not([hidden]) + .btn { margin-top: 0; }
+.pricing-card .btn[aria-disabled=true] { background: var(--muted); cursor: not-allowed; }

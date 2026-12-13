@@ -325,6 +325,12 @@
     if (url.searchParams.has('payment_id')) return;
     url.searchParams.set('cycle', cycle);
     url.searchParams.set('seats', String(seats));
+    const back = document.querySelector('a.checkout-back');
+    if (back) {
+      const pricing = new URL(back.href);
+      pricing.searchParams.set('seats', String(seats));
+      back.href = pricing.href;
+    }
     // Keep a single checkout history entry with the current choice. Reload,
     // browser back and language changes can then restore the same selection.
     if (url.href !== location.href) history.replaceState(history.state, '', url.pathname + url.search + url.hash);

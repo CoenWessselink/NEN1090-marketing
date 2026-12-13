@@ -68,7 +68,7 @@ function methods() {
         if (response.abort) return route.abort('failed');
         return route.fulfill({ status: response.status || 200, contentType: 'application/json', body: JSON.stringify(response.json) });
       }
-      const pathname = decodeURIComponent(url.pathname).replace(/^\//, '');
+      const pathname = decodeURIComponent(url.pathname).replace(/^\//, '') || 'index.html';
       const file = [pathname, pathname + '.html', pathname.replace(/\/$/, '') + '/index.html'].map(candidate => path.resolve(design, candidate)).find(candidate => candidate.startsWith(design + path.sep) && fs.existsSync(candidate) && fs.statSync(candidate).isFile());
       if (!file) { missingResources.push(url.pathname); return route.fulfill({ status: 404, body: 'Fixture resource not found' }); }
       const type = { '.js': 'application/javascript', '.css': 'text/css', '.html': 'text/html', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.json': 'application/json', '.woff2': 'font/woff2' }[path.extname(file)] || 'application/octet-stream';
@@ -435,6 +435,84 @@ function methods() {
     }
     assert.equal(requests.some(request => request.method === 'POST'), false);
   });
+
+  const pages = {
+    nl: ['/nl/', '/nl/prijzen', 'Start de interactieve demo', 'Demo zonder account'],
+    de: ['/de/', '/de/pricing', 'Interaktive Demo starten', 'Demo ohne Konto'],
+    en: ['/', '/pricing', 'Start the interactive demo', 'No account needed for the demo']
+  };
+  for (const language of supported) {
+    await run(`${language}: product demo and trial are distinct in the home hero`, async ({ page, requests }) => {
+      await page.goto(origin + pages[language][0]);
+      const demo = page.locator('.hero-actions [data-interactive-demo]');
+      for (const width of [320, 390, 930, 1440]) {
+        await page.setViewportSize({ width, height: 844 });
+        const bounds = await demo.boundingBox();
+        assert.ok(bounds && bounds.x >= 0 && bounds.x + bounds.width <= width && bounds.y + bounds.height < 844);
+      }
+      for (const selected of [language, ...supported.filter(item => item !== language)]) {
+        if (selected !== language) await switchTo(page, selected);
+        assert.equal(await demo.innerText(), pages[selected][2]);
+        assert.equal(await demo.getAttribute('href'), `https://app.weldinspectpro.com/demo/?lang=${selected}`);
+        assert.equal(await page.locator('[data-demo-note]').innerText(), pages[selected][3]);
+        assert.equal(new URL(await page.locator('.hero-actions a[href*="trial"]').getAttribute('href'), origin).searchParams.get('lang'), selected);
+      }
+      await page.locator('.hero-links [href="#product-film"]').click();
+      assert.equal(await page.locator('details.product-video').evaluate(node => node.open), true);
+      assert.equal(requests.length, 0);
+    });
+
+    await run(`${language}: team estimate matches the selected checkout without submitting`, async ({ page, requests }) => {
+      await page.goto(origin + pages[language][1]);
+      const seats = page.locator('#team-size');
+      const cards = page.locator('.pricing-card a[href*="checkout"]');
+      const totals = page.locator('.team-prices dd');
+      assert.equal(await seats.inputValue(), '1');
+      assert.ok(await page.locator('[data-less]').isDisabled());
+      for (const invalid of ['', '0', '1.5', '1001']) {
+        await seats.fill(invalid);
+        assert.equal(await seats.getAttribute('aria-invalid'), 'true');
+        assert.equal(await cards.count(), 0, 'Invalid input cannot leave an older checkout link active');
+        assert.deepEqual(await totals.allTextContents(), ['—', '—', '—']);
+      }
+      await seats.fill('1000');
+      assert.ok(await page.locator('[data-more]').isDisabled());
+      for (const width of [320, 390, 820, 930, 1440]) {
+        await page.setViewportSize({ width, height: 844 });
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+      }
+      await seats.fill('4');
+      await page.reload();
+      assert.equal(await seats.inputValue(), '4');
+      await page.locator('[data-more]').click();
+      for (const selected of [...supported.filter(item => item !== language), language]) {
+        await switchTo(page, selected);
+        assert.equal(await seats.inputValue(), '5');
+        assert.deepEqual((await totals.allTextContents()).map(normalise),
+          [29500, 296450, 57550].map(cents => money(selected, cents)));
+        assert.equal(await cards.count(), 2);
+        for (const [index, cycle] of ['monthly', 'yearly'].entries()) {
+          const url = new URL(await cards.nth(index).getAttribute('href'), origin);
+          assert.equal(url.origin, origin);
+          assert.equal(url.searchParams.get('cycle'), cycle);
+          assert.equal(url.searchParams.get('seats'), '5');
+          assert.equal(url.searchParams.get('lang'), selected);
+          assert.ok(!url.searchParams.has('amount'));
+        }
+      }
+      assert.equal(requests.length, 0);
+      await cards.nth(1).click();
+      await page.locator('[data-payment-method="creditcard"]').waitFor();
+      assert.equal(await page.locator('[name=seats]').inputValue(), '5');
+      assert.equal(normalise(await page.locator('[data-price-total]').first().innerText()), money(language, 296450));
+      await page.locator('[data-seat-3]').click();
+      await page.locator('.checkout-back').click();
+      await page.locator('#team-size').waitFor();
+      assert.equal(await seats.inputValue(), '3');
+      assert.equal(new URL(page.url()).searchParams.get('lang'), language);
+      assert.ok(requests.every(request => request.method === 'GET'));
+    });
+  }
 
   await run('language changes update visible copy, metadata and source-controlled structured data together', async ({ page }) => {
     await page.goto(`${origin}/nl/`);

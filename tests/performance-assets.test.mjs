@@ -7,7 +7,8 @@ import sharp from 'sharp';
 import { preparePerformanceAssets } from '../scripts/prepare-performance-assets.mjs';
 
 const sources = ['assets/css/site.css', 'assets/js/site.js', 'assets/js/enterprise-flow.js', 'assets/js/checkout-flow.js',
-  'assets/css/language.css', 'assets/js/language.js', 'assets/i18n/catalog.js', 'assets/js/checkout-legacy-return.js'];
+  'assets/css/language.css', 'assets/js/language.js', 'assets/i18n/catalog.js', 'assets/js/checkout-legacy-return.js',
+  'assets/css/team-pricing.css', 'assets/js/team-pricing.js'];
 const images = ['r01-projects-demo', 'r01-dashboard-demo', 'r01-reports-demo'].map(name => `assets/images/screenshots/${name}.png`);
 
 test('release assets preserve pixels, scripts, zoom links and private cache rules', async () => {

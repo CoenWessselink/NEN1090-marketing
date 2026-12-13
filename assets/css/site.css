@@ -178,3 +178,10 @@
   .home-hero .hero-actions { flex-direction: column; align-items: stretch; }
   .hero-product .browser-frame { width: 62%; }
 }
+.home-hero .hero-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+@media (max-width: 440px) {
+  .home-hero .hero-links { gap: 0 14px; justify-content: space-between; }
+  .home-hero .hero-pricing { font-size: .82rem; gap: 5px; }
+}
+/* Form focus and checkbox selection should not compete with page animations. */
+html:has(body.checkout-page) { scroll-behavior: auto; }

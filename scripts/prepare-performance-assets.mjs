@@ -4,7 +4,8 @@ import { extname, join } from 'node:path';
 import sharp from 'sharp';
 
 const shared = ['assets/css/site.css', 'assets/js/site.js', 'assets/js/enterprise-flow.js', 'assets/js/checkout-flow.js',
-  'assets/css/language.css', 'assets/js/language.js', 'assets/i18n/catalog.js', 'assets/js/checkout-legacy-return.js'];
+  'assets/css/language.css', 'assets/js/language.js', 'assets/i18n/catalog.js', 'assets/js/checkout-legacy-return.js',
+  'assets/css/team-pricing.css', 'assets/js/team-pricing.js'];
 const screenshots = ['r01-projects-demo', 'r01-dashboard-demo', 'r01-reports-demo'].map(name => `assets/images/screenshots/${name}.png`);
 const fingerprint = bytes => createHash('sha256').update(bytes).digest('hex').slice(0, 16);
 

@@ -311,7 +311,15 @@
     });
   }
 
-  const initialise = () => { bindPrivacyChoices(); bindMobileMenu(); markActiveNavigation(); bindProductTabs(); bindImagePreview(); bindTrialForms(); };
+  const initialise = () => {
+    const demoNote = document.querySelector('[data-demo-note]');
+    if (demoNote && window.WIPLanguage) label(demoNote, () => text('Demo zonder account', 'No account needed for the demo', 'Demo ohne Konto'));
+    const film = document.querySelector('details.product-video');
+    document.querySelector('.hero-links [href="#product-film"]')?.addEventListener('click', () => {
+      if (film) film.open = true;
+    });
+    bindPrivacyChoices(); bindMobileMenu(); markActiveNavigation(); bindProductTabs(); bindImagePreview(); bindTrialForms();
+  };
   window.addEventListener('wip:languagechange', () => {
     updatePrivacyControls();
     const menu = document.querySelector('.menu-button');
