@@ -68,6 +68,7 @@ test('raw preview HTML pairs the two QA hosts even before JavaScript, and leaves
   for (const branch of [undefined, 'main', 'other']) assert.equal(previewLinks(html, 'de/index.html', branch), html);
   assert.equal(previewLinks(html, 'legal/versions/terms.html', 'qa-910-1312'), html);
   const qa = previewLinks(html, 'de/index.html', 'qa-910-1312');
+  assert.equal(previewLinks(html, 'legal/versions/index.html', 'qa-910-1312'), qa);
   assert.match(qa, /https:\/\/qa-910-1312\.nen-1090-app\.pages\.dev\/login\?lang=de"/);
   assert.match(qa, /https:\/\/qa-910-1312\.nen-1090-app\.pages\.dev\/demo\/\?lang=en"/);
   assert.ok(qa.includes('https://weldinspectpro.com/de/'));

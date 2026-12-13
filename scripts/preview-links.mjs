@@ -2,7 +2,7 @@
 // site's interactive links on its paired app. Never rewrite legal evidence,
 // canonical URLs or the normal customer build.
 export function previewLinks(html, file, branch) {
-  if (branch !== 'qa-910-1312' || file.startsWith('legal/versions/')) return html;
+  if (branch !== 'qa-910-1312' || (file.startsWith('legal/versions/') && !file.endsWith('/index.html'))) return html;
   const lang = html.match(/<html\b[^>]*\blang=["'](en|de|nl)\b/i)?.[1]?.toLowerCase() || 'en';
   return html.replace(/(<a\b[^>]*?\shref=["'])https:\/\/app\.weldinspectpro\.com(\/(?:login|demo)\/?(?:[?#][^"']*)?)(["'])/gi,
     (_all, start, route, quote) => {
