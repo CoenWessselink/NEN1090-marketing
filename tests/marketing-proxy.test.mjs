@@ -87,3 +87,17 @@ await test('rate-limit address comes from Cloudflare metadata, never caller X-Fo
   await onRequest(context(new Request(`${origin}/api/test`, { headers: { 'X-Forwarded-For': '203.0.113.99' } })));
   assert.deepEqual(seen, ['192.0.2.14', null]);
 });
+
+await test('preview ignores the live API and requires a separate test backend', async () => {
+  const request = new Request('https://abcdef12.nen1090-marketing.pages.dev/api/v1/billing/public-quote');
+  const stage = 'https://nen1090-api-staging-example.westeurope-01.azurewebsites.net';
+  const calls=[];
+  globalThis.fetch=async target => { calls.push(target);return Response.json({ok:true}); };
+  for (const invalid of ['',upstreamOrigin,stage+'.invalid',stage+'/bad',stage.replace('staging','test-prod'),'https://other.azurewebsites.net']){
+    const response=await onRequest(context(request,{API_BASE_URL:upstreamOrigin,WELD_PREVIEW_API_ORIGIN:invalid}));
+    assert.equal(response.status,503);
+  }
+  assert.equal(calls.length,0);
+  assert.equal((await onRequest(context(request,{API_BASE_URL:upstreamOrigin,WELD_PREVIEW_API_ORIGIN:stage}))).status,200);
+  assert.deepEqual(calls,[stage+'/api/v1/billing/public-quote']);
+});

@@ -39,9 +39,10 @@
   const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
   const validToken = (token) => typeof token === 'string' && /^[0-9a-f]{64}$/i.test(token);
   const storageKey = (id) => `wip:checkout:${id}`;
+  const preview = window.WIPLanguage?.preview === true;
   const production = ['weldinspectpro.com', 'www.weldinspectpro.com'].includes(location.hostname);
   const params = new URLSearchParams(location.search);
-  const requestedCycle = params.get('cycle');
+  const requestedCycle = params.get('cycle') || params.get('billing_cycle');
   let cycle = requestedCycle === 'monthly' || requestedCycle === 'yearly' ? requestedCycle : (field('billing_cycle')?.value === 'monthly' ? 'monthly' : 'yearly');
   const requestedSeats = Number(params.get('seats') || field('seats')?.value || 1);
   let seats = Number.isInteger(requestedSeats) ? Math.min(1000, Math.max(1, requestedSeats)) : 1;
@@ -193,10 +194,10 @@
     const login = new URL('/login', target.origin);
     login.searchParams.set('next', target.pathname + target.search);
     login.searchParams.set('lang', lang);
-    return login.href;
+    return window.WIPLanguage?.url(login.href, lang) || login.href;
   }
   function eligible() {
-    return quote?.checkout_configured === true && validLegal(quote.legal) && ['live', 'test'].includes(quote.provider_mode) && (!production || quote.provider_mode === 'live');
+    return quote?.checkout_configured === true && validLegal(quote.legal) && ['live', 'test'].includes(quote.provider_mode) && (!production || quote.provider_mode === 'live') && (!preview || quote.provider_mode === 'test');
   }
   const legalIds = ['terms', 'dpa', 'privacy', 'cookies', 'service', 'subprocessors'];
   function legalUrl(raw, version, id, extension = 'html') {
@@ -296,6 +297,11 @@
     }
   }
   function messageFor(error) {
+    if (preview && error.code === 'API_UNAVAILABLE') return say(
+      'Deze testomgeving heeft nog geen eigen testserver. Bestellen en betalen zijn uitgeschakeld.',
+      'This preview has no dedicated test server yet. Orders and payments are disabled.',
+      'Diese Vorschau hat noch keinen eigenen Testserver. Bestellungen und Zahlungen sind deaktiviert.'
+    );
     const messages = {
       ACCOUNT_EXISTS_SIGN_IN: say('Dit e-mailadres heeft al een account. Log in om uw abonnement te beheren.', 'This email already has an account. Log in to manage your subscription.'),
       BILLING_QUOTE_CHANGED: say('Het bedrag is gewijzigd. Controleer de nieuwe berekening en bevestig de voorwaarden opnieuw.', 'The amount has changed. Review the new quote and confirm the terms again.'),
@@ -503,7 +509,7 @@
     if (validLegal(data.legal, false)) {
       const accepted = document.createElement('div'); accepted.className = 'checkout-legal-details'; panel.append(accepted); renderLegal(data.legal, accepted);
     }
-    if (terminal && data.can_retry === true && !uncertain && validLegal(retryLegal) && (!production || data.provider_mode === 'live')) {
+    if (terminal && data.can_retry === true && !uncertain && validLegal(retryLegal) && (!production || data.provider_mode === 'live') && (!preview || data.provider_mode === 'test')) {
       if (retryLegal !== data.legal) { const updated = document.createElement('div'); updated.className = 'checkout-legal-details'; panel.append(updated); renderLegal(retryLegal, updated); }
       const business = retryConsent('retry_accepted_business_order', () => say('Ik bestel voor beroep of bedrijf en mag deze organisatie vertegenwoordigen.', 'I am ordering for business purposes and am authorised to represent this organisation.', 'Ich bestelle für berufliche oder geschäftliche Zwecke und bin berechtigt, diese Organisation zu vertreten.'));
       const terms = retryConsent('retry_accepted_terms', () => say(`Ik ga opnieuw akkoord met de Nederlandse voorwaarden en verwerkersovereenkomst, versie ${retryLegal.version}.`, `I agree again to the Dutch terms and data processing agreement, version ${retryLegal.version}.`, `Ich stimme den niederländischen Bedingungen und dem Auftragsverarbeitungsvertrag in der Version ${retryLegal.version} erneut zu.`));
@@ -602,7 +608,7 @@
     document.querySelectorAll('a.checkout-login').forEach(anchor => { anchor.href = loginUrl(); });
     if (lastReceipt) renderPricing(lastReceipt.pricing);
     else if (quote) renderPricing(quote);
-    document.querySelectorAll('a[href*="app.weldinspectpro.com/login"]').forEach(anchor => {
+    document.querySelectorAll('a[href*="app.weldinspectpro.com/login"],a[href*=".nen-1090-app.pages.dev/login"]').forEach(anchor => {
       const target = new URL(anchor.href);
       const next = new URL(target.searchParams.get('next') || '/billing', target.origin);
       anchor.href = loginUrl(undefined, next.pathname === '/dashboard' ? 'account' : 'billing');

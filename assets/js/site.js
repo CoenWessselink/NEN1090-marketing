@@ -132,7 +132,7 @@
     document.querySelectorAll('.desktop-nav a,.mobile-menu>a').forEach((link) => {
       if (normalise(new URL(link.href).pathname) === path) link.setAttribute('aria-current', 'page');
     });
-    document.querySelectorAll('a[href*="nen-1090-app.pages.dev/login"]').forEach((link) => { link.href = languageUrl(APP_LOGIN_URL); });
+    if (!window.WIPLanguage?.preview) document.querySelectorAll('a[href*="nen-1090-app.pages.dev/login"]').forEach((link) => { link.href = languageUrl(APP_LOGIN_URL); });
   }
 
   function bindProductTabs() {

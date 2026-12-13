@@ -27,7 +27,9 @@
   const structuredNodes = [];
   const legalPaths = new Set(['/legal', '/terms', '/privacy', '/dpa', '/acceptable-use', '/billing-refund-policy', '/service-availability', '/cookies', '/subprocessors', '/nl/privacy', '/nl/algemene-voorwaarden']);
   const legalPage = legalPaths.has(location.pathname.replace(/\/(?:index\.html)?$/, '').replace(/\.html$/, ''));
-  const ownedHosts = new Set(['weldinspectpro.com', 'www.weldinspectpro.com', 'app.weldinspectpro.com']);
+  const preview = /^[a-z0-9-]+\.nen1090-marketing\.pages\.dev$/i.test(location.hostname);
+  const appHost = preview ? 'qa-910-1312.nen-1090-app.pages.dev' : 'app.weldinspectpro.com';
+  const ownedHosts = new Set(['weldinspectpro.com', 'www.weldinspectpro.com', 'app.weldinspectpro.com', appHost]);
   const excluded = 'script,style,textarea,input,option[data-user-value],[translate="no"],[data-payment-status],[data-checkout-status],[data-enterprise-status],[data-price-total],[data-price-net],[data-price-vat],[data-seat-count],[data-seat-label]';
   const keyOf = value => Object.hasOwn(catalog, normalise(value)) ? normalise(value) : null;
   function t(value, substitutions = {}) {
@@ -51,7 +53,8 @@
       if (!valid(selected) || !['https:', 'http:'].includes(target.protocol) || target.username || target.password) return raw;
       if (target.origin !== location.origin && !ownedHosts.has(target.hostname)) return raw;
       if (/\.(?:pdf|txt|zip|png|jpe?g|webp|svg|mp4|vtt|xml|json)$/i.test(target.pathname) || target.pathname.startsWith('/api/') || target.pathname.startsWith('/legal/versions/')) return raw;
-      if (target.hostname !== 'app.weldinspectpro.com') {
+      if (preview && target.origin === 'https://app.weldinspectpro.com') target.hostname = appHost;
+      if (target.hostname !== appHost) {
         const key = target.pathname.replace(/\/index\.html$|\.html$/, '').replace(/\/$/, '') || '/';
         const translatedPath = window.WIP_LANGUAGE_ROUTES?.[key]?.[selected];
         if (typeof translatedPath === 'string' && translatedPath.startsWith('/') && !translatedPath.startsWith('//')) target.pathname = translatedPath;
@@ -208,7 +211,7 @@
     for (const code of ['nl', 'de', 'en']) { const option = document.createElement('option'); option.value = code; option.lang = code; option.textContent = names[code]; select.append(option); }
     select.addEventListener('change', () => set(select.value)); label.append(icon, select); return label;
   }
-  window.WIPLanguage = Object.freeze({ get: () => language, set, t, say, url, bindText, locale: () => ({ nl: 'nl-NL', de: 'de-DE', en: 'en-GB' })[language] });
+  window.WIPLanguage = Object.freeze({ appHost, preview, get: () => language, set, t, say, url, bindText, locale: () => ({ nl: 'nl-NL', de: 'de-DE', en: 'en-GB' })[language] });
   prepareStaticLabels();
   const hosts = [...document.querySelectorAll('.nav-actions,.mobile-menu-actions')];
   if (!hosts.length) { const header = document.querySelector('.checkout-header,.site-header,.brandbar'); if (header) hosts.push(header); }

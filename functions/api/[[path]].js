@@ -4,7 +4,14 @@ const CORS_HEADERS = REQUEST_HEADERS.filter((header) => !['cookie', 'accept-lang
 const METHODS = ['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'];
 const RECOVERABLE_ERRORS = new Set(['PROVIDER_RESPONSE_UNCONFIRMED', 'CHECKOUT_RECONCILIATION_REQUIRED', 'BILLING_PROVIDER_UNAVAILABLE', 'BILLING_LEGAL_UNAVAILABLE', 'BILLING_PRICE_UNAVAILABLE', 'BILLING_VAT_UNAVAILABLE', 'BILLING_PLAN_UNAVAILABLE', 'BILLING_QUOTA_UNAVAILABLE', 'BILLING_SELLER_UNAVAILABLE', 'LEAD_STORAGE_UNAVAILABLE']);
 
-function apiBase(env = {}) {
+function apiBase(env = {}, hostname = '') {
+  // A Pages preview must not inherit the customer API. Only a separate Azure
+  // test app can serve its requests, regardless of the live bindings.
+  if (/^[a-z0-9-]+\.nen1090-marketing\.pages\.dev$/i.test(hostname)) {
+    const preview = String(env.WELD_PREVIEW_API_ORIGIN || '').trim();
+    if (!/^https:\/\/nen1090-api-(?:qa|staging|test|preview)(?:-[a-z\d-]+)?(?:\.[a-z\d-]+)?\.azurewebsites\.net\/?$/i.test(preview) || /-prod(?:uction)?(?:[-.]|$)/i.test(preview)) return null;
+    return new URL(preview).origin;
+  }
   const value = String(env.API_BASE_URL || env.VITE_API_BASE_URL || env.WELDINSPECT_API_BASE_URL || '').trim();
   let url;
   try { url = new URL(value); } catch { return null; }
@@ -67,7 +74,7 @@ export async function onRequest({ request, env, params = {} }) {
     if ((requestedMethod && !METHODS.includes(requestedMethod)) || requestedHeaders.some((header) => !CORS_HEADERS.includes(header))) return jsonResponse(request, 403, 'PREFLIGHT_NOT_ALLOWED', 'Dit verzoek is niet toegestaan.');
     return new Response(null, { status: 204, headers: responseHeaders(request) });
   }
-  const base = apiBase(env);
+  const base = apiBase(env, new URL(request.url).hostname);
   if (!base) return jsonResponse(request, 503, 'API_UNAVAILABLE', 'De dienst is tijdelijk niet beschikbaar. Probeer het later opnieuw.');
   const path = routePath(params.path || []);
   if (!path) return jsonResponse(request, 400, 'INVALID_API_PATH', 'Deze aanvraag is ongeldig.');

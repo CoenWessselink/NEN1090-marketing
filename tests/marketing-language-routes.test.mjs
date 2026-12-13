@@ -196,10 +196,10 @@ test('generated variants preserve outbound URLs from their original source',()=>
   }
 });
 
-function languageApi({route='/nl/checkout?lang=de',sourceLang='nl',storedLanguage=null}={}){
+function languageApi({host=origin,route='/nl/checkout?lang=de',sourceLang='nl',storedLanguage=null}={}){
   const element=()=>({dataset:{},setAttribute(){},addEventListener(){},append(){},prepend(){}});
   const document={documentElement:{lang:sourceLang},title:'Fixture',cookie:'',body:element(),querySelectorAll:()=>[],querySelector:()=>null,createTreeWalker:()=>({nextNode:()=>null}),createElement:element};
-  const sandbox={document,location:new URL(origin+route),URL,URLSearchParams,NodeFilter:{SHOW_TEXT:4},localStorage:{getItem:()=>storedLanguage,setItem(){}}, history:{replaceState(){}},addEventListener(){},dispatchEvent(){},CustomEvent:class{},WIP_LANGUAGE_ROUTES:routeMap};
+  const sandbox={document,location:new URL(host+route),URL,URLSearchParams,NodeFilter:{SHOW_TEXT:4},localStorage:{getItem:()=>storedLanguage,setItem(){}}, history:{replaceState(){}},addEventListener(){},dispatchEvent(){},CustomEvent:class{},WIP_LANGUAGE_ROUTES:routeMap};
   sandbox.window=sandbox;vm.runInNewContext(readFileSync(path.join(root,'assets/js/language.js'),'utf8'),sandbox);
   return sandbox.WIPLanguage;
 }
@@ -304,5 +304,20 @@ test('localized product pages show real demo assets, trial and prices in each la
     assert.equal(software.url,origin+route);
     assert.equal(software.publisher['@id'],schema.find(item=>item['@type']==='Organization')['@id']);
     assert.ok(hero.includes('href="'+new URL(software.screenshot).pathname+'"'));
+  }
+});
+
+test('preview pages keep login, subscription selection and interactive demos on the paired app', () => {
+  for(const host of ['https://aaea38d0.nen1090-marketing.pages.dev','https://qa-910-1312.nen1090-marketing.pages.dev']){
+    const api=languageApi({host});
+    const login=new URL(api.url('https://app.weldinspectpro.com/login?next=%2Fbilling%3Fseats%3D5%26billing_cycle%3Dmonthly'));
+    assert.equal(login.hostname,'qa-910-1312.nen-1090-app.pages.dev');
+    assert.equal(login.searchParams.get('next'),'/billing?seats=5&billing_cycle=monthly&lang=de');
+    assert.equal(api.url(login.href,'en'),login.href.replaceAll('de&lang=de','en&lang=en'));
+    const demo=new URL(api.url('https://app.weldinspectpro.com/demo/?lang=nl','en'));
+    assert.equal(demo.hostname,login.hostname);assert.equal(demo.pathname,'/demo/');assert.equal(demo.searchParams.get('lang'),'en');
+  }
+  for(const host of [origin,'https://www.weldinspectpro.com','https://nen1090-marketing.pages.dev']){
+    assert.equal(new URL(languageApi({host}).url('https://app.weldinspectpro.com/login')).hostname,'app.weldinspectpro.com');
   }
 });
