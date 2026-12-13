@@ -185,3 +185,12 @@
 }
 /* Form focus and checkbox selection should not compete with page animations. */
 html:has(body.checkout-page) { scroll-behavior: auto; }
+/* Long localized link labels must fit their grid track even without a
+   hyphenation dictionary. Keep readable single-column links on small phones. */
+.footer-grid > div { min-width: 0; }
+.footer-grid a:not(.brand) { overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 440px) {
+  .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+.customer-reference-grid > * { min-width: 0; overflow-wrap: anywhere; }
+.customer-reference-grid blockquote:lang(de) { hyphens: auto; }

@@ -477,10 +477,23 @@ function methods() {
       }
       await seats.fill('1000');
       assert.ok(await page.locator('[data-more]').isDisabled());
-      for (const width of [320, 390, 820, 930, 1440]) {
-        await page.setViewportSize({ width, height: 844 });
-        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+      // Exercise the default stack and the wider Linux fallback used in CI.
+      // Let responsive media queries and fonts settle after each resize.
+      for (const font of ['', '"DejaVu Sans", sans-serif']) {
+        await page.evaluate(font => { document.documentElement.style.fontFamily = font; }, font);
+        for (const width of [320, 390, 820, 930, 1440]) {
+          await page.setViewportSize({ width, height: 844 });
+          const measured = await page.evaluate(async () => {
+            await document.fonts.ready;
+            await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+            return { viewport: innerWidth, content: document.documentElement.scrollWidth };
+          });
+          assert.equal(measured.viewport, width);
+          assert.ok(measured.content <= measured.viewport + 1,
+            `${language}: ${font || 'default'} pricing content is ${measured.content}px wide at ${width}px`);
+        }
       }
+      await page.evaluate(() => document.documentElement.style.removeProperty('font-family'));
       await seats.fill('4');
       await page.reload();
       assert.equal(await seats.inputValue(), '4');
