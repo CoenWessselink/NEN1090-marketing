@@ -8,7 +8,7 @@
     "test": "node scripts/validate-marketing-completion.mjs && node --test tests/marketing-proxy.test.mjs tests/performance-assets.test.mjs tests/legal-manifest.test.mjs tests/legal-archive.test.mjs tests/production-readiness.test.mjs tests/marketing-language-routes.test.mjs",
     "prepare:seo": "node scripts/enhance-multilingual-seo.mjs && node scripts/sitewide-seo-normalize.mjs && node scripts/update-sitemaps.mjs",
     "validate:seo": "node scripts/validate-seo.mjs",
-    "test:browser": "node scripts/verify-website-browser.mjs && node tests/marketing-checkout.browser.cjs && node tests/marketing-languages.browser.cjs && node tests/marketing-legal-languages.browser.cjs",
+    "test:browser": "node scripts/verify-website-browser.mjs && node tests/marketing-checkout.browser.cjs && node tests/marketing-languages.browser.cjs && node tests/marketing-legal-languages.browser.cjs && node tests/homepage-catalog.browser.cjs",
     "prepare:languages": "node scripts/build-language-catalog.mjs"
   },
   "devDependencies": {

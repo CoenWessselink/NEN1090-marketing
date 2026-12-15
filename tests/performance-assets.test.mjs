@@ -75,3 +75,19 @@ test('raw preview HTML pairs the two QA hosts even before JavaScript, and leaves
   assert.ok(qa.includes('https://weldinspectpro.com/de/'));
   assert.ok(qa.includes('https://app.weldinspectpro.com.example.org/login'));
 });
+
+
+test('homepage translation payload retains matched source keys, aliases and routes', async () => {
+  const { homepageCatalog } = await import('../scripts/prepare-performance-assets.mjs');
+  const vm = await import('node:vm');
+  const routes = { '/': { en: '/', nl: '/nl/', de: '/de/' } };
+  const shared = { nl: 'Las & inspectie', en: 'Weld & inspect', de: 'Naht & Prüfung' };
+  const all = { 'Weld & inspect': shared, 'Las & inspectie': shared, 'Naht & Prüfung': shared, 'Unrelated checkout message': { nl: 'Ander betaalbericht', en: 'Unrelated checkout message', de: 'Andere Zahlungsnachricht' } };
+  const full = 'window.WIP_TEXTS = ' + JSON.stringify(all) + ';window.WIP_LANGUAGE_ROUTES = ' + JSON.stringify(routes) + ';';
+  const compact = homepageCatalog(full, ['<h1>Weld &amp; inspect</h1>', '<h1>Naht &amp; Pr&#252;fung</h1>']);
+  const sandbox = { window: {} };
+  vm.runInNewContext(compact, sandbox);
+  assert.deepEqual(JSON.parse(JSON.stringify(sandbox.window.WIP_TEXTS)), Object.fromEntries(Object.entries(all).slice(0, 3)));
+  assert.deepEqual(JSON.parse(JSON.stringify(sandbox.window.WIP_LANGUAGE_ROUTES)), routes);
+  assert.ok(!compact.includes('Unrelated checkout message'));
+});
