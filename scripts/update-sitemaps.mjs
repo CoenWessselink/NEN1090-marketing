@@ -19,5 +19,5 @@ const sitemaps = [['sitemap.xml', urls], ['sitemap-nl.xml', dutch]];
 if (legal.length) sitemaps.push(['legal-sitemap.xml', legal]);
 else rmSync(join(root, 'legal-sitemap.xml'), { force: true });
 for (const [file, list] of sitemaps) writeFileSync(join(root, file), xml(list));
-writeFileSync(join(root, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\n\n${sitemaps.map(([file]) => `Sitemap: ${SITE_ORIGIN}/${file}`).join('\n')}\n`);
+writeFileSync(join(root, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /cdn-cgi/l/email-protection\n\n${sitemaps.map(([file]) => `Sitemap: ${SITE_ORIGIN}/${file}`).join('\n')}\n`);
 console.log(`Sitemaps contain ${urls.length} indexable canonical URLs, ${dutch.length} Dutch URLs and ${legal.length} legal URLs. Transaction, redirect and unreviewed content or legal routes are excluded.`);
