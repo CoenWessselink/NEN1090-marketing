@@ -117,3 +117,13 @@
 /nl/algemene-voorwaarden /terms/ 301
 /nl/algemene-voorwaarden/ /terms/ 301
 /nl/algemene-voorwaarden.html /terms/ 301
+
+# Recover previously crawled relative links; keep canonical destinations explicit.
+/nl/blog/abs.html /standards 301
+/nl/blog/pricing.html /nl/prijzen 301
+/nl/gidsen/demo.html /nl/demo 301
+/nl/blog/trial.html /nl/trial 301
+/nl/blog/demo.html /nl/demo 301
+/nl/blog/nl/nl/ /nl/ 301
+/nl/gidsen/nl/ /nl/ 301
+/nl/blog/nl/ /nl/ 301
