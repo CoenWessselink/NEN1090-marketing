@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import {fileURLToPath} from 'node:url';
-import {attributes,canonicalOf,collectPages,isNoindex,languageOf,linkTags,localRouteFile} from '../scripts/seo-utils.mjs';
+import {attributes,canonicalOf,collectPages,isNoindex,languageOf,linkTags,localRouteFile,metaTags} from '../scripts/seo-utils.mjs';
 
 // Read-only route contracts. The generator is never executed at module level,
 // and no public server, identity provider, payment or email is contacted.
@@ -46,6 +46,23 @@ test('all explicit redirect chains terminate at real owned routes',()=>{
 test('the language route map and the browser bundle are identical',()=>{
   const sandbox={window:{}};vm.runInNewContext(readFileSync(path.join(root,'assets/i18n/catalog.js'),'utf8'),sandbox);
   assert.deepEqual(JSON.parse(JSON.stringify(sandbox.window.WIP_LANGUAGE_ROUTES)),routeMap);
+});
+
+test('guide indexes and all translated links use the final directory URLs',()=>{
+  for(const lang of supported){
+    const target=`/${lang}/gidsen/`;
+    for(const source of supported)assert.equal(routeMap[`/${source}/gidsen`][lang],target);
+    const {html}=readRoute(target);
+    assert.equal(canonicalOf(html),origin+target);
+    assert.equal(metaTags(html).find(tag=>tag.property==='og:url')?.content,origin+target);
+    assert.equal(isNoindex(html),true);
+    for(const suffix of ['.html','/index.html']){
+      const file=`${lang}/laskwaliteit-borging${suffix}`;
+      const page=readFileSync(path.join(root,file),'utf8');
+      assert.ok(page.includes(`href="${target}"`),`${file}: expected direct guide link to ${target}`);
+      assert.ok(!page.includes(`href="${clean(target)}"`),`${file}: guide link would trigger a 308`);
+    }
+  }
 });
 
 test('each mapped language has a physical page, matching source language and canonical URL',()=>{

@@ -886,18 +886,18 @@
   },
   "/nl/gidsen": {
     "nl": "/nl/gidsen/",
-    "en": "/en/gidsen",
-    "de": "/de/gidsen"
+    "en": "/en/gidsen/",
+    "de": "/de/gidsen/"
   },
   "/en/gidsen": {
     "nl": "/nl/gidsen/",
-    "en": "/en/gidsen",
-    "de": "/de/gidsen"
+    "en": "/en/gidsen/",
+    "de": "/de/gidsen/"
   },
   "/de/gidsen": {
     "nl": "/nl/gidsen/",
-    "en": "/en/gidsen",
-    "de": "/de/gidsen"
+    "en": "/en/gidsen/",
+    "de": "/de/gidsen/"
   },
   "/nl/exc2-software": {
     "nl": "/nl/exc2-software",

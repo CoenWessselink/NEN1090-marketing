@@ -79,7 +79,9 @@ if '--all' in sys.argv:
     for path, record in by_path.items():
         if not record['lang'].startswith('nl') or path in used or path in protected or path in redirect_aliases or not path.startswith('/nl/'):
             continue
-        suffix = path.removeprefix('/nl')
+        # Lookup keys omit the trailing slash. Directory indexes such as
+        # /nl/gidsen/ need it in translated URLs to avoid a Pages redirect.
+        suffix = urlsplit(record['canonical']).path.removeprefix('/nl')
         group = {'nl': record['canonical'].removeprefix(ORIGIN), 'en': '/en' + suffix, 'de': '/de' + suffix}
         groups.append((record, group))
         used.update(value.rstrip('/') or '/' for value in group.values())
