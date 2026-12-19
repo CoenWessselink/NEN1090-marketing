@@ -1,0 +1,41 @@
+[
+  {
+    "route": "/weld-inspection-software",
+    "title": {
+      "en": "Which beam does the photo of weld L-27 belong to?",
+      "nl": "Bij welke ligger hoort de foto van las L-27?",
+      "de": "Zu welchem Träger gehört das Foto von Schweißnaht L-27?"
+    },
+    "body": {
+      "en": "In this example, both beams B-14 and B-15 have a weld marked L-27. The inspector records the beam mark B-14, drawing revision 03 and weld number L-27 with the photo. The reviewer can now locate the joint on the drawing and compare the original finding with a later inspection of the same weld.",
+      "nl": "In dit voorbeeld hebben de liggers B-14 en B-15 allebei een las met nummer L-27. De inspecteur noteert bij de foto het liggermerk B-14, tekeningrevisie 03 en lasnummer L-27. Zo kan de beoordelaar de verbinding terugvinden op de tekening en de oorspronkelijke bevinding vergelijken met een latere inspectie van dezelfde las.",
+      "de": "In diesem Beispiel tragen zwei Schweißnähte die Nummer L-27, eine an Träger B-14 und eine an Träger B-15. Der Prüfer vermerkt beim Foto die Trägerkennung B-14, den Zeichnungsstand 03 und die Nahtnummer L-27. So lässt sich die Verbindung auf der Zeichnung finden und der ursprüngliche Befund mit einer späteren Prüfung derselben Naht vergleichen."
+    }
+  },
+  {
+    "route": "/en-1090-software",
+    "title": {
+      "en": "Which weld records need review after a drawing change?",
+      "nl": "Welke lasgegevens vragen aandacht na een tekeningwijziging?",
+      "de": "Welche Nahtdaten sind von einer Zeichnungsänderung betroffen?"
+    },
+    "body": {
+      "en": "Suppose drawing revision 04 moves a stiffener on beam B-14. The inspection report for weld L-27 still refers to revision 03. Compare the two drawings, identify the affected welds and keep the original drawing reference in the report. The welding coordinator can then assess which welding procedure references need review.",
+      "nl": "Stel dat in revisie 04 van de tekening een verstijver op ligger B-14 is verplaatst. Het inspectieverslag van las L-27 verwijst nog naar revisie 03. Vergelijk de tekeningen, bepaal om welke lassen het gaat en bewaar de oorspronkelijke tekeningverwijzing in het verslag. De lascoördinator kan dan beoordelen welke WPS-verwijzingen opnieuw bekeken moeten worden.",
+      "de": "Angenommen, eine Steife an Träger B-14 wurde in Zeichnungsstand 04 versetzt. Der Prüfbericht für Naht L-27 verweist noch auf Stand 03. Vergleichen Sie beide Zeichnungen und ermitteln Sie die betroffenen Nähte. Behalten Sie den ursprünglichen Zeichnungsstand im Bericht bei. Die Schweißaufsicht kann dann beurteilen, welche WPS-Verweise erneut zu prüfen sind."
+    }
+  },
+  {
+    "route": "/ce-dossier-software",
+    "title": {
+      "en": "How do you track a missing material certificate?",
+      "nl": "Hoe volg je een ontbrekend materiaalcertificaat op?",
+      "de": "Wie lässt sich ein fehlendes Werkstoffzeugnis nachverfolgen?"
+    },
+    "body": {
+      "en": "In this example, the handover file covers twelve beams. The inspection reports for beam B-14 are present, but the material certificate listed for that beam is missing. Record the material reference, who will request the certificate and when they will check again. The person responsible for release can see exactly what remains open.",
+      "nl": "In dit voorbeeld bevat het opleverdossier de gegevens van twaalf liggers. Voor ligger B-14 zijn de inspectieverslagen aanwezig, maar het materiaalcertificaat op de documentenlijst ontbreekt. Noteer het materiaalnummer, wie het certificaat opvraagt en wanneer diegene de ontvangst controleert. Zo ziet de verantwoordelijke voor de vrijgave precies wat nog openstaat.",
+      "de": "In diesem Beispiel umfasst die Übergabedokumentation zwölf Träger. Für Träger B-14 liegen die Prüfberichte vor, doch das im Verzeichnis aufgeführte Werkstoffzeugnis fehlt. Halten Sie die Materialnummer fest und vermerken Sie, wer das Zeugnis anfordert und wann der Eingang geprüft wird. So sieht die für die Freigabe zuständige Person, was noch offen ist."
+    }
+  }
+]

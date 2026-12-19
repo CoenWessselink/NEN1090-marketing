@@ -1,6 +1,6 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { isNoindex } from './seo-utils.mjs';
+import { canonicalOf, collectPages, descriptionOf, isNoindex, titleOf } from './seo-utils.mjs';
 
 const root = process.cwd();
 const fail = [];
@@ -63,7 +63,7 @@ for (const route of searchLandingRoutes) {
   }
   const html = read(file);
   const canonical = `https://weldinspectpro.com/${route}`;
-  if (!html.includes(`<link rel="canonical" href="${canonical}">`)) fail.push(`${file}: missing clean canonical`);
+  if (canonicalOf(html) !== canonical) fail.push(`${file}: missing clean canonical`);
   if (!html.includes('hreflang=') || !html.includes('hreflang="x-default"')) fail.push(`${file}: missing hreflang declarations`);
   for (const schemaType of ['WebPage', 'BreadcrumbList', 'FAQPage']) {
     if (!html.includes(`"@type":"${schemaType}"`)) fail.push(`${file}: missing ${schemaType} structured data`);
@@ -204,17 +204,14 @@ for (const file of walk(join(root, 'nl'))) {
   }
 }
 
-const canonicalPages = new Map();
-for (const file of walk(root)) {
-  const html = read(file);
-  const canonical = html.match(/<link rel="canonical" href="(https:\/\/weldinspectpro\.com[^"]+)">/)?.[1];
-  if (canonical && !isNoindex(html) && !canonicalPages.has(canonical)) canonicalPages.set(canonical, { file, html });
-}
+// Read attributes independently of order, including href-first homepage links.
+const { pages: canonicalPages } = collectPages(root);
 const titles = new Map();
 const descriptions = new Map();
 for (const [canonical, { file, html }] of canonicalPages) {
-  const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]?.trim();
-  const description = html.match(/<meta name="description" content="([^"]*)">/i)?.[1]?.trim();
+  if (isNoindex(html)) continue;
+  const title = titleOf(html);
+  const description = descriptionOf(html).trim();
   if (!title) fail.push(`${file}: missing title`);
   else if (titles.has(title)) fail.push(`${file}: duplicate title with ${titles.get(title)} (${title})`);
   else titles.set(title, canonical);

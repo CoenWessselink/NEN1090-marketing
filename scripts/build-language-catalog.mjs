@@ -37,8 +37,9 @@ const extra = {
   'SEPA direct debit': { nl: 'SEPA-incasso', en: 'SEPA direct debit', de: 'SEPA-Lastschrift' },
 };
 const home = JSON.parse(readFileSync(path.join(directory, 'home.json'), 'utf8'));
-for (const values of home) {
-  if (!values.nl || !values.de || !values.en) throw new Error('Missing homepage translation');
+const examples = JSON.parse(readFileSync(path.join(directory, 'landing-examples.json'), 'utf8'));
+for (const values of [...home, ...examples.flatMap(example => [example.title, example.body])]) {
+  if (!values.nl || !values.de || !values.en) throw new Error('Missing homepage or landing page translation');
   for (const alias of Object.values(values)) catalog[alias] = values;
 }
 for (const values of Object.values(extra)) for (const alias of Object.values(values)) catalog[alias] = values;

@@ -321,3 +321,31 @@ test('preview pages keep login, subscription selection and interactive demos on 
     assert.equal(new URL(languageApi({host}).url('https://app.weldinspectpro.com/login')).hostname,'app.weldinspectpro.com');
   }
 });
+
+test('priority landing pages have a distinct translated example on both physical routes',()=>{
+  const examples=JSON.parse(readFileSync(path.join(root,'scripts/i18n/landing-examples.json'),'utf8'));
+  const sandbox={window:{}};
+  vm.runInNewContext(readFileSync(path.join(root,'assets/i18n/catalog.js'),'utf8'),sandbox);
+  const catalog=sandbox.window.WIP_TEXTS;
+  assert.deepEqual(examples.map(item=>item.route).sort(),['/ce-dossier-software','/en-1090-software','/weld-inspection-software']);
+  for(const lang of supported){
+    const unique=new Set();
+    for(const {route,title,body} of examples){
+      const target=routeMap[route][lang];
+      for(const field of [title,body]){
+        for(const other of supported)assert.equal(catalog[field[lang]]?.[other],field[other],target);
+      }
+      for(const suffix of ['.html','/index.html']){
+        const file=target.slice(1)+suffix;
+        const html=readFileSync(path.join(root,file),'utf8');
+        const lead=html.match(/<p class="lead">([^<]+)<\/p>/)?.[1];
+        const intro=html.match(/<div class="search-intro">([\s\S]*?)<\/div>/)?.[1];
+        assert.ok(lead&&intro,file);
+        assert.ok(!intro.includes(lead),`${file}: introduction repeats the lead`);
+        assert.ok(intro.includes(`<h2>${title[lang]}</h2><p>${body[lang]}</p>`),file);
+      }
+      unique.add(body[lang]);
+    }
+    assert.equal(unique.size,examples.length);
+  }
+});

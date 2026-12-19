@@ -8,6 +8,10 @@ const metadata = JSON.parse(readFileSync(join(root, 'scripts/seo-metadata.json')
 const source = JSON.parse(readFileSync(join(root, 'scripts/i18n/source.json'), 'utf8'));
 const translationsFile = join(root, 'scripts/i18n/translations-seo.json');
 const translations = existsSync(translationsFile) ? JSON.parse(readFileSync(translationsFile, 'utf8')) : {};
+const examples = JSON.parse(readFileSync(join(root, 'scripts/i18n/landing-examples.json'), 'utf8'));
+const examplesByRoute = new Map(examples.flatMap(example =>
+  Object.values(routeMap[example.route]).map(route => [route, example])
+));
 const metadataByRoute = new Map();
 for (const item of metadata) {
   const group = routeMap[item.route];
@@ -30,6 +34,15 @@ for (const record of files) {
   // Use one newline convention before inserting head tags so Windows and CI
   // produce identical whitespace around generated metadata.
   let html = record.html.replaceAll('\r\n', '\n');
+  const example = examplesByRoute.get(pathname);
+  if (example) {
+    // Replace the generic introduction in both physical versions of this route.
+    const intro = /(<div class="search-intro"><span class="kicker">[^<]*<\/span>)<h2>[^<]*<\/h2><p>[^<]*<\/p><\/div>/;
+    if (!intro.test(html)) throw new Error(`Missing landing introduction in ${record.file}`);
+    const title = escapeHtml(example.title[record.lang]);
+    const body = escapeHtml(example.body[record.lang]);
+    html = html.replace(intro, (_, prefix) => `${prefix}<h2>${title}</h2><p>${body}</p></div>`);
+  }
   const spec = metadataByRoute.get(pathname);
   if (spec) {
     const values = spec.item[record.lang];
