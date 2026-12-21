@@ -58,3 +58,5 @@ import {growth} from './growth/growth.mjs';
 growth(output,2);
 rewrite(output);
 discover(output);
+import {enrich} from './r07.mjs';
+enrich(output);
