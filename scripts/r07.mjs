@@ -107,6 +107,12 @@ export function enrich(dir){
  html=html.replace('</main>',()=>section+'</main>')
  if(product===1||product===0)html=html.replace(/<title>[^<]+<\/title>/,t=>t.length>75?t.replace(/\s*[|–—]\s*CWS[^<]+/,''):t)
  fs.writeFileSync(f,html)
+ const alternate=path.join(dir,url+'.html')
+ if(alternate!==f && fs.existsSync(alternate)){
+   const flat=read(alternate)
+   if(!flat.includes('</main>')||flat.includes('id="'+id+'"'))throw Error(alternate)
+   fs.writeFileSync(alternate,flat.replace('</main>',()=>section+'</main>'))
+ }
  }
 
  for(let lang=0;lang<3;lang++){
