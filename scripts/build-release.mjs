@@ -1,3 +1,4 @@
+import { enhanceInspectionGuides } from './r09.mjs';
 import { previewLinks } from './preview-links.mjs';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, extname, join, relative, resolve } from 'node:path';
@@ -60,3 +61,4 @@ rewrite(output);
 discover(output);
 import {enrich} from './r07.mjs';
 enrich(output);
+await enhanceInspectionGuides(output, performanceAssets);
