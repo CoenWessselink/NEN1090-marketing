@@ -1,3 +1,4 @@
+import { publishSearchGuides } from './r12.mjs';
 import { enhanceInspectionGuides } from './r09.mjs';
 import { previewLinks } from './preview-links.mjs';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
@@ -62,3 +63,4 @@ discover(output);
 import {enrich} from './r07.mjs';
 enrich(output);
 await enhanceInspectionGuides(output, performanceAssets);
+publishSearchGuides(output);
