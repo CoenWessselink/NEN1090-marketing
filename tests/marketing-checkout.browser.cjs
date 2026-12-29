@@ -35,6 +35,8 @@ function receipt(status = 'open', overrides = {}) {
     const page = await context.newPage(); page.setDefaultTimeout(6000);
     const requests = [], errors = [], external = [], analytics = [];
     page.on('pageerror', error => errors.push(error.message));
+    let methodHandler = async () => ({ json: { ok: true, checked: true, available: true, provider_mode: 'live',
+      methods: [{ id: 'creditcard', name: 'Card', recurring_method: 'creditcard' }] } });
     let handler = async (url) => ({ status: 200, json: quote(Number(url.searchParams.get('seats') || 1), url.searchParams.get('billing_cycle') || 'monthly') });
     await context.route('**/*', async route => {
       const request = route.request(), url = new URL(request.url());
@@ -44,7 +46,7 @@ function receipt(status = 'open', overrides = {}) {
         // transactional checkout/lead responses and must not consume fixtures.
         if (url.pathname === '/api/v1/analytics/events') { analytics.push(record); return route.fulfill({ status: 200, contentType: 'application/json', body: '{"ok":true}' }); }
         requests.push(record);
-        const result = await handler(url, record);
+        const result = await (url.pathname.endsWith('/payment-methods') ? methodHandler : handler)(url, record);
         if (result.delay) await sleep(result.delay);
         if (result.abort) return route.abort('failed');
         return route.fulfill({ status: result.status || 200, contentType: 'application/json', body: JSON.stringify(result.json) });
@@ -60,7 +62,7 @@ function receipt(status = 'open', overrides = {}) {
       return route.fulfill({ status: 200, contentType: type, body: fs.readFileSync(file) });
     });
     try {
-      await fn({ page, context, requests, errors, external, analytics, handle: value => { handler = value; } });
+      await fn({ page, context, requests, errors, external, analytics, handle: value => { handler = value; }, methods: value => { methodHandler = value; } });
       assert.deepEqual(errors, [], 'Browser runtime errors');
       results.push({ name, result: 'PASS' }); console.log('PASS', name);
     } catch (error) { results.push({ name, result: 'FAIL', message: error.message }); console.error('FAIL', name, error.message); }
@@ -211,8 +213,8 @@ function receipt(status = 'open', overrides = {}) {
     assert.equal(await resume.getAttribute('href'), header.href);
     assert.equal(requests.filter(request => request.path.endsWith('/public-checkout')).length, 1);
   });
-  await run('checkout only shows verified method branding and distinguishes SEPA recurring', async ({ page, handle, requests }) => {
-    handle(async (url) => {
+  await run('checkout only shows verified method branding and distinguishes SEPA recurring', async ({ page, methods, requests }) => {
+    methods(async (url) => {
       if (url.pathname.endsWith('/payment-methods')) return { json: { ok: true, available: true, provider_mode: 'live', methods: [
         { id: 'ideal', name: 'iDEAL', image: 'https://mollie.com/external/icons/payment-methods/ideal.svg', recurring_method: 'directdebit' },
         { id: 'creditcard', name: 'Creditcard', image: 'https://unrelated.invalid/tracker.svg', recurring_method: 'creditcard' }
@@ -235,15 +237,47 @@ function receipt(status = 'open', overrides = {}) {
       await page.screenshot({ path: screenshot, fullPage: true });
     }
   });
-  await run('unavailable method discovery leaves checkout usable without unverified logos', async ({ page, handle }) => {
-    handle(async (url) => url.pathname.endsWith('/payment-methods') ? { status: 503, json: { ok: false } } : { json: quote(1, 'monthly') });
+  await run('unavailable method discovery blocks order but keeps selection usable', async ({ page, methods }) => {
+    methods(async (url) => url.pathname.endsWith('/payment-methods') ? { status: 503, json: { ok: false } } : { json: quote(1, 'monthly') });
     await page.goto(`${origin}/nl/checkout?cycle=monthly`);
     await page.waitForFunction(() => !document.querySelector('[data-checkout-fields]').disabled);
     assert.equal(await page.locator('[data-payment-method]').count(), 0);
     assert.equal(await page.locator('[data-sepa-explainer]').isVisible(), false);
-    assert.match(await page.locator('[data-methods-status]').innerText(), /beveiligde betaalomgeving van Mollie/);
-    assert.equal(await page.locator('[type=submit]').isDisabled(), false);
+    assert.match(await page.locator('[data-methods-status]').innerText(), /niet worden gecontroleerd/);
+    assert.equal(await page.locator('[type=submit]').isDisabled(), true);
+    assert.equal(await page.locator('[data-plan=monthly]').isEnabled(), true);
   });
+  for (const [lang, words] of [['nl', 'Geen betaalmethode'], ['en', 'No payment method'], ['de', 'keine Zahlungsart']]) {
+    await run('large order blocked and recalculated ' + lang, async ({ page, context, methods, requests }) => {
+      await context.clearCookies();
+      await page.setViewportSize({ width: 1280, height: 720 });
+      methods(async url => {
+        const available = url.searchParams.get('amount_cents') === '118000' && url.searchParams.get('country') === 'NL';
+        return { json: { ok: true, checked: true, provider_mode: 'live', available,
+          methods: available ? [{ id: 'creditcard', name: 'Card', recurring_method: 'creditcard' }] : [] } };
+      });
+      await page.goto(origin + '/nl/checkout?cycle=yearly&seats=20&lang=' + lang);
+      await page.locator('[data-payment-status]').getByText(words, { exact: false }).waitFor();
+      const btn = page.locator('[type=submit]');
+      assert.equal(await btn.isDisabled(), true);
+      await fill(page);
+      await page.locator('input[type=checkbox]').evaluateAll(inputs => inputs.forEach(input => { input.checked = true; }));
+      await page.locator('[data-checkout-form]').evaluate(form => form.requestSubmit());
+      assert.equal(requests.some(r => r.method === 'POST'), false);
+      await page.locator('[data-payment-status] button').first().click();
+      await page.waitForFunction(() => !document.querySelector('[type=submit]').disabled);
+      assert.equal(await page.locator('[name=seats]').inputValue(), '20');
+      assert.equal(await page.locator('[name=billing_cycle]').inputValue(), 'monthly');
+      assert.equal(await page.locator('[name=email]').inputValue(), 'buyer@example.invalid');
+      assert.equal(await page.locator('[name=accepted_terms]').isChecked(), false);
+      await btn.scrollIntoViewIfNeeded();
+      assert.equal(await btn.evaluate(el => { const r = el.getBoundingClientRect(); return el.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)); }), true);
+      await page.locator('[name=country]').selectOption('BE');
+      await page.locator('[data-payment-status]').getByText(words, { exact: false }).waitFor();
+      assert.equal(await btn.isDisabled(), true);
+      assert.equal(requests.some(r => r.method === 'POST'), false);
+    });
+  }
   await run('unavailable checkout remains disabled with verified price and no account mutation', async ({ page, handle, requests }) => {
     handle(async url => ({ json: quote(Number(url.searchParams.get('seats')), 'monthly', false, 'test') }));
     await page.goto(`${origin}/nl/checkout?cycle=monthly&seats=100`);

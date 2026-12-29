@@ -96,18 +96,56 @@
       return url.protocol === 'https:' && !url.username && !url.password && !url.port && ['mollie.com', 'www.mollie.com', 'assets.mollie.com'].includes(url.hostname) ? url.href : null;
     } catch { return null; }
   }
+  let methodState = 'loading';
+  const country = () => value('country', 'NL').toUpperCase();
+  let checkedCountry = '';
+  function canPay() {
+    return eligible() && methodState === 'ready' && checkedCountry === country();
+  }
+  function methodProblem(state) {
+    methodState = state;
+    checkedCountry = '';
+    resetConsent();
+    document.querySelector('[data-payment-methods]')?.replaceChildren();
+    const explanation = document.querySelector('[data-sepa-explainer]');
+    if (explanation) explanation.hidden = true;
+    const message = () => state === 'empty'
+      ? say('Geen betaalmethode voor dit bedrag en factuurland. Wijzig het aantal gebruikers of de betaalperiode, of neem contact op.',
+            'No payment method for this amount and billing country. Change the user count or billing period, or contact us.',
+            'Für diesen Betrag und dieses Rechnungsland gibt es keine Zahlungsart. Ändern Sie die Nutzerzahl oder den Zahlungszeitraum oder kontaktieren Sie uns.')
+      : say('De betaalmethoden konden niet worden gecontroleerd. Probeer het opnieuw.', 'We could not verify the payment methods. Please try again.', 'Die Zahlungsarten konnten nicht geprüft werden. Bitte versuchen Sie es erneut.');
+    clearPanel(message, 'error');
+    text('[data-methods-status]', message);
+    feedbackText(() => say('Er is geen nieuwe bestelling geplaatst.', 'No new order has been placed.', 'Es wurde keine neue Bestellung aufgegeben.'), 'error');
+    if (!receipt && state === 'empty' && cycle === 'yearly') {
+      action(() => say('Maandbedrag bekijken', 'View monthly price', 'Monatspreis anzeigen'), () => selection(seats, 'monthly'));
+    }
+    if (!receipt) action(() => say('Opnieuw controleren', 'Check again', 'Erneut prüfen'), loadQuote);
+    else action(() => say('Status controleren', 'Check status', 'Status prüfen'), () => checkStatus(true));
+    link(() => say('Neem contact op', 'Contact us', 'Kontakt aufnehmen'), 'mailto:info@weldinspectpro.com');
+    lock();
+  }
   function resetMethods() {
+    methodState = 'loading';
+    checkedCountry = '';
     document.querySelector('[data-payment-methods]')?.replaceChildren();
     const explainer = document.querySelector('[data-sepa-explainer]');
     if (explainer) explainer.hidden = true;
-    text('[data-methods-status]', say('De beschikbare betaalmethoden worden in de beveiligde betaalomgeving van Mollie getoond.', 'Available payment methods are shown in Mollie’s secure payment environment.'));
+    text('[data-methods-status]', () => say('Betaalmethoden controleren…', 'Checking payment methods…', 'Zahlungsarten werden geprüft…'));
   }
   async function loadMethods(pricing, sequence, signal) {
     const target = document.querySelector('[data-payment-methods]');
-    if (!target || !eligible()) return;
+    if (!eligible()) return;
+    if (!target) { methodProblem('error'); return; }
+    const selectedCountry = country();
+    const current = () => !disposed && sequence === quoteSequence && quote === pricing && selectedCountry === country();
     try {
-      const data = await api(`payment-methods?amount_cents=${pricing.total_cents}&currency=EUR`, { signal });
-      if (disposed || sequence !== quoteSequence || quote !== pricing || data.available !== true || data.provider_mode !== pricing.provider_mode || !Array.isArray(data.methods)) return;
+      const data = await api(`payment-methods?amount_cents=${pricing.total_cents}&currency=EUR&country=${encodeURIComponent(selectedCountry)}`, { signal });
+      if (!current()) return;
+      if (data.provider_mode !== pricing.provider_mode || data.checked === false || !Array.isArray(data.methods)) {
+        methodProblem('error'); return;
+      }
+      if (data.available !== true || !data.methods.length) { methodProblem('empty'); return; }
       const seen = new Set();
       for (const method of data.methods) {
         if (!method || typeof method.id !== 'string' || !/^[a-z0-9_-]{1,40}$/.test(method.id) || seen.has(method.id) || typeof method.name !== 'string') continue;
@@ -125,7 +163,10 @@
         }
         const name = document.createElement('span'); label(name, methodLabel); badge.append(name); target.append(badge);
       }
-      if (seen.size) text('[data-methods-status]', say('Kies uw betaalmethode in de volgende stap bij Mollie.', 'Choose your payment method in the next step at Mollie.'));
+      if (!seen.size) { methodProblem('error'); return; }
+      methodState = 'ready';
+      checkedCountry = selectedCountry;
+      text('[data-methods-status]', say('Kies uw betaalmethode in de volgende stap bij Mollie.', 'Choose your payment method in the next step at Mollie.'));
       const sepa = Array.isArray(data.recurring_methods) ? data.recurring_methods.find(method => method?.id === 'directdebit') : null;
       const hasBankFirstPayment = data.methods.some(method => method?.recurring_method === 'directdebit');
       const explainer = document.querySelector('[data-sepa-explainer]');
@@ -136,7 +177,8 @@
         explainer.hidden = false;
         label(explainer.querySelector('p'), say('Bij een eerste betaling via een ondersteunde bankmethode geeft u toestemming om volgende termijnen automatisch van dezelfde rekening af te schrijven.', 'With a first payment using a supported bank method, you authorise subsequent instalments to be collected automatically from the same account.'));
       }
-    } catch { /* Method discovery is informative; Mollie remains the authoritative selector. */ }
+    } catch { if (current()) methodProblem('error'); }
+    finally { if (current()) lock(); }
   }
 
   function feedbackText(message, kind = '') {
@@ -239,7 +281,7 @@
   }
   function lock() {
     if (fields) fields.disabled = busy || !eligible() || Boolean(receipt) || Boolean(attempt?.uncertain);
-    if (submit) submit.disabled = busy || !eligible() || Boolean(receipt) || Boolean(attempt?.uncertain);
+    if (submit) submit.disabled = busy || !canPay() || Boolean(receipt) || Boolean(attempt?.uncertain);
     form.setAttribute('aria-busy', String(busy));
   }
   function resetConsent() {
@@ -345,6 +387,7 @@
     quoteController?.abort();
     quoteController = new AbortController();
     quote = null;
+    methodState = 'loading';
     lock();
     unknownPricing();
     renderLegal(null, document.querySelector('[data-checkout-legal]'));
@@ -360,7 +403,12 @@
       previousQuote = data;
       renderPricing(data);
       renderLegal(data.legal, document.querySelector('[data-checkout-legal]'));
-      void loadMethods(data, sequence, quoteController.signal);
+      if (eligible()) {
+        await loadMethods(data, sequence, quoteController.signal);
+        if (sequence !== quoteSequence || disposed || !canPay()) return;
+      } else {
+        text('[data-methods-status]', () => say('Online betalen is niet beschikbaar.', 'Online payment is unavailable.', 'Online-Zahlung ist nicht verfügbar.'));
+      }
       if (!eligible()) {
         clearPanel(say('Online betalen is nog niet beschikbaar. Uw gegevens zijn niet verstuurd en er is geen betaalopdracht gestart. Neem contact op om uw abonnement te bespreken.', 'Online payment is not available yet. Your details have not been submitted and no payment has been started. Contact us about your subscription.'));
         supportLink();
@@ -453,7 +501,11 @@
       const hasReceipt = saveReceipt(error.detail || {});
       if (hasReceipt && fields) { fields.hidden = true; fields.disabled = true; }
       const uncertain = hasReceipt || !error.httpStatus || error.httpStatus >= 500 || error.httpStatus === 429;
-      if (error.code === 'CHECKOUT_RECONCILIATION_REQUIRED') {
+      if (!hasReceipt && ['BILLING_NO_PAYMENT_METHOD', 'BILLING_METHODS_UNAVAILABLE'].includes(error.code)) {
+        attempt = null;
+        methodProblem(error.code === 'BILLING_NO_PAYMENT_METHOD' ? 'empty' : 'error');
+        panel.scrollIntoView({ block: 'center' });
+      } else if (error.code === 'CHECKOUT_RECONCILIATION_REQUIRED') {
         attempt = null;
         if (field('password')) field('password').value = '';
         showUncertain(error);
@@ -566,7 +618,7 @@
 
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    if (disposed || busy || receipt || attempt?.uncertain || !eligible()) return;
+    if (disposed || busy || receipt || attempt?.uncertain || !canPay()) return;
     validatePassword();
     if (!form.reportValidity() || !field('accepted_business_order')?.checked || !field('accepted_terms')?.checked || !field('accepted_direct_debit')?.checked) return;
     if (!storageReady() || !crypto.randomUUID) {
@@ -574,6 +626,9 @@
     }
     attempt = { path: 'public-checkout', payload: accountPayload(), headers: {}, uncertain: false };
     sendAttempt();
+  });
+  field('country')?.addEventListener('change', () => {
+    if (!disposed && !busy && !receipt && !attempt) loadQuote();
   });
   function selection(nextSeats, nextCycle) {
     if (disposed || busy || receipt || attempt) return;

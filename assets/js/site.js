@@ -59,7 +59,10 @@
       for (const choice of ['reject', 'accept']) {
         const button = document.createElement('button'); button.type = 'button'; button.dataset.privacyChoice = choice; label(button, () => choice === 'reject' ? text('Optionele analyse weigeren', 'Decline optional analytics', 'Optionale Analysen ablehnen') : text('Optionele analyse toestaan', 'Allow optional analytics', 'Optionale Analysen zulassen')); actions.append(button);
       }
-      banner.append(title, explanation, actions); document.body.append(banner);
+      banner.append(title, explanation, actions);
+      const checkout = document.querySelector('.checkout-main');
+      if (checkout) checkout.prepend(banner);
+      else document.body.append(banner);
     }
     document.querySelectorAll('[data-privacy-choice]').forEach(button => {
       label(button, () => button.dataset.privacyChoice === 'reject' ? text('Optionele analyse weigeren', 'Decline optional analytics', 'Optionale Analysen ablehnen') : text('Optionele analyse toestaan', 'Allow optional analytics', 'Optionale Analysen zulassen'));
