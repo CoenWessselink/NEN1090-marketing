@@ -94,9 +94,42 @@ function compare(html, dir, lang, c, paths) {
     [c.headers,...products.map(name => [name,...Array(c.headers.length - 1).fill('')])]);
   const test = '<section id="weld-comparison"><h2>' + c.compareTitle + '</h2><p>' + c.task + '</p>' +
     steps(c.steps) + '<p>' + download(sheet,c.download) + '</p><p>' + anchor(paths.register,c.links[0]) + '</p>';
-  return html.replace(/<section><h2>[^<]+<\/h2><p>[^<]+<\/p><p>[^<]+<\/p><table class="compare">/,test + '<table class="compare">')
+  const page = html.replace(/<section><h2>[^<]+<\/h2><p>[^<]+<\/p><p>[^<]+<\/p><table class="compare">/,test + '<table class="compare">')
     .replace(/(>WeldInspect Pro<\/a><\/td><td>)[^<]+/, '$1' + c.focus)
     .replace(/(<\/table><p>)[^<]+/, '$1' + c.currency);
+  if (lang !== 'en') return page;
+
+  // Keep the product names and direct supplier links from growth/sources.json.
+  // These are demo questions, not unverified feature ratings.
+  const table = page.match(/<table class="compare">[\s\S]*?<\/table>/)?.[0];
+  if (!table || !page.includes('<section><h2>First-year cost</h2>')) throw Error('Comparison layout changed');
+  const tested = new Set();
+  const matrix = table.replace('https://support.microsoft.com/nl-nl/excel/', 'https://support.microsoft.com/en-us/excel/')
+    .replace('<th>Focus</th>', '<th>Focus</th><th>Question for the demo</th>')
+    .replace(/<tr><td><a [^>]+>([^<]+)<\/a><\/td><td>[^<]+<\/td><\/tr>/g, (row, label) => {
+      const product = label.replace(' ↗', '').trim();
+      if (!c.questions[product]) throw Error('Missing comparison question for ' + product);
+      tested.add(product);
+      return row.replace('</tr>', '<td>' + c.questions[product] + '</td></tr>');
+    });
+  if (tested.size !== products.length) throw Error('Incomplete comparison matrix');
+  const overview = '<section id="options"><h2>Which tool fits your inspection workflow?</h2>' +
+    '<p>WeldInspect Pro publishes this guide. Each row gives you a question to ask during a demo. Check the exact edition, modules and equipment in your quote.</p>' +
+    matrix + '</section>';
+  const decision = '<h3>What counts as a pass?</h3><p>Give a colleague the exported files and drawing D-03. ' +
+    'Ask them to find W-014, point out the original defect in R14 and show the result in R15. ' +
+    'If your customer needs offline access, repeat the test on a second computer without a supplier login. ' +
+    'Record any missing files before comparing retrieval times.</p><p>' + anchor(paths.photo, 'See a photo log with report references') + '</p>';
+  const example = '<p><strong>Example for a team of four.</strong> Two fictional quotes cover the same modules and users. ' +
+    'At €95 a month plus €480 for setup, the first year costs €1,620. ' +
+    'At €125 a month with no setup fee, the total is €1,500. ' +
+    'The higher monthly rate saves €120 in year one. The two quotes break even after 16 months.</p>';
+  return page.replace(table + '<p>' + c.currency + '</p>', '')
+    .replace('<section id="weld-comparison">', overview + '<section id="weld-comparison">')
+    .replace('</ol>', '</ol>' + decision)
+    .replace('<section><h2>First-year cost</h2>', '<section id="first-year"><h2>First-year cost</h2><p>' + c.currency + '</p>' + example)
+    .replace('<div class="links">', '<div class="links"><a class="cta" download href="' + sheet + '">Get the CSV checklist</a>' +
+      anchor('#first-year', 'Calculate first-year cost') + '</div><div class="links">');
 }
 
 function fallback(html, lang, pages) {

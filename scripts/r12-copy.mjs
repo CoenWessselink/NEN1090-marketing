@@ -123,12 +123,12 @@ export const copy = {
       "Find a weld by its ID, review the photos and follow an open finding through to reinspection. Try the workflow with a sample project in WeldInspect Pro."
     ],
     "compare": [
-      "Compare weld inspection software | 6 options and costs",
-      "Compare weld inspection software",
-      "Compare WeldInspect Pro, WeldEye, WeldCube, WeldTrace, WeldCloud and Excel. Download the test sheet and calculate your first-year cost from supplier quotes.",
-      "Use one weld and two inspection reports to compare six options. Record the results, then enter your quotes to calculate the first-year cost."
+      "Weld inspection software comparison | 6 options",
+      "Weld inspection software comparison",
+      "Compare five welding tools and Excel. Test photo traceability and reinspection reports with a free CSV checklist, then compare first-year costs.",
+      "Can your customer find the original photo after a repair? Compare five welding tools and Excel using one weld, two reports and the same handover test."
     ],
-    "compareTitle": "Can a colleague trace the follow-up?",
+    "compareTitle": "Can a colleague trace a repair from the export alone?",
     "task": "Use the fictional weld W-014 on drawing D-03. Record the version and modules tested. Leave untested features blank and note where you found the evidence.",
     "steps": [
       "Record a finding in report R14. Attach the overview and close-up, then assign a follow-up action.",
@@ -141,18 +141,31 @@ export const copy = {
       "Original finding",
       "Reinspection",
       "Evidence in export",
+      "Photos linked to R14 and R15",
+      "Retrieval without supplier login",
       "Seconds",
       "Steps",
+      "Monthly team cost (EUR)",
+      "One-time fees (EUR)",
+      "First-year cost (EUR)",
       "Notes"
     ],
-    "download": "Download the comparison sheet for six options",
+    "download": "Download the six-option checklist",
+    "questions": {
+      "WeldInspect Pro": "Can another inspector open the original finding and both photos after the repair is closed?",
+      "WeldEye": "Can the next shift trace an inspection back to the work order and the welding procedure used?",
+      "WeldCube": "How do you match the machine record to the inspected joint when one drawing contains several welds?",
+      "WeldTrace": "Can a reviewer follow the weld number from the drawing to the original and repeat inspections?",
+      "WeldCloud": "Which details can you trace from a shift summary to the individual weld and its inspection report?",
+      "Excel": "Can the customer open the photo links after moving the workbook and photos to another folder?"
+    },
     "focus": "Weld register, inspection photos, findings and reporting",
     "currency": "First-year cost equals 12 monthly payments plus the one-time fees. Include licences, setup, training and export costs for the same team size in every quote.",
     "toolTitle": "Which record do you need?",
     "toolIntro": "For a new weld, start a register entry. For a repeat inspection, add a new report reference and keep the original weld ID. For handover, check which supporting records are still missing.",
     "links": [
       "Free weld log and checklist",
-      "Compare six options and costs",
+      "Weld inspection software comparison and cost calculator",
       "Photo log with CSV example",
       "WPQ example and checklist",
       "From weld register to report",
@@ -216,7 +229,7 @@ export const copy = {
     "links": [
       "Gratis lasregister en checklist",
       "Vergelijk zes opties en kosten",
-      "Fotologboek met CSV-voorbeeld",
+      "Inspectiefoto’s koppelen aan lasrecords met het fotologboek (CSV)",
       "WPQ met voorbeeld en checklist",
       "Van lasregister naar rapport",
       "Digitale hulpmiddelen voor lasinspectie"
