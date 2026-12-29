@@ -87,6 +87,7 @@
         plan.summary.textContent = help.textContent;
       }
     }
+    language.updateTeamLinks(valid ? count : null);
     panel.querySelector('[data-saving]').textContent = money(12 * plans[0].unit - plans[1].unit);
   }
 

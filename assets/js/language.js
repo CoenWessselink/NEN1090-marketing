@@ -69,6 +69,20 @@
       return target.origin === location.origin ? target.pathname + target.search + target.hash : target.href;
     } catch { return raw; }
   }
+  // Only a validated team size travels between commercial pages. Preserve
+  // language-specific hrefs and local fragment links (e.g. skip navigation).
+  function updateTeamLinks(count) {
+    const valid = Number.isInteger(count) && count >= 1 && count <= 1000;
+    for (const link of document.querySelectorAll('a[href]')) {
+      if (link.getAttribute('href').startsWith('#')) continue;
+      const target = new URL(link.href);
+      if (target.origin !== location.origin ||
+          !/^\/(?:nl\/|de\/)?(?:trial|contact|demo|pricing|prijzen)\/?$/.test(target.pathname)) continue;
+      if (valid) target.searchParams.set('seats', String(count));
+      else target.searchParams.delete('seats');
+      link.href = target.href;
+    }
+  }
   function bindText(element, value) {
     if (!element) return;
     if (typeof value === 'function') { labels.set(element, value); element.textContent = String(value()); return; }
@@ -211,7 +225,7 @@
     for (const code of ['nl', 'de', 'en']) { const option = document.createElement('option'); option.value = code; option.lang = code; option.textContent = names[code]; select.append(option); }
     select.addEventListener('change', () => set(select.value)); label.append(icon, select); return label;
   }
-  window.WIPLanguage = Object.freeze({ appHost, preview, get: () => language, set, t, say, url, bindText, locale: () => ({ nl: 'nl-NL', de: 'de-DE', en: 'en-GB' })[language] });
+  window.WIPLanguage = Object.freeze({ appHost, preview, get: () => language, set, t, say, url, bindText, updateTeamLinks, locale: () => ({ nl: 'nl-NL', de: 'de-DE', en: 'en-GB' })[language] });
   prepareStaticLabels();
   const hosts = [...document.querySelectorAll('.nav-actions,.mobile-menu-actions')];
   if (!hosts.length) { const header = document.querySelector('.checkout-header,.site-header,.brandbar'); if (header) hosts.push(header); }

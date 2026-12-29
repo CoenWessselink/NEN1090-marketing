@@ -4863,9 +4863,9 @@
   },
   {
     "id": 255,
-    "key": "The monthly plan is billed monthly and the annual plan yearly. Review the recurring payment and terms before subscribing. Contact us with questions about your situation.",
-    "en": "The monthly plan is billed monthly and the annual plan yearly. Review the recurring payment and terms before subscribing. Contact us with questions about your situation.",
-    "nl": "Het maandplan wordt maandelijks en het jaarplan jaarlijks afgerekend. Controleer de terugkerende betaling en voorwaarden voordat u het abonnement afsluit. Neem contact op bij vragen over uw situatie.",
+    "key": "Your subscription renews monthly or annually. To stop renewal, email info@weldinspectpro.com before your next renewal date. Include your company name, account email and cancellation request. Access continues until the end of the paid period.",
+    "en": "Your subscription renews monthly or annually. To stop renewal, email info@weldinspectpro.com before your next renewal date. Include your company name, account email and cancellation request. Access continues until the end of the paid period.",
+    "nl": "Uw abonnement wordt per maand of per jaar verlengd. Mail vóór de volgende verlengdatum naar info@weldinspectpro.com met uw bedrijfsnaam, accountadres en verzoek om opzegging. U houdt toegang tot het einde van de betaalde periode.",
     "de": null,
     "sources": [
       "pricing.html"

@@ -230,6 +230,55 @@
     });
   }
 
+  function prepareTeamForm() {
+    const form = document.querySelector('form[data-trial-form], form[data-enterprise-form]');
+    const count = form?.querySelector('[name="teamSize"]');
+    if (!count) return;
+    const requested = Number(new URLSearchParams(location.search).get('seats'));
+    if (Number.isInteger(requested) && requested >= 1 && requested <= 1000) count.valueAsNumber = requested;
+
+    const updateLinks = () => window.WIPLanguage?.updateTeamLinks(count.valueAsNumber);
+    updateLinks();
+    count.addEventListener('input', updateLinks);
+    form.addEventListener('reset', () => queueMicrotask(updateLinks));
+    window.addEventListener('wip:languagechange', updateLinks);
+    window.addEventListener('pageshow', updateLinks);
+    const topic = form.querySelector('select[name="standard"]');
+    if (topic && form.dataset.formPurpose === 'contact') {
+      // The workflow is stored as descriptive text by the existing lead handler.
+      // Keep the original options and the default selection intact.
+      const heading = document.createElement('span');
+      label(heading, () => text('Onderwerp', 'Subject', 'Thema'));
+      topic.parentElement.firstChild.replaceWith(heading);
+      for (const item of [
+        ['Abonnement en factuur', 'Subscription and billing', 'Abonnement und Rechnung'],
+        ['Inloggen en toegang', 'Login and access', 'Anmeldung und Zugriff'],
+        ['Technische ondersteuning', 'Technical support', 'Technische Hilfe'],
+        ['Andere vraag', 'Other question', 'Andere Frage']
+      ]) {
+        const option = document.createElement('option');
+        topic.append(option);
+        label(option, () => text(...item));
+      }
+    }
+    for (const field of form.querySelectorAll('input:not([required]),textarea:not([required]),select:not([required])')) {
+      if (!field.closest('label')) continue;
+      const note = document.createElement('small');
+      const title = document.createElement('span');
+      title.append(field.closest('label').firstChild, note);
+      field.before(title);
+      label(note, () => text(' (optioneel)', ' (optional)', ' (optional)'));
+    }
+    if (form.hasAttribute('data-trial-form')) {
+      const note = document.createElement('p');
+      note.className = 'form-note form-wide';
+      form.querySelector('button[type=submit]').before(note);
+      label(note, () => text('Na 14 dagen stopt de proef. U betaalt alleen als u zelf een abonnement bestelt.',
+        'The trial ends after 14 days. You only pay if you order a subscription.',
+        'Der Test endet nach 14 Tagen. Sie zahlen nur, wenn Sie ein Abonnement bestellen.'));
+    }
+  }
+
   function trialPayload(form) {
     const data = new FormData(form);
     const rawSeats = String(data.get('teamSize') || data.get('seat_count') || '1').trim();
@@ -318,7 +367,7 @@
     document.querySelector('.hero-links [href="#product-film"]')?.addEventListener('click', () => {
       if (film) film.open = true;
     });
-    bindPrivacyChoices(); bindMobileMenu(); markActiveNavigation(); bindProductTabs(); bindImagePreview(); bindTrialForms();
+    bindPrivacyChoices(); bindMobileMenu(); markActiveNavigation(); bindProductTabs(); bindImagePreview(); prepareTeamForm(); bindTrialForms();
   };
   window.addEventListener('wip:languagechange', () => {
     updatePrivacyControls();

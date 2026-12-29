@@ -253,15 +253,12 @@
       Number.isFinite(data.vat_percent) && data.vat_percent >= 0 && data.vat_percent <= 100 &&
       (wantedSeats === undefined || data.seats === wantedSeats) && (wantedCycle === undefined || data.billing_cycle === wantedCycle);
   }
-  function renderPricing(pricing) {
+  function renderSelection(pricing) {
     document.querySelectorAll('a.checkout-login').forEach(anchor => { anchor.href = loginUrl(); });
     text('[data-plan-label]', pricing.billing_cycle === 'monthly' ? say('Maandelijks', 'Monthly') : say('Jaarlijks', 'Yearly'));
     text('[data-recurring-cycle]', pricing.billing_cycle === 'monthly' ? say('maand', 'month') : say('jaar', 'year'));
     text('[data-seat-label]', `${pricing.seats} ${say(pricing.seats === 1 ? 'gebruiker' : 'gebruikers', pricing.seats === 1 ? 'user' : 'users', 'Benutzer')}`);
     text('[data-seat-count]', String(pricing.seats));
-    for (const [selector, key] of [['unit', 'unit_amount_cents'], ['subtotal', 'subtotal_cents'], ['vat', 'vat_cents'], ['total', 'total_cents']]) text(`[data-price-${selector}]`, money(pricing[key]));
-    text('[data-vat-label]', `${new Intl.NumberFormat(locale()).format(pricing.vat_percent)}% ${say('btw', 'VAT')}`);
-    text('[data-price-saving]', say('Bedrag bevestigd voor deze selectie', 'Amount confirmed for this selection'));
     document.querySelectorAll('[data-plan]').forEach((el) => {
       const selected = el.dataset.plan === pricing.billing_cycle;
       el.classList.toggle('active', selected);
@@ -269,6 +266,12 @@
     });
     if (field('seats')) field('seats').value = String(pricing.seats);
     if (field('billing_cycle')) field('billing_cycle').value = pricing.billing_cycle;
+  }
+  function renderPricing(pricing) {
+    renderSelection(pricing);
+    for (const [selector, key] of [['unit', 'unit_amount_cents'], ['subtotal', 'subtotal_cents'], ['vat', 'vat_cents'], ['total', 'total_cents']]) text(`[data-price-${selector}]`, money(pricing[key]));
+    text('[data-vat-label]', `${new Intl.NumberFormat(locale()).format(pricing.vat_percent)}% ${say('btw', 'VAT')}`);
+    text('[data-price-saving]', say('Bedrag bevestigd voor deze selectie', 'Amount confirmed for this selection'));
   }
   function unknownPricing() {
     for (const part of ['unit', 'subtotal', 'vat', 'total']) text(`[data-price-${part}]`, '—');
@@ -337,6 +340,7 @@
   }
   async function loadQuote() {
     syncSelectionUrl();
+    renderSelection({ seats, billing_cycle: cycle });
     const sequence = ++quoteSequence;
     quoteController?.abort();
     quoteController = new AbortController();
@@ -614,6 +618,7 @@
     document.querySelectorAll('a.checkout-login').forEach(anchor => { anchor.href = loginUrl(); });
     if (lastReceipt) renderPricing(lastReceipt.pricing);
     else if (quote) renderPricing(quote);
+    else if (!params.get('payment_id')) renderSelection({ seats, billing_cycle: cycle });
     document.querySelectorAll('a[href*="app.weldinspectpro.com/login"],a[href*=".nen-1090-app.pages.dev/login"]').forEach(anchor => {
       const target = new URL(anchor.href);
       const next = new URL(target.searchParams.get('next') || '/billing', target.origin);
