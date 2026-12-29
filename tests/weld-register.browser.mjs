@@ -24,6 +24,7 @@ try {
     page.on('pageerror',e=>problems.push(e.message));
     await page.route('**/*',r=>{
       const url=new URL(r.request().url());
+      if(JSON.stringify([url.href,r.request().headers(),r.request().postData()]).includes('WI-26129')) problems.push('Register data left the tab');
       if (url.origin!==origin || r.request().method()!=='GET' || url.pathname.startsWith('/api/')) return r.abort();
       const f=[url.pathname,url.pathname+'.html',url.pathname+'/index.html'].map(p=>path.join(dist,p)).find(p=>p.startsWith(dist+path.sep)&&fs.existsSync(p)&&fs.statSync(p).isFile());
       return f?r.fulfill({path:f}):r.fulfill({status:404,body:'Missing'});
@@ -48,7 +49,22 @@ try {
     await loc('#entries textarea').fill('Review\nRETAIN-A');
     await loc('#entries input').last().fill('REF-UX-1');
     await loc('#add').click();
-    await loc('#entries tr').last().locator('input').nth(1).fill('TEST-2');
+    const second=loc('#entries tr').last().locator('input,textarea');
+    for (const [j,value] of ['WI-26129 · Montagehal De Es','TEST-2','2026-12-29','VT','M-01 rev. B','Testinspecteur','Afwijking hersteld.\n'+('ü & <test> '.repeat(450)),'VT-002'].entries()) await second.nth(j).fill(value);
+    await loc('.checks input').last().check();
+    const state=()=>page.evaluate(()=>[...document.querySelectorAll('#entries input,#entries textarea,.checks input,#save input,#savebox select')].map(e=>e.type==='checkbox'?e.checked:e.value));
+    const switchRegister=async code=>{
+      const before=await state();
+      await loc('header nav a[lang='+code+']').click();
+      await page.waitForLoadState('load');
+      assert.equal(await loc('html').getAttribute('lang'),code);
+      assert.equal(page.url(),origin+routes.find(r=>r[0]===code)[1]);
+      assert.deepEqual(await state(),before);
+      assert(!await page.evaluate(()=>[JSON.stringify(sessionStorage),JSON.stringify(localStorage),document.cookie].some(s=>s.includes('WI-26129'))));
+      await checkLayout();
+    };
+    const original=await state();
+    for (const code of [lang,next[lang],next[next[lang]],lang]) await switchRegister(code);
     await loc('#entries tr').last().locator('button').click();
     assert(await loc('#confirm-reset[open]').isVisible());
     await page.keyboard.press('Escape');
@@ -61,7 +77,11 @@ try {
       assert.equal(await loc('#entries tr').count(),1);
       assert.equal(await check.isChecked(),action!=='#restart');
       if(action==='#clear'||action==='#restart') assert.equal(await loc('#entries textarea').inputValue(),'');
+      await switchRegister(next[lang]);
       await loc('#undo').click();
+      await switchRegister(lang);
+      assert.deepEqual(await state(),original);
+      assert(await loc('#undo').isHidden());
       assert.equal(await check.isChecked(),true);
       assert.equal(await loc('#entries tr').count(),2);
       assert.equal(await loc('#entries tr').last().locator('input').nth(1).inputValue(),'TEST-2');
@@ -99,6 +119,19 @@ try {
     };
     await test(false);
     await test(true);
+    await loc('#restart').click();
+    await loc('#confirm-reset [value=confirm]').click();
+    await loc('#undo').waitFor();
+    await loc('#entries input').first().fill('WI-26129-NEW');
+    await switchRegister(next[lang]);
+    assert(await loc('#undo').isHidden());
+    assert.equal(await loc('#entries textarea').inputValue(),'');
+    assert.equal(await loc('.checks input:checked').count(),0);
+    await page.evaluate(()=>{Storage.prototype.setItem=()=>{throw new DOMException('No storage','QuotaExceededError')}});
+    await loc('header nav a[lang='+lang+']').click();
+    assert.equal(await loc('html').getAttribute('lang'),next[lang]);
+    assert.equal(await loc('#entries input').first().inputValue(),'WI-26129-NEW');
+    assert(await loc('#register-status').innerText());
     await page.goto(origin+log.slice(0,-1)+comparison);
     await checkLayout();
     assert.match(await loc('#cost0 output').textContent(),/1[.,]?755[.,]36/);
@@ -138,7 +171,7 @@ try {
     assert.equal(await loc('[name=standard]').evaluate(e=>e.selectedIndex),6);
     await checkLayout();
     await page.close();
-    console.log('PASS', lang,width,'register, short and long print, XLSX, calculator, pricing, trial, contact');
+    console.log('PASS', lang,width,'register language switch, delete/restore, storage fallback, short and long print, XLSX, calculator, pricing, trial, contact');
   }
   assert.deepEqual(problems,[]);
 } finally { await browser.close(); }

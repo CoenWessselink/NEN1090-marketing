@@ -49,6 +49,7 @@ function add(values){
  all('thead th[data-type]').forEach((th,j)=>{let a=el('input','');a.type=th.dataset.type;a.maxLength=180;a.setAttribute('aria-label',th.textContent);a.value=values[j]||'';let cell=row.insertCell();cell.dataset.label=th.textContent;cell.append(a)})
  let b=el('button','×');b.setAttribute('aria-label',t('Verwijder regel|Delete row|Zeile löschen'));b.onclick=()=>{row.remove();render()};row.insertCell().append(b);render()
 }
+setupPriceExamples()
 if($('#inspection')) setupRegister()
 else if($('#entries')){
  let seed=$('#gantt')?[[t('Werkvoorbereiding|Preparation|Vorbereitung'),date(0),date(2)],[t('Productie|Fabrication|Fertigung'),date(2),date(6)],[t('Montage|Assembly|Montage'),date(7),date(9)]]:$('#equipment')?[['M-012',t('Boor|Drill|Bohrer'),'A1',date(7)],['M-018',t('Laser|Laser|Laser'),'B3',date(2)]]:[['P-01','W-014',date(0),'VT','A-21','',t('Open|Open|Offen'),'']]
@@ -193,6 +194,56 @@ function setupRegister() {
    status.textContent=t('Hersteld.|Restored.|Wiederhergestellt.')
    if(undo.hidden) entries.querySelector('input').focus()
  }
+ // Only hand data to the chosen language in this tab. Consume it on arrival,
+ // keeping the inspection out of URLs, cookies and persistent storage.
+ const transferKey='wip.weld-register.language.v1'
+ const plan=$('#savebox select'), amounts=all('#save input')
+ const capture=()=>({...snapshot(),plan:plan.value,amounts:amounts.map(input=>input.value)})
+ const initial=JSON.stringify(capture())
+ function valid(data) {
+   return Array.isArray(data?.rows) && data.rows.length>0 && data.rows.every(row=>
+     Array.isArray(row) && row.length===fields.length && row.every(value=>typeof value==='string')) &&
+     Array.isArray(data.checks) && data.checks.length===checks.length && data.checks.every(value=>typeof value==='boolean')
+ }
+ function receive() {
+   let draft
+   try {
+     const raw=sessionStorage.getItem(transferKey)
+     if(!raw) return
+     sessionStorage.removeItem(transferKey)
+     draft=JSON.parse(raw)
+   } catch { return }
+   if(draft?.language!==lang || !(draft.expires>Date.now()) || !valid(draft) ||
+      !Array.isArray(draft.undo) || draft.undo.length>10 || !draft.undo.every(valid)) return
+   replace(draft)
+   history.push(...draft.undo)
+   undo.hidden=!history.length
+   if(Array.isArray(draft.amounts) && draft.amounts.length===amounts.length &&
+      ['monthly','yearly','manual'].includes(draft.plan)) {
+     amounts.forEach((input,k)=>{input.value=draft.amounts[k]})
+     plan.value=draft.plan
+     plan.dispatchEvent(new Event('change'))
+   }
+ }
+ receive()
+ for(const link of all('header nav a[lang]')) link.addEventListener('click',event=>{
+   if(event.defaultPrevented || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey ||
+      event.altKey || link.target==='_blank' || link.origin!==location.origin) return
+   if(link.lang===lang) { event.preventDefault(); return }
+   const data=capture()
+   if(!history.length && JSON.stringify(data)===initial) return
+   event.preventDefault()
+   try {
+     sessionStorage.setItem(transferKey,JSON.stringify({...data,undo:history,language:link.lang,expires:Date.now()+120000}))
+   } catch {
+     status.textContent=t('Je invoer is behouden. Tijdelijke opslag is niet beschikbaar. Download je dossier voordat je de pagina verlaat.|Your entries are still here. Temporary storage is unavailable. Download your dossier before leaving.|Ihre Eingaben bleiben erhalten. Temporärer Speicher ist nicht verfügbar. Laden Sie vor dem Verlassen Ihre Akte herunter.')
+     status.tabIndex=-1
+     status.focus()
+     return
+   }
+   // A previous language must not resurrect stale rows after clearing a dossier.
+   location.replace(link.href)
+ })
  // Print plain, wrapping text. Form controls only print their visible portion.
  const report=el('div','')
  report.id='print-register'
@@ -234,5 +285,4 @@ function setupRegister() {
  $('#xlsx').onclick=()=>excel('weld',[fields.map(th=>th.textContent),...rows()])
 }
 
-setupPriceExamples()
 })();
